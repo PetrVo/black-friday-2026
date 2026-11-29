@@ -191,15 +191,16 @@ const DATA = {"updated":"2026-11-29T10:32:33.401Z","comments":382,"tips":251,"so
   const nRed = deals.filter(d => srcOf(d) === 'redakce').length;
   $('meta').innerHTML = esc(deals.length + ' slev · ' + nRed + ' tipů redakce, ' + (deals.length - nRed) + ' z diskuze') + ' · poslední změna ' +
     '<time datetime="' + esc(DATA.updated) + '" title="' + esc(new Date(DATA.updated).toLocaleString('cs-CZ')) + '">' + esc(ago(DATA.updated)) + '</time>';
-  // stáří dat: kdy byl starší ze zdrojů naposledy skutečně načten ze Živě
-  const fetchedTimes = Object.values(DATA.fetched || {}).filter(Boolean).map(t => new Date(t).getTime());
-  if (fetchedTimes.length) {
-    const oldest = Math.min.apply(null, fetchedTimes);
-    const fmt = new Date(oldest).toLocaleString('cs-CZ', { day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit' });
-    const stale = Date.now() - oldest > 3 * 3600 * 1000;
-    $('meta').innerHTML += ' · <span class="' + (stale ? 'stale' : '') + '" title="Kdy byla data naposledy načtena ze Živě.cz">' +
-      (stale ? '⚠ ' : '') + 'stav Živě k ' + esc(fmt) + '</span>';
-  }
+  // stáří dat: kdy byl který zdroj naposledy skutečně načten ze Živě (každý zvlášť)
+  const fetched = DATA.fetched || {};
+  [['redakce', 'článek'], ['diskuze', 'diskuze']].forEach(([key, label]) => {
+    if (!fetched[key]) return;
+    const at = new Date(fetched[key]).getTime();
+    const fmt = new Date(at).toLocaleString('cs-CZ', { day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit' });
+    const stale = Date.now() - at > 3 * 3600 * 1000;
+    $('meta').innerHTML += ' · <span class="' + (stale ? 'stale' : '') + '" title="Kdy byl ' + label + ' naposledy načten ze Živě.cz">' +
+      (stale ? '⚠ ' : '') + label + ' k ' + esc(fmt) + '</span>';
+  });
   const sources = DATA.sources || { redakce: DATA.source, diskuze: DATA.source };
   $('srcA').href = sources.redakce;
   $('srcF').href = sources.diskuze;

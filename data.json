@@ -1,16 +1,30 @@
 {
- "updated": "2026-11-27T10:46:03.642Z",
+ "updated": "2026-11-29T10:32:33.401Z",
  "comments": 382,
- "tips": 226,
+ "tips": 251,
  "sources": {
   "redakce": "https://www.zive.cz/clanky/black-friday-2026/sc-3-a-244154/default.aspx",
   "diskuze": "https://www.zive.cz/clanky/black-friday-2026/sc-3-a-244154/default.aspx?showforum=1"
  },
  "fetched": {
-  "redakce": "2026-11-27T10:46:02.802Z",
+  "redakce": "2026-11-29T10:32:31.741Z",
   "diskuze": "2026-11-26T07:34:07.971Z"
  },
  "deals": [
+  {
+   "source": "redakce",
+   "category": "Herní konzole a hry",
+   "product": "Levnější hry pro PC i konzole",
+   "text": "Na Doupěti máme článek s tipy na zlevněné hry pro počítače i konzole. V akci už je například nedávno vydaný The Blood of Dawnwalker od tvůrců Zaklínače. Za tisícovku koupíte hit Control Resonant.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 15:15",
+   "discount": "",
+   "url": "",
+   "host": "",
+   "extra": [],
+   "expired": false,
+   "id": 224
+  },
   {
    "source": "redakce",
    "category": "Herní konzole a hry",
@@ -23,7 +37,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 212
+   "id": 203
   },
   {
    "source": "redakce",
@@ -43,7 +57,7 @@
     }
    ],
    "expired": false,
-   "id": 174
+   "id": 166
   },
   {
    "source": "redakce",
@@ -57,7 +71,7 @@
    "host": "playstation.com",
    "extra": [],
    "expired": false,
-   "id": 165
+   "id": 157
   },
   {
    "source": "redakce",
@@ -77,7 +91,7 @@
     }
    ],
    "expired": false,
-   "id": 130
+   "id": 123
   },
   {
    "source": "redakce",
@@ -91,7 +105,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 101
+   "id": 96
   },
   {
    "source": "redakce",
@@ -105,7 +119,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 82
+   "id": 79
   },
   {
    "source": "redakce",
@@ -119,7 +133,21 @@
    "host": "humblebundle.com",
    "extra": [],
    "expired": false,
-   "id": 65
+   "id": 62
+  },
+  {
+   "source": "redakce",
+   "category": "Monitory",
+   "product": "Kompletní sada s USB mikrofonem pro streamery",
+   "text": "Kondenzátorový mikrofon Fifine A6T zlevnil na Smarty o 40 % na 899 Kč , jinde se prodává zhruba od 1200 Kč. Za tuto cenu nabízí kompletní sadu včetně kloubového ramene na stůl, antivibračního držáku, pop filtru, 2,5m USB kabelu a praktického dotykového ztlumení i regulace citlivosti přímo na těle. Vadit však může chybějící 3,5mm jack pro monitoring zvuku.",
+   "author": "Hlídač slev",
+   "date": "29. 11. 2026 8:45",
+   "discount": "899 Kč",
+   "url": "https://www.smarty.cz/Fifine-A6T-mikrofon-cerny-4p208158",
+   "host": "smarty.cz",
+   "extra": [],
+   "expired": false,
+   "id": 249
   },
   {
    "source": "redakce",
@@ -133,7 +161,7 @@
    "host": "monitory.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 199
+   "id": 190
   },
   {
    "source": "redakce",
@@ -147,21 +175,7 @@
    "host": "smarty.cz",
    "extra": [],
    "expired": false,
-   "id": 132
-  },
-  {
-   "source": "redakce",
-   "category": "Monitory",
-   "product": "Držák na dva monitory",
-   "text": "Lidl nabízí držák Tronic pro dva monitory v akci za 400 Kč , to je málo i na jednoramennou verzi. Počítejte však s kompromisy. Ramena jsou ve stejné výšce připevněná na jedné ose, a nejsou moc dlouhá, takže se počítá s úhlopříčkami do 28\". Monitor nelze otočit na výšku, jen sklopit a natočit. Hodí se tak hlavně pro dva menší monitory, které se umístí nastálo, a cílem je především ušetřit místo na stole.",
-   "author": "Hlídač slev",
-   "date": "16. 11. 2026 11:45",
-   "discount": "400 Kč",
-   "url": "https://www.lidl.cz/p/tronic-drzak-na-2-monitory-s-uchycenim-ke-stolu/p100409714",
-   "host": "lidl.cz",
-   "extra": [],
-   "expired": false,
-   "id": 119
+   "id": 125
   },
   {
    "source": "redakce",
@@ -175,7 +189,7 @@
    "host": "planeo.cz",
    "extra": [],
    "expired": false,
-   "id": 112
+   "id": 106
   },
   {
    "source": "redakce",
@@ -189,7 +203,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 109
+   "id": 103
   },
   {
    "source": "redakce",
@@ -203,7 +217,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 99
+   "id": 94
   },
   {
    "source": "diskuze",
@@ -231,21 +245,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 83
-  },
-  {
-   "source": "redakce",
-   "category": "Monitory",
-   "product": "Rychlý QHD monitor",
-   "text": "Monitor MSI MAG 275CQDF X24 zlevnil v Alze ze čtyř tisíc na 2990 Kč , což z něj činí nejdostupnější model s úhlopříčkou 27\", rozlišením 2560 × 1440 px a frekvencí 240 Hz. Používá prohnutou obrazovku typu VA, láká na rychlou odezvu, dobré barvy a vysoký kontrast. Cílí primárně na hráče.",
-   "author": "Hlídač slev",
-   "date": "9. 11. 2026 10:45",
-   "discount": "2990 Kč",
-   "url": "https://www.alza.cz/27-msi-mag-275cqdf-x24-d13411336.htm",
-   "host": "alza.cz",
-   "extra": [],
-   "expired": false,
-   "id": 79
+   "id": 80
   },
   {
    "source": "redakce",
@@ -259,7 +259,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 71
+   "id": 68
   },
   {
    "source": "redakce",
@@ -279,7 +279,7 @@
     }
    ],
    "expired": false,
-   "id": 57
+   "id": 55
   },
   {
    "source": "redakce",
@@ -293,7 +293,7 @@
    "host": "asome.cz",
    "extra": [],
    "expired": false,
-   "id": 55
+   "id": 53
   },
   {
    "source": "diskuze",
@@ -333,9 +333,15 @@
    "discount": "6990 Kč",
    "url": "https://monitory.heureka.cz/samsung-odyssey-oled-g5-s27fg500su/",
    "host": "monitory.heureka.cz",
-   "extra": [],
+   "extra": [
+    {
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=189797db3578806ac4613dfab5b56b9cb2a913068cb27140a00c9c2848590f6f88804ba20d5d866e25c3f6531f15bf6611890d91be17c669bb65f6185fe3080a31703ed69a00c8c0bd216cfcc242dd4353bc9b550dffa3898a280c8456e8c3ba2586c47186e06f5d26cc10e38e3ec3344b03fe9376386f9030a3a60b6627457cd5a0f114b57ea365ad5b660869f658a87202c93d46a065ce96e6dd6f7c22a3d42f00a7b492ee2037ad0c0baead9a64cc4584293f581dcd4abed3157596b4006ce8751e26d490b7d66eb6659b91fa14f7012802833b073e5bba1cbc4ec87aa276b906f5b0d7472c99ed9277726e36afeffc3ecfe617e45c872f546bd77eb12460e199e33dbeab31f2426114d27d436313f61f4f38f9e72204a2b1682fa59f92e9d29cb51727231ed9037ebef69a66e0812f968f9250f7da2922a6976b3c3fbcb69794b2b4f10483303d8c3a25bce3f5070d3bff80c9caba6d704e634638108e33e5056726e08b4b6fa05707f14980c7020ad2abdb6944c7824fbac641c147c06e7682c5d4510b3640d06a730a179a05550bce734630780a8fa67efdb88b059dd4b724e906d95006a4774be57ab19a9cc95bba5eee24f2e769c5517e06524e429bf9b3a03ade8ddc1e19ece389eb25e2d3dd58c7c72d5e7218e73e85c32013a5cf63caf63a8997eb63430591cc35afab4567564b9e9af9426fb0a67ea5f7acf64c848936977d17207ea959a154303791e4",
+     "host": "serve.affiliate.heureka.cz",
+     "label": ""
+    }
+   ],
    "expired": false,
-   "id": 35
+   "id": 34
   },
   {
    "source": "redakce",
@@ -363,7 +369,7 @@
    "host": "monitory.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=c350606935a8133c1042de0ebfa12ced530ef83e12bff9ccd51f55fd270855a7a7453557a76302f7f695d21c64bd37303bf0a8a2b9fb1701b53bcbaf03f40e83651d0bf9d7649b905bbd0b722a2575904e8a63d161079e0912455a4361fe7f5aa4f8ccacec5449097bd89bc50e22e9d97bbf13f92c0e570619c72f8b91edbe894f139755f2e35a92540210ecd832085bc0c48d97137712cf978bb5ff86038c611aada0167ec52353de496871cfc3993a8c5d34aaf6a62eef7d8f8299a6efacfec254bf26cc25ffb65b2f43d1bfecf18429153d51b05258bd29e5fc342876393ed65e82919a23f975482528353c32702464f210466a528a5801c98f87b3afefb5f330732501890fa696722c4f943baaf7dfcdd984be309554baecd0f92e023b4785230646aa6d43605c9d185c2718d9215043d8f3f6313f9fb54142783d6d6f1a11c1238e0d6b8a50c95d236214bb34f769d4794c27b2b9940486bb30cbf019efcc8a60113cc8847e49bc056480d6058462062843231dcda49b122bb65e3c4142d96d706338273fc4697a977375ac3cdd3becf448a8d94f744ac3dc423357053d837fd92071cae6a522575e488728bfe196c8c5d5b6d7c172b94d79cb16f556d386fa47c809884ba317db7057ff1d5998fc87a604b2f17bda54e843d14f3724379bd266eb60c5f638793873dd26f621132e3c348b2eefcb248a15512a02be2368",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=104bda2b72b97facc4e970bb38582e4afeeead5eab16550edfaa4709143c0c630a5fe241041ebadf241bca180315e2a65a987155efd765f706233c829216ff7b22fabb1ec635af2af069bab86f879b9aa2a5769e0ecbb27c40e4f023e1f6efcbf7de0e78fd1a77f196d1cc2cf00403e32dcc9b638e145a8df558c0a951a6f93c0675d54652e078fe6beac98212b673ebd1740ab33c11d28b19008576e33212f2e528b5f1097a30162e2d1767f5e3d935f77987718217f8a2de89c04637e416d2c29c686ed67471137367b5bac7337756b66c3bbb58a9c23b13f8ce7a45284f5605767de7679a8b635ce0c08a33de5dc175f45510061a23275a6ed0a215b91665a09d7e85fee8d4c5bb323f7a990f5523c1d7f2dfb4427ee5d8bf57c68a1b2b4978c4c93fb64bd2bd2176b064c8f2165781fca0c320617415c905eb6475a6130b4de1006ca5104ae774ae47825ac372a0a3ead8b77ecf4cb4ce6876d3e96d05c038593955e9006fa5251b9e1c7215823b830fc8d4af904492d88afb7b669d639248e88f2b3a9a91c9af4c3b517b45e79c2cde28eb3c2f3cec428edb68e28c3c4fbae1dd5933a946f48a7851a27758a5de0bc6d4cbfded0e9935a64f092e911ebb451d6877496f88352a5a9e0c2f1908b6bbbfa2c26ad839176420797764cfed9e207c1e0748757291d2661a26094335b02ec22a00cfb5195b2bc68f71052f5998",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
@@ -411,7 +417,7 @@
    "host": "alza.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=e073131a590589589a102c08ad587f04c6887d4c2ce013a896b09fae86991284b302fc6bc001d27fc1eb0127c162e41303ec8f6ca9dce186a71070758e91ccb0350f0f9499fd428bd11bb3f65d8dce65f2d34ffede464ce998ba87e03e6f59d9b99be8d126cd63adc3c9497c297c02480c13723e597bf3947fd561cb3197f0b86c5a225f52d25c061517444f8513c94a51b2bb3627d63e962e11211e96ea0a503a39ac65b7ea22b0599bb91b0b3c1d0547b2ca44e07a4c5a46c1618becdd7067c7963aea093dc0fc6582a90f9138ba9bb33ed08cdd8599f0d4e0487039592b84b728bb81357ed710f9ae6f8617bc34b990baa5f4c5689a84f3df44320afd6041998be4f004de8a3d0288380e2da08a005046bac8d84d776948715ed96a9304b2dc41bdda4cca62659b4cb02f7894719fec9c3833fbf8bec63f7f1ea97c0a441a9700b32db90461e7e27cbb771d83c535ebe35ae78ec79c127edf005c410a6cde482ecace5aecbd893a56aa30150c5fc791689f57d4bae39ac19f74dcbbf2c3554126ce5c84b603c28b9a6daf7fb41f093de29c6457d48bed25381e5d2aac444e35d93ec7b49ca9e0b23db92a50538311339feb1cc0153b7d457121bba1811f37ff0841d3df7a384212bfb4ef351e7a8b6d3b094007465aefae9fb89095d407a8bc852f3dfce4d54cb8ab8464e375a6625a053e4398e14bce7379040a4cd12b88",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=f5fa01b376bfd055a4eb8e099ac997a175076b4d88665fd358623d8947b52f1964a6fcb6e2363659f432cdb6c3736778d03729431d60a786f623df53374d729dfbda7f95e58af4e8c5aea5df5b6d07a917325acf18adf2e4ceac9d424adea03639e2013b20597796c596decd1cca0c25bed8e5ec791742c27812e9d6528f8ec92f5964e6f73488510aafb513a3ac431f713be8eccbba4665e1eb5269366e36ece46692e1d44330176dc1a4e1a74fc623c57db0ccd5277347da53d906fcfe00a4dc0601f943b6b63f13491c092c5036ab24ebd93fe85f37f6ca3af0fe25539189b78593ac627d7c448f775319168106d8eeedcebad2d114976383b93a2736dd60a313a502821ab06a6c5715d12ffaa9890e07eb90aec0b83052d02e2589a1dce8847a91172debc3e09068f093edc08b9a136edf8f4c7f0b8c3d278f622dd6aecda0847522b86969adc97cc3478b0a845b120c801dae254ca660adb94a11b8f218a1c8ddc5be18d83e4fd1f9e84376adb50d6d62ff0080ced5f6fcbb9660024208f61971924a962f9d310d04884e09910a7ebd8b8b73ed3790c9371cac6efd7745abb4ebce970c22f53efcd5e9ecbe759e91b77feb3f33ef5d2d480c95e08bb8cc641652ce902d8ac78f520ce8e4e978286ce63b2feea8500f69175c5e0beaa26419eba5b101aa9a4ee412ab67445df1365e066416813b2e05b22c2a75e9642f6c",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
@@ -435,6 +441,132 @@
   },
   {
    "source": "redakce",
+   "category": "Monitory",
+   "product": "Držák na dva monitory",
+   "text": "Lidl nabízí držák Tronic pro dva monitory v akci za 400 Kč , to je málo i na jednoramennou verzi. Počítejte však s kompromisy. Ramena jsou ve stejné výšce připevněná na jedné ose, a nejsou moc dlouhá, takže se počítá s úhlopříčkami do 28\". Monitor nelze otočit na výšku, jen sklopit a natočit. Hodí se tak hlavně pro dva menší monitory, které se umístí nastálo, a cílem je především ušetřit místo na stole.",
+   "author": "Hlídač slev",
+   "date": "16. 11. 2026 11:45",
+   "discount": "400 Kč",
+   "url": "https://www.lidl.cz/p/tronic-drzak-na-2-monitory-s-uchycenim-ke-stolu/p100409714",
+   "host": "lidl.cz",
+   "extra": [],
+   "expired": true,
+   "id": 112
+  },
+  {
+   "source": "redakce",
+   "category": "Monitory",
+   "product": "Rychlý QHD monitor",
+   "text": "Monitor MSI MAG 275CQDF X24 zlevnil v Alze ze čtyř tisíc na 2990 Kč , což z něj činí nejdostupnější model s úhlopříčkou 27\", rozlišením 2560 × 1440 px a frekvencí 240 Hz. Používá prohnutou obrazovku typu VA, láká na rychlou odezvu, dobré barvy a vysoký kontrast. Cílí primárně na hráče.",
+   "author": "Hlídač slev",
+   "date": "9. 11. 2026 10:45",
+   "discount": "2990 Kč",
+   "url": "https://www.alza.cz/27-msi-mag-275cqdf-x24-d13411336.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": true,
+   "id": 76
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Cestovní GaN adaptér se samonavíjecím kabelem",
+   "text": "Univerzální cestovní adaptér Epico UltraBoost Universal GaN v titanovém provedení zlevnil v Alze na 1099 Kč , zatímco ve většině českých e-shopů se stále prodává za původních 1 699 Kč. Díky výsuvným vidlicím pokryje zásuvky v EU, UK, USA i Austrálii a nabídne celkový výkon až 70 W pro nabíjení notebooků i mobilů. Obsahuje dvojici portů USB-C, dva klasické USB-A a vestavěný 70cm samonavíjecí kabel USB-C.",
+   "author": "Hlídač slev",
+   "date": "29. 11. 2026 9:45",
+   "discount": "1099 Kč",
+   "url": "https://www.alza.cz/epico-ultraboost-universal-gan-70w-cestovni-adapter-eu70-titanova-d12797013.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": false,
+   "id": 250
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Certifikovaný Thunderbolt kabel",
+   "text": "Kabel značky Ivanky s podporou Thunderboltu 5 je Amazonu jen za 624 Kč , v Česku neseženete jiný levnější s oficiální certifikací pro tento standard. Má 100 cm a díky certifikaci zaručeně přenese výkon až 240 W a data rychlostí 80 Gb/s v obou směrech, případně 120/40 Gb/s. Hodí se i jako kvalitní kabel pro připojení k počítačům, které podporují USB4. Nejčastěji jej využijete pro spojení s monitorem, dokovací stanicí nebo rychlým diskovým polem. Jiné podobné kabely stojí klidně přes 1000 Kč.",
+   "author": "Hlídač slev",
+   "date": "29. 11. 2026 7:45",
+   "discount": "624 Kč",
+   "url": "https://www.amazon.de/dp/B0DS4JTKSM?tag=zivecz-21&creatorsDisableRedirect=true",
+   "host": "amazon.de",
+   "extra": [],
+   "expired": false,
+   "id": 248
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Maličká powebanka",
+   "text": "Powerbanka INIU P50 s kapacitou 10 000 mAh zlevnila na Amazonu o 19 % na 804 Kč . V Česku se ani neprodává, což je škoda. Je to totiž jedna z nejmenších powerbank s touto kapacitou. Při hmotnosti pouhých 160 gramů a rozměrech zhruba 8,4 × 5,1 × 2,5 cm nabízí vysoký výkon až 45 W pro rychlé nabíjení mobilů i menších notebooků, dvojici portů USB-C a jeden USB-A. V ceně je i opletený USB-C kabel sloužící zároveň jako poutko.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 16:45",
+   "discount": "804 Kč",
+   "url": "https://www.amazon.de/dp/B0DQD457KX?tag=zivecz-21&creatorsDisableRedirect=true",
+   "host": "amazon.de",
+   "extra": [],
+   "expired": false,
+   "id": 245
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Nejvýkonnější alzácká svítilna",
+   "text": "Odolná ruční svítilna Campgo Wildfire 5500 zlevnila v Alze o čtvrtinu na 989 Kč . V hliníkovém těle s krytím IP67 ukrývá vyměnitelný 5000mAh akumulátor s výdrží až 99 hodin v úsporném režimu, nabíjení přes USB-C a magnet v zadní krytce pro přichycení na kov. Výkon činí až 5500 lumenů, přičemž dosvítí až na 340 m. Má další čtyři režimy svícení plus blikání a SOS.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 14:45",
+   "discount": "cca -25 %; 989 Kč",
+   "url": "https://www.alza.cz/sport/campgo-wildfire-5500-d13581289.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": false,
+   "id": 243
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Rychlá skládací nabíječka 3v1 s Qi2.2",
+   "text": "Skládací hliníková nabíječka Cubenest 3v1 SQ312 Ultra zlevnila v e-shopu výrobce o třetinu na 2099 Kč , což je aktuálně nejnižší cena na českém trhu. Díky podpoře nejnovějšího standardu Qi2.2 a MagSafe zvládne dobíjet kompatibilní iPhony výkonem až 25 W (z 0 na 50 % za 25 minut) a současně podporuje rychlonabíjení hodinek Apple Watch i sluchátek AirPods. V balení i kabel a 45W síťový adaptér.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 18:45",
+   "discount": "cca -33 %; 2099 Kč",
+   "url": "https://www.cubenest.cz/p-954/3v1-qi22-magsafe-nabijecka-sq312ultra",
+   "host": "cubenest.cz",
+   "extra": [],
+   "expired": false,
+   "id": 231
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Výkonná powerbanka",
+   "text": "Powerbanka Hama Power Pack s kapacitou 24 000 mAh teď v Alze stojí 1129 Kč , o 40 % levněji než normálně. Nabízí dvojici USB-C, jeden USB-A, přehledný displej zobrazující aktuální výkon a v balení nechybí ani 50cm kabel. Do jednoho USB-C umí pustit až 140 W, při využití všech tří konektorů se výkon rozloží na 65 + 65 + 18 W. Vysoký výkon si ale vybírá daň v podobě rozměrnějšího těla o hmotnosti 639 gramů.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 15:45",
+   "discount": "1129 Kč",
+   "url": "https://www.alza.cz/hama-power-pack-high-power-150-w-d13610254.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": false,
+   "id": 225
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Cyklosvětlo s funkcí powerbanky",
+   "text": "Přední světlo na kolo Magene AT1600 zlevnilo na CZC na dosud nejnižších 1399 Kč , jinde je o několik stovek dražší. Nabízí vysoký světelný tok až 1600 lumenů, 5000mAh baterii s výdrží až 85 hodin, kterou lze přes USB-C využít i jako nouzovou powerbanku. Světlo se přes Bluetooth a ANT+ dá přímo ovládat z cyklopočítačů Garmin či Magene.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 14:15",
+   "discount": "1399 Kč",
+   "url": "https://svetla-na-kolo.heureka.cz/magene-at1600-predni-cerne_2/",
+   "host": "svetla-na-kolo.heureka.cz",
+   "extra": [],
+   "expired": false,
+   "id": 222
+  },
+  {
+   "source": "redakce",
    "category": "Nabíječky, kabely a příslušenství",
    "product": "100W nabíječka Anker",
    "text": "Síťový adaptér Anker s výkonem 100W zlevnil na Mobil Pohotovosti z šestnácti stovek na 989 Kč (včetně dopravy zdarma). Nabízí dvojici konektorů USB-C, jeden klasický port USB-A a celkový výkon až 100 W, takže utáhne i notebooky. Nechybí displej ukazující zatížení, v balení je také oboustranný céčkový kabel.",
@@ -445,7 +577,7 @@
    "host": "nabijecky-pro-mobilni-telefony.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 222
+   "id": 213
   },
   {
    "source": "redakce",
@@ -459,7 +591,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 218
+   "id": 209
   },
   {
    "source": "redakce",
@@ -479,35 +611,21 @@
     }
    ],
    "expired": false,
-   "id": 204
+   "id": 195
   },
   {
    "source": "redakce",
    "category": "Nabíječky, kabely a příslušenství",
    "product": "Legendární Dremel",
-   "text": "Akumulátorová přímá bruska Dremel 8250 se na německém Amazonu (s doručením do Česka zdarma) prodává 3959 Kč , v Česku nejde pod pět tisíc. Brusku pohání bezuhlíkový motor, nabízí srovnatelnou sílu jako nejsilnější síťové modely značky. V balení jsou dva akumulátory, nabíječka a kufřík plný příslušenství pro přesné řezání, broušení, frézování i gravírování.",
+   "text": "Akumulátorová přímá bruska Dremel 8250 se na německém Amazonu (s doručením do Česka zdarma) prodává 4601 Kč , v Česku nejde pod pět tisíc. Brusku pohání bezuhlíkový motor, nabízí srovnatelnou sílu jako nejsilnější síťové modely značky. V balení jsou dva akumulátory, nabíječka a kufřík plný příslušenství pro přesné řezání, broušení, frézování i gravírování.",
    "author": "Hlídač slev",
    "date": "25. 11. 2026 9:45",
-   "discount": "3959 Kč",
+   "discount": "4601 Kč",
    "url": "https://www.amazon.de/dp/B0F1DKQ351?tag=zivecz-21&creatorsDisableRedirect=true",
    "host": "amazon.de",
    "extra": [],
    "expired": false,
-   "id": 194
-  },
-  {
-   "source": "redakce",
-   "category": "Nabíječky, kabely a příslušenství",
-   "product": "Držák na notebook",
-   "text": "Máte-li na stole alternativní držák na monitor s rameny a chcete místo monitoru na jedno rameno zavěsit notebook, bude se vám hodit tento stojan AlzaErgo Laptop Mount . Alza jej teď nabízí s 32% slevou za 229 Kč , předplatitelé AlzaPlus+ ale zaplatí jen 183 Kč. Je kompatibilní s VESA držáky 75 x 75 nebo 100 x 100. Udrží 12\" až 18\" notebooky, má protiskluzové podložky a nastavitelná madla, která udržují zařízení na místě.",
-   "author": "Hlídač slev",
-   "date": "24. 11. 2026 11:45",
-   "discount": "-32 %; 229 Kč",
-   "url": "https://www.alza.cz/alzaergo-laptop-mount-o115-stribrny-d13042044.htm",
-   "host": "alza.cz",
-   "extra": [],
-   "expired": false,
-   "id": 184
+   "id": 185
   },
   {
    "source": "redakce",
@@ -521,7 +639,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 182
+   "id": 174
   },
   {
    "source": "redakce",
@@ -535,7 +653,7 @@
    "host": "smarty.cz",
    "extra": [],
    "expired": false,
-   "id": 181
+   "id": 173
   },
   {
    "source": "redakce",
@@ -549,7 +667,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 179
+   "id": 171
   },
   {
    "source": "redakce",
@@ -563,21 +681,7 @@
    "host": "eshop.o2.cz",
    "extra": [],
    "expired": false,
-   "id": 110
-  },
-  {
-   "source": "redakce",
-   "category": "Nabíječky, kabely a příslušenství",
-   "product": "Levná nabíječka pro dvě zařízení",
-   "text": "V Alze koupíte síťový adaptér Choetech s celkovým výkonem 30 W jen za 139 Kč , běžně stojí dvojnásobek. Má dva výstupy. Do USB-C umí pustit plných 30 W, do USB-A až 18 W. Hodí se hlavně pro nabíjení úspornějších zařízení, kapesní konzole, připojení bezdrátové nabíjecí podložky apod.",
-   "author": "Hlídač slev",
-   "date": "13. 11. 2026 13:45",
-   "discount": "139 Kč",
-   "url": "https://www.alza.cz/choetech-a-c-pd30w-wall-charger-d13090794.htm",
-   "host": "alza.cz",
-   "extra": [],
-   "expired": false,
-   "id": 106
+   "id": 104
   },
   {
    "source": "diskuze",
@@ -624,13 +728,13 @@
      "label": "749 Kč"
     },
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=a84d0a4524e5f3381dd3fcaf1a0d9f77d7f7df27e080b68d21d3f6b3dc184c4845fe1491ca08da109eda62583a09364cc7c262dc2b70857d09be1ee0ccd576f98ef804ebc2a80659fecbbd2380dd5a7c889326d53838872d963b5d16e38cd0e2f7f28d489339fe12d8fb48098f3fe3bd02df9a047c566be501f870d6470a8a245e54c22d559ee1901a98c05af4ece23b2bb812a7d9f2c0afe8766896de96e490a669398cbe71f8017d31eb13d46b0da62539e509d23eafd06a0b41db79520a798c1a1444afac8c9b2ddf4d4bfe23ad9eda1fff519f64d16118cc458c21030c7c2314710cacd7498a062d3c4986f4e441466e85f777bca138645aeb7363f73e21b2e3224d3033a964679af1b911f9242a960b9089f8bc78548af2ff525d6026c056b8b89a5a691573454e749ca0cf1d7d10b5b56bf3f8843d338f2096fd38e8f0a5adb32a902bcd48328d06129e9e933e0006efdf0a7a968cab640b87c001b0ffaf2daafe848d48b9202c755c3065aee6e30674678a6eeecd5b625305df1c6883a0274edb629709426e3c5ca3cd1bbe1d166b905f6a22f1e71f4a8beef1e480dcef242f7ca31774a12bde214e262c906305a3e01056d79042fe21aa9d28f0db9b20e40a3479ec30ee4301b598b63edfbf7efe9853870e2ac25be23e3a522f429d578bc21214c4acaa930b0cd54f2cfa80ff1c5231d76c50917d437023caad1f21b4ea04b496f07fd8fbb3a8270b851868ba8c312a6283af57bcc17bd7deae3c3d2d9ba2fcfec00f4ee9daccbc52d6d0ac",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=6cecc910fd9088ddde10dd1ac69724d312cdf4d0822f9942fcb4d1cc43c03c7df942b5b788c2e927b313982510138eb8a08ba8a1de5d1d9385825179a54eff8eade1c4e43bb5026abc23a030b1d24c5a1f47cd3241d6c080222d6746188a9c164c4c5d3839e98edec3fc5a89071ad3a4a4499ee04c68649cef749041b89d9352f9e54ee87aa42bab1fbf250899fc140ba83bd602b2652d6a8ee1b81ea78a7b96b7d814014e74c44790deea8e62f0996797ef4d4d495df5ebd14769ebc7f923df499dc9b54113cda9604c0b629fdfe12923769881fcc852bfe3a68742b197456598eb62aadeb9aa68ee70c612aca6d44993ea4d5d0c97e86d63f44ff269ff210f3011307d7f8c9aac7033f529af29d420094029178ab4808f929979208efe7921b094db213270c513df3e42b55f28d09607f6a2969668eb044de8db5b2fd25bf257fddd13f0539f9c725f3e762b27e07850138adc43db529d8f921cc3d4c7a63edd5f8d62e094e623303d92b1f9f3d6a48e67b0271cd01b128f64218c03384cfd8730395fe9a7568a5c267203116e99554b2bc26feed2404e78d65511de1b78503eaa9ebc19ae61c259067d5d2e3e0fd0ce1949e2b16f25e3b4292a2895ff42c30954a8061fac4a5e7e7f84bea0c7b503dff879cf792e9cf6e4c5e1846c3138ecfe6c5ce643b912b0784e2c1dde632554678c087cde9b07c9eba892e0b3e935199a4eed6f36f6250addba93c68364ae92958760502ab38852645f49cf98c9b04b84753bab9300e4dabebd3522a618c790",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 100
+   "id": 95
   },
   {
    "source": "diskuze",
@@ -645,20 +749,6 @@
    "extra": [],
    "expired": false,
    "id": 2174326
-  },
-  {
-   "source": "redakce",
-   "category": "Nabíječky, kabely a příslušenství",
-   "product": "200W nabíječka Anker",
-   "text": "Stolní adaptér Anker Prime s výkonem 200 W zlevnil v Alze a dalších obchodech o třetinu na 1390 Kč . Má celkem šest výstupních konektorů, dvě áčka, čtyři céčka. Podporuje USB Power Delivery 3.0 a utáhne i výkonnější notebooky. Do jedno USB-C pustí až 100 W. Výkon se dá optimálně rozdělit na 100 + 70 + 12 + 12 W, případně 65 + 65 + 45 + 25 W, ale najednou lze využít i všechny výstupy.",
-   "author": "Hlídač slev",
-   "date": "10. 11. 2026 15:45",
-   "discount": "1390 Kč",
-   "url": "https://www.alza.cz/anker-prime-charger-200w-6-ports-gan-d12608974.htm",
-   "host": "alza.cz",
-   "extra": [],
-   "expired": false,
-   "id": 89
   },
   {
    "source": "redakce",
@@ -678,7 +768,7 @@
     }
    ],
    "expired": false,
-   "id": 81
+   "id": 78
   },
   {
    "source": "redakce",
@@ -692,7 +782,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 72
+   "id": 69
   },
   {
    "source": "redakce",
@@ -706,7 +796,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 68
+   "id": 65
   },
   {
    "source": "redakce",
@@ -720,13 +810,13 @@
    "host": "nabijecky-pro-mobilni-telefony.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=f1400b1c065cebb512fb1d98da333bb8b3c5ed6b3afe68ad4c6fc52345cc775298e99892de11bd36540fa52a57d9ee7e2f0edbf5b0dc639266b9ab8db552e2a5327b079336ef73ba270f3f49a68694ee46db99bbd205e7d4999d5169b807d2dc8e7e69d666054928517fcad35ceb6522c27c61e2cd66a7d9d4fb10dfe5d3863b3c7db1b1d94ba0bbaca25121ca81c1c167cef2f3632a37db44bf3416478305b0ca75677ed06e3190aeadb73169e66af9e76f05a04ea9049c47a6c2ae7c3ecea0bb58ae657ffdad0f67eb368d9b6048bada2dd10fa76e8744ed045223c95282c59c9e047ace498f5c8cb7e423e60f37568ad89e8661c1b0f93b6fc3c4d5380aa984842185dd3582031323f5fb8777be8b5ae68f5d9be027f05087eb8b9f1702533f948ad0a0aa5abebdb39f20d778b0111cec64a982ff370407f37c422e8e7094a1285be707c17214d041589d0bef44f5e309d758d782066db5b92ce8df5b4c2ca0cc0d4f1e105a80d0f6b8e10cbdcb3e122dcaf8860eb15eeb660e5f0818c4432fabd1c4eb51797977a959ecc5296876e4e90accc47a1d42ad722817c7ae7534ede3d86d6c2e12a0f1fcbac04ab108d0a51772c9125f0ba449b688291eaedfb5ce4719546ae4297af0a774be37530b336f0d07766dba453329294255be7ea5c839de8f09a2b41eecf2979cfd499bef2d44642a78cee9100c83767f8271ebfb40e5125babba948cffdeda87e7e6af11a1",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=0eee10fd15eb448b167a6a3dab3c21c021f050e74ed88d5beb36843271a1f3fb3ce4be644de3670287a1b4345303bbe4bba313bdb89477b3650fa9b7c684b45b2afa366488245fc82ff5c6c69e634382eeb0f1910a7b147470a1419e602ea9472c6a2d6197860422cd179dd230c03ed9cf9df87d0bd347442dc66f3bc5c765f1a6b198e94f2af02d6b27ef12b139975625d62ab6ce540a03817e793efa09d3930e8c3dffc156e513c1a32c73720c304251667c7d2cc0ef16afd6daf12e5c095f6eb8aeec48868e8850e84c9d76c791d63050fb79f9f5b746ffe6aa4581f50678bdf966002d80ae835f251335a309db2c1179a8945e8d6d31e8e84c08b9333bdce34cca4a3d0728d2560b562829fea3d010dbe115ade96519bbe2fe5d3b29e6cec1ecfd7c19398211c1a262c122141de670a3304f49913d30a4d5122545bf83853d00683c97124ee0b82bed40668d1022950b793377954c0d5ef7aeef1ba44b11556a04a7be6cc101716e6ed1565c1168462012d10487300c2e465d5cc25cfdff4099267c622f1227c051f7eaf6f247b43199d756dc3c0fc2361cbc90e4640774b2ad8a32dc57146e3512c92e7e2f7b1d61314add8dac36624c5f2140a38f9f2477f6bc91ffcaf9ea6cc0bb83c254968e8bdecb9e3b2dcbb910ebde86081a344fc740f9dbc0a7e3a7b6b96fab0b5226995908dc55c44efd1559911d7a7cd8a2ad010dca42d8807082b5121f1df13a9afe",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 53
+   "id": 51
   },
   {
    "source": "redakce",
@@ -740,7 +830,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 40
+   "id": 39
   },
   {
    "source": "redakce",
@@ -759,16 +849,92 @@
   {
    "source": "redakce",
    "category": "Nabíječky, kabely a příslušenství",
-   "product": "Magnetická powerbanka Anker",
-   "text": "V Alze teď koupíte powerbanku Anker 633 s 37% slevou za 1490 Kč . Má kapacitu 10 000 mAh, bezdrátové nabíjení s výkonem 15 W a certifikacemi MagSafe i Qi2. Přes USB-C pak umí pustit až 27 W. Disponuje také displejem a výklopným stojánkem.",
+   "product": "Levná powerbanka",
+   "text": "Powerbanka Swissten Worx Pro s kapacitou 20 000 mAh zlevnila na Alze na historicky nejnižších 399 Kč . Nabízí dvojici výstupů USB-A, jeden obousměrný port USB-C. Kvůli základnímu maximálnímu výkonu 10,5 W (5 V / 2,1 A) a vyšší hmotnosti 408 gramů se ale hodí spíše jako cenově dostupná zásobárna energie na cesty než pro rychlonabíjení moderních smartphonů. Může také napájet různé senzory, minipočítače a další úsporná zařízení.",
    "author": "Hlídač slev",
-   "date": "18. 11. 2026 12:45",
-   "discount": "-37 %; 1490 Kč",
-   "url": "https://www.alza.cz/anker-633-magnetic-wireless-power-bank-10000mah-15w-27w-usb-c-black-d12283346.htm",
+   "date": "27. 11. 2026 13:15",
+   "discount": "399 Kč",
+   "url": "https://www.alza.cz/swissten-20000-mah-worx-pro-cerna-d12796915.htm",
    "host": "alza.cz",
    "extra": [],
    "expired": true,
-   "id": 137
+   "id": 220
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Nabíječka do auta",
+   "text": "Adaptér do autozapalovače Swissten CL Metal zlevnil na Alze o 58 % na 179 Kč , nikde jinde jej levněji nekoupíte. Odolné kovové tělo ukrývá port USB-C a USB-A, do obou umí pustit 18 W. Nabíječka tak zvládne rychle dobíjet dvě zařízení současně, podporuje standardy USB Power Delivery a Quick Charge 3.0.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 12:15",
+   "discount": "179 Kč",
+   "url": "https://www.alza.cz/swissten-cl-adapter-power-delivery-usb-c-quick-charge-3-0-36w-metal-cerna-d6339385.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": true,
+   "id": 218
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Držák na notebook",
+   "text": "Máte-li na stole alternativní držák na monitor s rameny a chcete místo monitoru na jedno rameno zavěsit notebook, bude se vám hodit tento stojan AlzaErgo Laptop Mount . Alza jej teď nabízí s 32% slevou za 229 Kč , předplatitelé AlzaPlus+ ale zaplatí jen 183 Kč. Je kompatibilní s VESA držáky 75 x 75 nebo 100 x 100. Udrží 12\" až 18\" notebooky, má protiskluzové podložky a nastavitelná madla, která udržují zařízení na místě.",
+   "author": "Hlídač slev",
+   "date": "24. 11. 2026 11:45",
+   "discount": "-32 %; 229 Kč",
+   "url": "https://www.alza.cz/alzaergo-laptop-mount-o115-stribrny-d13042044.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": true,
+   "id": 176
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "Levná nabíječka pro dvě zařízení",
+   "text": "V Alze koupíte síťový adaptér Choetech s celkovým výkonem 30 W jen za 139 Kč , běžně stojí dvojnásobek. Má dva výstupy. Do USB-C umí pustit plných 30 W, do USB-A až 18 W. Hodí se hlavně pro nabíjení úspornějších zařízení, kapesní konzole, připojení bezdrátové nabíjecí podložky apod.",
+   "author": "Hlídač slev",
+   "date": "13. 11. 2026 13:45",
+   "discount": "139 Kč",
+   "url": "https://www.alza.cz/choetech-a-c-pd30w-wall-charger-d13090794.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": true,
+   "id": 101
+  },
+  {
+   "source": "redakce",
+   "category": "Nabíječky, kabely a příslušenství",
+   "product": "200W nabíječka Anker",
+   "text": "Stolní adaptér Anker Prime s výkonem 200 W zlevnil v Alze a dalších obchodech o třetinu na 1390 Kč . Má celkem šest výstupních konektorů, dvě áčka, čtyři céčka. Podporuje USB Power Delivery 3.0 a utáhne i výkonnější notebooky. Do jedno USB-C pustí až 100 W. Výkon se dá optimálně rozdělit na 100 + 70 + 12 + 12 W, případně 65 + 65 + 45 + 25 W, ale najednou lze využít i všechny výstupy.",
+   "author": "Hlídač slev",
+   "date": "10. 11. 2026 15:45",
+   "discount": "1390 Kč",
+   "url": "https://www.alza.cz/anker-prime-charger-200w-6-ports-gan-d12608974.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": true,
+   "id": 85
+  },
+  {
+   "source": "redakce",
+   "category": "Počítače a notebooky",
+   "product": "Fototiskárna Canon",
+   "text": "Amazon prodává dobrou fototiskárnu Canon Selphy QX20 za 2421 Kč , u nás typicky stojí o tisíc korun víc. Používá termosublimační technologii, tiskne ve formátu 10 x 15 cm s rozlišením 300 dpi. Podporuje připojení přes USB a Wi-Fi. Fotky zní jsou jako z laboratoře a mají ochranu proti vyblednutí nebo otiskům prstů. V balení je 20 papírů.\n\nAmazon má v akci nejvýhodněji ze všech i balení šedesáti papírů. Sada Canon XC-60L stojí 923 Kč . Jedna fotka tak vyjde na 15,40 Kč.",
+   "author": "Hlídač slev",
+   "date": "29. 11. 2026 10:45",
+   "discount": "2421 Kč; 923 Kč",
+   "url": "https://www.amazon.de/dp/B0DG8LFP8V?tag=zivecz-21&creatorsDisableRedirect=true",
+   "host": "amazon.de",
+   "extra": [
+    {
+     "url": "https://www.amazon.de/dp/B0DG8R5JTQ?tag=zivecz-21&creatorsDisableRedirect=true",
+     "host": "amazon.de",
+     "label": "923 Kč"
+    }
+   ],
+   "expired": false,
+   "id": 251
   },
   {
    "source": "redakce",
@@ -782,7 +948,7 @@
    "host": "planeo.cz",
    "extra": [],
    "expired": false,
-   "id": 214
+   "id": 205
   },
   {
    "source": "redakce",
@@ -796,21 +962,7 @@
    "host": "humblebundle.com",
    "extra": [],
    "expired": false,
-   "id": 209
-  },
-  {
-   "source": "redakce",
-   "category": "Počítače a notebooky",
-   "product": "Notebook s RTX Spark s 64 GB paměti",
-   "text": "Lenovo Yoga 9 teď v Alze díky akci na Black Friday a cashbacku můžete mít za 89 989 Kč . Jde o nejlevnější notebook s výkonným čipem Nvidia RTX Spark N1X a 64 GB sjednocené paměti, což je dobrá kombinace pro běh lokální umělé inteligence. Notebook je i v jiných ohledech velmi dobře vybaven. Nabízí krásný dotykový 16\" OLED s rozlišením 2880 x 1800 px a frekvencí 120 Hz. Má 1TB úložiště, podsvícenou klávesnici s numerickým blokem, Wi-Fi 7, Windows 11 Pro, hodně konektorů a to vše se vešlo do ani ne dvoukilového těla.",
-   "author": "Hlídač slev",
-   "date": "26. 11. 2026 11:45",
-   "discount": "89 989 Kč",
-   "url": "https://www.alza.cz/lenovo-yoga-9-2-in-1-nvidia-rtx-spark-n1x-6144jadrova-gpu-20jadrovy-cpu-64gb-unified-memory-d13573069.htm",
-   "host": "alza.cz",
-   "extra": [],
-   "expired": false,
-   "id": 208
+   "id": 200
   },
   {
    "source": "redakce",
@@ -830,7 +982,7 @@
     }
    ],
    "expired": false,
-   "id": 205
+   "id": 196
   },
   {
    "source": "redakce",
@@ -850,7 +1002,7 @@
     }
    ],
    "expired": false,
-   "id": 201
+   "id": 192
   },
   {
    "source": "redakce",
@@ -864,7 +1016,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 187
+   "id": 178
   },
   {
    "source": "redakce",
@@ -889,7 +1041,7 @@
     }
    ],
    "expired": false,
-   "id": 176
+   "id": 168
   },
   {
    "source": "redakce",
@@ -903,7 +1055,7 @@
    "host": "datart.cz",
    "extra": [],
    "expired": false,
-   "id": 170
+   "id": 162
   },
   {
    "source": "redakce",
@@ -917,7 +1069,7 @@
    "host": "",
    "extra": [],
    "expired": false,
-   "id": 167
+   "id": 159
   },
   {
    "source": "redakce",
@@ -937,21 +1089,7 @@
     }
    ],
    "expired": false,
-   "id": 161
-  },
-  {
-   "source": "redakce",
-   "category": "Počítače a notebooky",
-   "product": "Herní notebook za 18 tisíc",
-   "text": "CZC prodává MSI Cyborg 15 za 17 630 Kč . Jde o jeden z nejlevnějších herních notebooků s dedikovanou grafickou kartou. Má Full HD displej s frekvencí 144 Hz, osmijádrový procesor Core i5-13420H, 16 GB RAM, 1 TB SSD a podsvícenou klávesnici.",
-   "author": "Hlídač slev",
-   "date": "20. 11. 2026 15:45",
-   "discount": "17 630 Kč",
-   "url": "https://notebooky.heureka.cz/msi-cyborg-15-a13ve-1693xcz/",
-   "host": "notebooky.heureka.cz",
-   "extra": [],
-   "expired": false,
-   "id": 160
+   "id": 153
   },
   {
    "source": "redakce",
@@ -981,7 +1119,7 @@
     }
    ],
    "expired": false,
-   "id": 141
+   "id": 133
   },
   {
    "source": "redakce",
@@ -1006,27 +1144,7 @@
     }
    ],
    "expired": false,
-   "id": 128
-  },
-  {
-   "source": "redakce",
-   "category": "Počítače a notebooky",
-   "product": "Nejlepší notebook za 15 tisíc",
-   "text": "Mall prodává Asus Vivobook 16 X1605VA za 14 690 Kč . Jde o verzi s kvalitním 16\" OLEDem s rozlišením 1200p, 14jádrovým procesorem Intel Core 9 270H, 16 GB RAM a 512GB SSD. Nabízí čtečku otisků, podsvícenou klávesnici, v ceně je i Windows 11 Home a 68W nabíječka. Skvěle vybavený stroj, který na dnešní poměry ani moc nestojí.",
-   "author": "Hlídač slev",
-   "date": "11. 11. 2026 14:45",
-   "discount": "14 690 Kč",
-   "url": "https://notebooky.heureka.cz/asus-vivobook-16-x1605va-oled2842w_2/",
-   "host": "notebooky.heureka.cz",
-   "extra": [
-    {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=f6143907be6e04879386e2368d6ff1fdcc98cc28deb429d0b959078357b79a964eb4e97aeb0c446aa8ba7788da1a9ed102f02d338b62171619454ce2721678062993899b221e21f7629428e6d21b845bee394669ba5018bc9fc1bf527b9e306ac86546308459976170127f8f9ab160e41741179a23e0e148e25a08b97e2e5008b118bda4f83947d71fd97a9903fd6007b9e10f1522610eafdc5de43d9ca98b22f3d10bba0ee671505a12e5214095ae5c8d60f474f46737d220ef96e383eec426f4d1a4294990d1818609b499a9869e92d9c78c457184e0c0b2e246c90fe1d74260f3884809eff669a2cae3fbf2f1b09bfec6b1266ba125062cf7ee8c02e4860b1748cc29c9c047b1f55d54526fac322c7dded84d95a06b31f8d5aa3793e657521e5c53749845ed6f178d4f7b4d387813814ccdf386f71a4467eb6be43fa5ada306b0908be1735ae4beb1d6ae8b6d5e7f3a957d0c616cdea1c9f35c253377e7a13dd3490e28009574c570c139fa3d1666e5946cceac51d71fdfc553c3e53a3e9bcda1030950e6f186869b9db0cb969fc0bb8a64d58124a39e727e67098cd7f17cfcf6b26a21353ebda3aa60c4c188ff4b998de5efb012ef06882a37a90bb7381e57fc7fdc3be9f30e4d0c4997eb2cd2325173c6a991e91ef752ead357bf2e0ed3ef21e96b34222867bb2973a4804aeec7bc98e6a2a78be600afd4130ca29bb9b1ed862f9b81140063c4ac9a18c4b16427",
-     "host": "serve.affiliate.heureka.cz",
-     "label": ""
-    }
-   ],
-   "expired": false,
-   "id": 97
+   "id": 121
   },
   {
    "source": "redakce",
@@ -1040,7 +1158,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 96
+   "id": 92
   },
   {
    "source": "redakce",
@@ -1054,21 +1172,7 @@
    "host": "notebooky.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 94
-  },
-  {
-   "source": "redakce",
-   "category": "Počítače a notebooky",
-   "product": "MacBook Pro s Windows",
-   "text": "Asus Zenbook A16 s výkonným armovým čipem Snapdragon X2 Elite Extreme, 24 GB RAM a 512GB SSD se ještě nedávno prodával za skoro padesát tisíc. Teď je v Alze za 34 990 Kč . Nabízí luxusní hliníkové tělo, skvělý 16\" OLED s rozlišením 2880 × 1800 px a frekvencí 120 Hz. Láká i na velký akumulátor a dlouhou výdrž při kancelářské práci. Váží přitom jen 1,2 kg.",
-   "author": "Hlídač slev",
-   "date": "10. 11. 2026 14:45",
-   "discount": "34 990 Kč",
-   "url": "https://www.alza.cz/asus-zenbook-a16-ux3607oa-oled110w-zabriskie-beige-d13432695.htm",
-   "host": "alza.cz",
-   "extra": [],
-   "expired": false,
-   "id": 88
+   "id": 90
   },
   {
    "source": "redakce",
@@ -1082,33 +1186,33 @@
    "host": "smarty.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=996cdb56af17d60b358b0e55c490bb43521680767c17e0fec4d7b2d298e270483b3112aa55e952c7d7db41e570fc9f7bd16c7be3697415a0f848ab8e82ca0c1ab04736fa6d6adf4cf483ecd186d9d3ead77f758e825018d5dc3aeb57b13df158f1fd341be34a48df933cc76f6f51b2730ed6dfe3f03a5778ec089576197656cabef15ef88a3d59405f4933d324824f65cb039dd5a903548094c158110c2b61e609653bcf38c1360a9dce51630074741c627448e2f2c7ef45e5ef5392c12cd2cbbc0cc5e4c548c04da95cc8daefbba5596e0b6358fcdd6eec453c3ca3c1f39b2342e651f867b6209c30128fbb4685eebd018787a3dc4c5bc80072cfaa1f7af3d56e7198670dfd93cab0400f675a2af663b81fb0fcfdb5906f4815b877748ad7bf255395bdba972986d05f0c6cb04689f67d4478063ab93a19b563e14dcb95d7dee45c1d73e3eb2dd7dda5cbcd53198b462141d9b08809d7b36e10eefe88c6e2d62918a3882de94621e57368cab0594f972a7599a8764c09b35b39a58eaefd91ff3b8425d9e5b0fa6a568e241f4820b11ffc81cebc241f6e87dc56c2fd0f47726e1aea9285e75ccf25e3316b379667c633a6cbf162c8e99cfd81ff212e0510044b8bfbcf542688a1bd839d4a0409e750e0f1db67e1385cab77085a1eb0a75efa726810103fb33188bf34d4fe2e8797d264b42709afe38a43ada4a42e960a4e19242897a531270a797f822c0241fab6eb0e554df4464753d6db1046c3abd628d917",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=29e318cdbf8b1d1309fd7717818e165c4f0d8e95c16fdf6917d00cc355a28cfe8d03d5f26e86833d7ca72e44755f03802f8646312d132e10fae8e693ba3a58a1b80f6cd9bf563f4bc1776b7338ad47c9f45ea20a0703bfcd784ebeb926f040bb30b912cf3dbc9ec13639a0fb2b71d5df779dc81929bb81e3938d00174f7ec88cb6174e4c436e6d98e0a0b6cec7e2728d7927399f91abf4f3aab836ccdf66aee8ea9eb02b18debbf32d6db16b488c1f37fc7a8b7a92b3470f98967095526de5535405e68f0d6bcefc61cb76e9f7f1d5eb94e54a2815606920db098671d64640d8260650b15b4080cedcf158aa9c8ee8772f92b4a09f021a720a8112837cde8f5ce086ff99904901bbf086e67b7cd094b672f88451da9d34d5434f984972d75e062751967477817b21c9da03c057fbfa8c93ee5adb41d2b710779c5e2bb3d3fe4d7105b8cb69d26bdc64dfb91fb935406619f56f410a2c9f19116ea341a819907181c9dc7cd5e9223cdb42770ca7e3cf614481e2de2129841ea68fbbc0e8100410c49d7e3039b9b2864aefd94ce09acb80473b8a44392528c4e862d8592e3fde95e5f19864612ada11a498c9df5c522f7fede07eaa80af0824c7ba6f1bedc7c2d705203309ea07d0eb78484381bf5b75c67e2d1e224bcb0d9e5ee271287f6b2e7d59777860db4f7c25c13237093b7b91455a05f00f0ea77d621b0c165511e1e8a56991cfcf9001d1ab40342765633eb11fe3c71993ebdc35ce4b95266272513137",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 58
+   "id": 56
   },
   {
    "source": "redakce",
    "category": "Počítače a notebooky",
    "product": "Kvalitní bezdrátový headset pro počítače",
-   "text": "Datart prodává oblíbený herní headset SteelSeries Arctis Nova 5 PC za 2599 Kč v bílé i černé barvě, běžně stojí přes tři tisíce. Jde o variantu optimalizovanou pro počítače, ale funguje i jinde. Má 40mm měniče s dobrým zvukem, plně zasouvací mikrofon s potlačením šumu a připojuje se přes Bluetooth i 2,4GHz rádio (lepší varianta, má nižší latence). Na jedno nabití vydrží hrát až 60 hodin. Lidé těmto sluchátkám dávají průměrnou známku 95 %, chválí zvuk, ekvalizér ovládaný mobilem, lehkou a pohodlnou konstrukci. Ani ten mikrofon není špatný.",
+   "text": "Datart prodává oblíbený herní headset SteelSeries Arctis Nova 5 PC za 2290 Kč v bílé i černé barvě, běžně stojí přes tři tisíce. Jde o variantu optimalizovanou pro počítače, ale funguje i jinde. Má 40mm měniče s dobrým zvukem, plně zasouvací mikrofon s potlačením šumu a připojuje se přes Bluetooth i 2,4GHz rádio (lepší varianta, má nižší latence). Na jedno nabití vydrží hrát až 60 hodin. Lidé těmto sluchátkám dávají průměrnou známku 95 %, chválí zvuk, ekvalizér ovládaný mobilem, lehkou a pohodlnou konstrukci. Ani ten mikrofon není špatný.",
    "author": "Hlídač slev",
    "date": "4. 11. 2026 16:45",
-   "discount": "2599 Kč",
+   "discount": "2290 Kč",
    "url": "https://sluchatka.heureka.cz/steelseries-arctis-nova-5/",
    "host": "sluchatka.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=fef9c78307c168b1c85731421caa167f7b77a977948e4b2e3d0adf2cda3f10b8ed31e1a5c8925094ce50b16b4a105790ba2dffc32b47046077377ba47935d36540417357c5b95db360ad8cb2d20603571eec8cfc2930838f79d415a56757720ea1eb7c3d43a6e52a8b942e379e3d81a197dbee72153dcf2ee5a09d84f5983f22a265c2a6aec1adc8f221761632ea42075ee87b9891e9144b43cc94ad4b217fa4ec89533503ed00977862dd174fd86ab078d12b7bacfe74ef4252e4801b9ca535e5f9d02c7c272ba906a562543de330af77a39de9af3e7fc7e9fd964697fbc5ce76485e5bccddadbfe478765450d4c9d7591a9093c17b42fcd65da4e573da0b8cd7f5ca621b8c71d917bdf32d9b817c7315b40a7621473715bcadab0917f0f0e96195b1b9774705dec7122028762c1704b9638c18f56649e0070d91b46a662421e9f2440ca09b43cfa367b810ef08732e6879d207bde2cde0f91bbf1b495fa267dd20f1d74c4c367b20b124f6085b4279906150b42b8d4645400b6e5441137e2f6f0993c69a73da93d414ca93ce8e31a863a91f75932facc658ba2244f95016bc1f6a7acfd71099161dd937ed5393636b258a1aa27733d6556894c01aee4c450ef993b6888dc79ce6553efb6e0502dfecc458150f45e4e9c0324eb06535df70c16058fc446aead6ec0e40c0395e1dba6f3f2674e46f1fca24208a30c2798ca0c324e3e0749a538289f4076a3880d8db0e",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=7e7f0efbb0052208f7affed40139052a6f4b035ed7b89b243dc83a8dc75190b90d94b192d016fae0756f3f94d0357813d4107ef57d19ec2b53640d0575b60824075fb30c69f8aa49eff65f1bc13afb4fe7ce63be6fc8d3a5a57962695939b36030e7c11ebd47b7216ae937422636cd73306884328a921bdc63d5ddd1e7ae1595201a33abbe9bc72e761e5e7fcae11577f97f75c4129d7ee726ce7a99124d30a10fc8d71cc44c52859af847a8c1954f7f4aa6885c964203457308ab8d1d0423521099a6850906361f9146cee7480e3e78412527a2d74a9cdd0315030d1ec49159a37889f2217d3da5a50c927db42acb65cf1b96d890d58ac42098388c20ae3664e1da930f26ff96db9d46992a426343d984192883a6fc3a7f2a9d214b1d8dd208148b9432619f43fca76be4d4d3a9982a7568b936affaf6f7f15383c07efb17e40fb521e82c862e2f3f046eec24a64f4177310f4abefc90b42502b89c700c7af2d3ba6ba5c993aca9789331d8358821f2c8273b95fb30eee6ad7e2472097ca2003e0e01cb47f4f7995e46517434a5e78725681453cbc7d5ae9f668208428dbd31e730014a815dd77e0f251a408e6e9cf68798b0e3321edaf2057b2d5af2eb27fe39aa80fa28f23ff17f17ae19a03d005c4c6d375efb8b2e286d0b243a60408df7157a200b0f29f691f11e2878519b7bfff8caae9e43664c06dca2a9119c5421eb",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 50
+   "id": 48
   },
   {
    "source": "redakce",
@@ -1122,21 +1226,7 @@
    "host": "smarty.cz",
    "extra": [],
    "expired": false,
-   "id": 49
-  },
-  {
-   "source": "redakce",
-   "category": "Počítače a notebooky",
-   "product": "Chromebook s OLEDem",
-   "text": "Alternativou k předchozím notebooku může být Lenovo Chrome 14M9610 za 12 590 Kč . Je to kompatnější stroj s 14\" OLEDem s rozlišením 1200p. Běží na osmijádru Mediatek Kompanio Ultra 910 s výkonným NPU, má 12 GB RAM, ale jen 128GB úložiště. Chromebookům to ale stačí. Aktuálně můžete po registraci získat třetí rok záruky zdarma.",
-   "author": "Hlídač slev",
-   "date": "2. 11. 2026 15:45",
-   "discount": "12 590 Kč",
-   "url": "https://www.alza.cz/lenovo-chrome-14m9610-seashell-kovovy-d13128087.htm",
-   "host": "alza.cz",
-   "extra": [],
-   "expired": false,
-   "id": 32
+   "id": 47
   },
   {
    "source": "redakce",
@@ -1167,10 +1257,10 @@
    "source": "redakce",
    "category": "Počítače a notebooky",
    "product": "Chodicí pás vhodný k PC",
-   "text": "U sledování televize i práci na počítači se zvedacím stolem můžete sportovat. Stačí k tomu chodicí pás. Oproti sezení si nebudete ničit záda a posílíte kardiovaskulární systém.\n\nZkusit můžete Stormred Walking Pad , pás privátní alzácké značky. Normálně se prodává za deset tisíc, teď je v akci za 6499 Kč . Levněji byl jen jednou. Typické chodicí pásy mají maximum na 6 km/h, Stormred umí dokonce 12 km/h, takže můžete i popoběhnout. Dalším trumfem je možnost rovinu pásu naklonit na 5, 7 nebo dokonce 9 %, takže svému workoutu přidáte další obtížnost. Ve volném prostoru před televizí můžete zvednout sklopné madlo, které pomůže se stabilizací. Nosnost je 120 kg, hmotnost zařízení je 26 kg a manipulaci usnadní kolečka.",
+   "text": "U sledování televize i práci na počítači se zvedacím stolem můžete sportovat. Stačí k tomu chodicí pás. Oproti sezení si nebudete ničit záda a posílíte kardiovaskulární systém. Zkusit můžete Stormred Walking Pad , pás privátní alzácké značky. Normálně se prodává za deset tisíc, teď je v akci za 5999 Kč . Levněji byl jen jednou. Typické chodicí pásy mají maximum na 6 km/h, Stormred umí dokonce 12 km/h, takže můžete i popoběhnout. Dalším trumfem je možnost rovinu pásu naklonit na 5, 7 nebo dokonce 9 %, takže svému workoutu přidáte další obtížnost. Ve volném prostoru před televizí můžete zvednout sklopné madlo, které pomůže se stabilizací. Nosnost je 120 kg, hmotnost zařízení je 26 kg a manipulaci usnadní kolečka.",
    "author": "Hlídač slev",
    "date": "1. 11. 2026 9:45",
-   "discount": "6499 Kč",
+   "discount": "5999 Kč",
    "url": "https://www.alza.cz/sport/stormred-walking-pad-12km-h-neskladaci-d12653503.htm",
    "host": "alza.cz",
    "extra": [],
@@ -1208,6 +1298,20 @@
   {
    "source": "redakce",
    "category": "Počítače a notebooky",
+   "product": "Notebook s RTX Spark s 64 GB paměti",
+   "text": "Lenovo Yoga 9 teď v Alze díky akci na Black Friday a cashbacku můžete mít za 89 989 Kč . Jde o nejlevnější notebook s výkonným čipem Nvidia RTX Spark N1X a 64 GB sjednocené paměti, což je dobrá kombinace pro běh lokální umělé inteligence. Notebook je i v jiných ohledech velmi dobře vybaven. Nabízí krásný dotykový 16\" OLED s rozlišením 2880 x 1800 px a frekvencí 120 Hz. Má 1TB úložiště, podsvícenou klávesnici s numerickým blokem, Wi-Fi 7, Windows 11 Pro, hodně konektorů a to vše se vešlo do ani ne dvoukilového těla.",
+   "author": "Hlídač slev",
+   "date": "26. 11. 2026 11:45",
+   "discount": "89 989 Kč",
+   "url": "https://www.alza.cz/lenovo-yoga-9-2-in-1-nvidia-rtx-spark-n1x-6144jadrova-gpu-20jadrovy-cpu-64gb-unified-memory-d13573069.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": true,
+   "id": 199
+  },
+  {
+   "source": "redakce",
+   "category": "Počítače a notebooky",
    "product": "Radeon RX 9060 XT",
    "text": "Ceny grafických karet vystřelily nesmyslně vysoko, takže i low-endový Radeon RX 9600 XT stojí běžně okolo patnácti tisíc, byť před rokem byl za polovinu. Smarty ale dnes nabízí v akci model Gigabyte Gaming OC za 10 990 Kč . To je suverénně nejnižší nabídka na českém trhu.",
    "author": "Hlídač slev",
@@ -1217,46 +1321,131 @@
    "host": "smarty.cz",
    "extra": [],
    "expired": true,
-   "id": 192
+   "id": 183
   },
   {
    "source": "redakce",
    "category": "Počítače a notebooky",
-   "product": "Fototiskárna Canon",
-   "text": "Amazon prodává dobrou fototiskárnu Canon Selphy CP1500 za 2458 Kč , u nás typicky stojí o tisíc korun víc. Používá termosublimační technologii, tiskne ve formátu 10 x 15 cm s rozlišením 300 dpi. Podporuje připojení přes USB a Wi-Fi. Fotky zní jsou jako z laboratoře a mají ochranu proti vyblednutí nebo otiskům prstů.\n\nVýhodou je, že se u ní neřeší náplně, barvy jsou součástí papírů. Balení 36 listů Canon KP-36IP stojí kolem 300 korun , tj. 8,30 Kč za fotku. Alza ho má aktuálně dokonce jen za 249 Kč .",
+   "product": "Herní notebook za 18 tisíc",
+   "text": "CZC prodává MSI Cyborg 15 za 17 630 Kč . Jde o jeden z nejlevnějších herních notebooků s dedikovanou grafickou kartou. Má Full HD displej s frekvencí 144 Hz, osmijádrový procesor Core i5-13420H, 16 GB RAM, 1 TB SSD a podsvícenou klávesnici.",
    "author": "Hlídač slev",
-   "date": "13. 11. 2026 14:45",
-   "discount": "2458 Kč; 249 Kč",
-   "url": "https://www.amazon.de/dp/B0BBMYF8XD?th=1&linkCode=ll2&tag=zivecz-21&linkId=3a4e86c8940acd8a20c772589d27b722&gaOptInStatus=true&ref_=as_li_ss_tl&creatorsDisableRedirect=true",
-   "host": "amazon.de",
-   "extra": [
-    {
-     "url": "https://fotopapiry.heureka.cz/canon-kp-36ip-10x15-36-listu-7737a001/",
-     "host": "fotopapiry.heureka.cz",
-     "label": "kolem 300 korun"
-    },
-    {
-     "url": "https://www.alza.cz/canon-kp-36ip-d160128.htm",
-     "host": "alza.cz",
-     "label": "za 249 Kč"
-    }
-   ],
+   "date": "20. 11. 2026 15:45",
+   "discount": "17 630 Kč",
+   "url": "https://notebooky.heureka.cz/msi-cyborg-15-a13ve-1693xcz/",
+   "host": "notebooky.heureka.cz",
+   "extra": [],
    "expired": true,
-   "id": 107
+   "id": 152
   },
   {
    "source": "redakce",
    "category": "Počítače a notebooky",
-   "product": "Nejlevnější notebook s OLEDem",
-   "text": "V Alze koupíte Asus Vivobook 16 X1605VA za 13 990 Kč . Asus nabízí 16\" OLED s rozlišení 1200p, 14jádrovým procesorem Intel Core 9 270H, 8 GB RAM a 512GB SSD. Nabízí čtečku otisků, podsvícenou klávesnici, ale v ceně není Windows, ani nabíjecí adaptér. RAM je pájená, ale k dispozici je i slot pro DDR5, takže notebook můžete časem doplnit.",
+   "product": "MacBook Pro s Windows",
+   "text": "Asus Zenbook A16 s výkonným armovým čipem Snapdragon X2 Elite Extreme, 24 GB RAM a 512GB SSD se ještě nedávno prodával za skoro padesát tisíc. Teď je v Alze za 34 990 Kč . Nabízí luxusní hliníkové tělo, skvělý 16\" OLED s rozlišením 2880 × 1800 px a frekvencí 120 Hz. Láká i na velký akumulátor a dlouhou výdrž při kancelářské práci. Váží přitom jen 1,2 kg.",
    "author": "Hlídač slev",
-   "date": "2. 11. 2026 14:45",
-   "discount": "13 990 Kč",
-   "url": "https://www.alza.cz/asus-vivobook-16-x1605va-oled248z-indie-black-bez-adapteru-d13379678.htm?hgtid=a5d23110-2de6-4911-a3bb-9571fcb5b8fd",
+   "date": "10. 11. 2026 14:45",
+   "discount": "34 990 Kč",
+   "url": "https://www.alza.cz/asus-zenbook-a16-ux3607oa-oled110w-zabriskie-beige-d13432695.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": true,
+   "id": 84
+  },
+  {
+   "source": "redakce",
+   "category": "Počítače a notebooky",
+   "product": "Chromebook s OLEDem",
+   "text": "Alternativou k předchozím notebooku může být Lenovo Chrome 14M9610 za 12 590 Kč . Je to kompatnější stroj s 14\" OLEDem s rozlišením 1200p. Běží na osmijádru Mediatek Kompanio Ultra 910 s výkonným NPU, má 12 GB RAM, ale jen 128GB úložiště. Chromebookům to ale stačí. Aktuálně můžete po registraci získat třetí rok záruky zdarma.",
+   "author": "Hlídač slev",
+   "date": "2. 11. 2026 15:45",
+   "discount": "12 590 Kč",
+   "url": "https://www.alza.cz/lenovo-chrome-14m9610-seashell-kovovy-d13128087.htm",
    "host": "alza.cz",
    "extra": [],
    "expired": true,
    "id": 31
+  },
+  {
+   "source": "redakce",
+   "category": "Příslušenství k PC",
+   "product": "Třípásmový router s Wi-Fi 7 pod tři tisíce",
+   "text": "Herní Wi-Fi 7 router Asus TUF-BE9400 se dá na Mironetu pořídit za 2653 Kč , v jiných obchodech stojí o tisíc korun víc. Je to nejlevnějšá router s podporou tří pásem včetně 6GHz. Vyniká celkovou propustností až 9400 Mb/s, čtveřicí 2,5Gb/s portů (1× WAN a 3× LAN) i funkcemi AiMesh a USB 3.2 pro sdílení úložiště.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 18:45",
+   "discount": "2653 Kč",
+   "url": "https://access-pointy.heureka.cz/cudy-be11000/",
+   "host": "access-pointy.heureka.cz",
+   "extra": [],
+   "expired": false,
+   "id": 247
+  },
+  {
+   "source": "redakce",
+   "category": "Příslušenství k PC",
+   "product": "Cloudový disk, který se spojí i s jinými cloudy",
+   "text": "Slovinské cloudové úložiště Koofr zlevnilo se slevovým kódem BF2026 své roční tarify o 55 %. Například 1TB plán vychází na 53,55 eura včetně DPH (1350 Kč). Služba ukládá data výhradně na serverech v Evropské unii, podporuje protokol WebDAV i nástroj rclone a umí pod jedno rozhraní propojit účty z Google Disku, OneDrivu či Dropboxu. Sleva platí jen na první rok předplatného a pokročilé šifrování na straně klienta funguje pouze v oddělené složce Vault.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 17:45",
+   "discount": "53,55 eura",
+   "url": "https://koofr.eu/black-friday/",
+   "host": "koofr.eu",
+   "extra": [],
+   "expired": false,
+   "id": 246
+  },
+  {
+   "source": "redakce",
+   "category": "Příslušenství k PC",
+   "product": "Levné SSD",
+   "text": "Interní SSD Kingston NV3 s kapacitou 500 GB zlevnil v T.S.Bohemii na 2231 Kč , Pokud jej ale koupíte skrz mobilní aplikaci Allegro, kde zadáte slevový kód APP20 , tak dostanete 20% slevu. Vyjde tak na 1785 Kč. Stejná akce platí i pro 1TB model, který místo 3371 Kč bude stát 2696 Kč. SSD slibuje se sekvenční rychlostí čtení až 5000 MB/s a zápisu až 3000 MB/s. Počítat je ale nutné s tím, že jde o základní model bez DRAM vyrovnávací paměti a s nižší udávanou životností 160 TBW.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 9:45",
+   "discount": "-20 %; 2231 Kč; 3371 Kč",
+   "url": "https://allegro.cz/produkt/ssd-disk-kingston-nv3-m-2-pcie-4-0x4-nvme-500gb-cteni-zapis-6000-2200mb-s-3bba0bf7-26c1-4455-bfb4-249a7db06cd0?offerId=18106893486",
+   "host": "allegro.cz",
+   "extra": [
+    {
+     "url": "https://allegro.cz/produkt/ssd-disk-kingston-nv3-m-2-pcie-4-0-nvme-1tb-snv3s-1000-6000mb-s-c6348f9f-6b39-4a10-9b60-9e95245e2920?offerId=18106893577",
+     "host": "allegro.cz",
+     "label": "3371 Kč"
+    }
+   ],
+   "expired": false,
+   "id": 238
+  },
+  {
+   "source": "redakce",
+   "category": "Příslušenství k PC",
+   "product": "Domény a VPS",
+   "text": "Hostinger nabízí až 85% slevy na dlouhodobé předplatné hostingu nebo virtuálních privátních serverů. Základní neomezený hosting s 50GB úložištěm, e-mailem a AI kredity vychází na 3648 Kč na čtyři roky, tj. 76 Kč měsíčně. VPS stojí od 140 Kč měsíčně na dva roky. Obsahuje jedno jádro CPU, 4 GB RAM, 50GB SSD a provoz 4 TB.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 19:15",
+   "discount": "-85 %",
+   "url": "https://www.hostinger.com/cz#pricing",
+   "host": "hostinger.com",
+   "extra": [],
+   "expired": false,
+   "id": 232
+  },
+  {
+   "source": "redakce",
+   "category": "Příslušenství k PC",
+   "product": "Nejlepší kancelářská myš od Logitechu",
+   "text": "Logitech MX Master 4 v českých obchodech plošně zlevnila na 2500 Kč, ale Planeo ji nabízí za 2299 Kč . Amazon nabízí variantu pro Mac za 2017 Kč , liší se jen tím, že neobsahuje dongle, ale spoléhá se jen na Bluetooth. Je to špičková kancelářská myš s přesným senzorem fungujícím i na skle, sedmi tlačítky, dvěma rolovacími kolečky a ergonomickým designem. Její novinkou je haptická odezva. Potěší také kvalitnější materiály a tiché hlavní spínače.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 17:15",
+   "discount": "2299 Kč; 2017 Kč",
+   "url": "https://mysi.heureka.cz/logitech-mx-master-4-910-007562_3/",
+   "host": "mysi.heureka.cz",
+   "extra": [
+    {
+     "url": "https://www.amazon.de/dp/B0FHHV7BTG?tag=zivecz-21&creatorsDisableRedirect=true",
+     "host": "amazon.de",
+     "label": "2017 Kč"
+    }
+   ],
+   "expired": false,
+   "id": 228
   },
   {
    "source": "redakce",
@@ -1270,7 +1459,7 @@
    "host": "datart.cz",
    "extra": [],
    "expired": false,
-   "id": 223
+   "id": 214
   },
   {
    "source": "redakce",
@@ -1284,7 +1473,7 @@
    "host": "amazon.de",
    "extra": [],
    "expired": false,
-   "id": 216
+   "id": 207
   },
   {
    "source": "redakce",
@@ -1298,21 +1487,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 210
-  },
-  {
-   "source": "redakce",
-   "category": "Příslušenství k PC",
-   "product": "Svítící podložka pod myš a klávesnici",
-   "text": "Alza prodává tkanou podložku Genesis Boron 500 XXL zlevněnou o třetinu na 299 Kč . Měří 800 × 400 × 4 mm a vejdou se na ni klávesnice i myš. Na krajích má RGB podsvícení, které může svítit ve 12 režimech. Má obšité okraje a nechybí protiskluzový povrch, aby se na stole nehýbala. Alternativy s podsvícením jsou o dost dražší.",
-   "author": "Hlídač slev",
-   "date": "25. 11. 2026 12:45",
-   "discount": "cca -33 %; 299 Kč",
-   "url": "https://www.alza.cz/genesis-boron-500-xxl-800-400-mm-d13177394.htm",
-   "host": "alza.cz",
-   "extra": [],
-   "expired": false,
-   "id": 197
+   "id": 201
   },
   {
    "source": "redakce",
@@ -1326,7 +1501,7 @@
    "host": "smarty.cz",
    "extra": [],
    "expired": false,
-   "id": 191
+   "id": 182
   },
   {
    "source": "redakce",
@@ -1346,7 +1521,7 @@
     }
    ],
    "expired": false,
-   "id": 177
+   "id": 169
   },
   {
    "source": "redakce",
@@ -1360,7 +1535,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 146
+   "id": 138
   },
   {
    "source": "redakce",
@@ -1380,7 +1555,7 @@
     }
    ],
    "expired": false,
-   "id": 145
+   "id": 137
   },
   {
    "source": "redakce",
@@ -1394,13 +1569,13 @@
    "host": "cerne-skrinky.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=ad9715737cf070acfbeb9af8f10f9c6921da2c21669bc075b2d5917be2a70ef3431eee2eae0a8cfbf9b5489d3cecea5e007d998c3215150eef3e487ecc58a1e4918802f62b4c3f8c8679b83ad293edaed0f3a7428c6d5670de7db1939941300632101c31dbba51273185d93d6e5365942411cd6870c92a254743031b1e0c74ec88e49147016b8f3d4ae1cb22b5b4a4cea742b607452efe05ed53371ad65fc4d293a53f3c360cfa6d2397bae59823d561c4eaeb9a6e85f1d4b28c5e207f129f6c675e412a3f3c2e1c65a3b0aaf25d59835b83a884c27b46f78f850a57623ea7236f26c882468e62a0aab9fe516beb79ab7bbd44cf7f1d09693ed92bdd797e6e0621d7413803088ebb9cb2c44b5b5cfe2028de702704583fc332f35fbc18e602cb4e55d373db43b9c3040150d0472b0c6ced27bd8cd71d9460449a5b453dd2afc62659732795d356581600ea3350e687777ade1612c983870dc9a187ed5bdd78bc7895473a5446471f12fe9c825794028a03996e5f3fa087639f96ba4a3ab7317bf6f7860a5343da92d8dc138c2654c7661aa827faaaf5fd5b6941e23db823e04ef89e644a8f0ccf5ad82cf180aa744d0d7ff00e35f85486c0052160081d5af1b3f621efd1326f24c42959524fb3a268e5a11e2396044cd332ad6e06627f669d1389e112b140d21348754836a86acd720b024c661bf01d18c49b163a37f0f4e3da",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=09c31d75485d71f657041bb7bba4491fcedc2a50c3d2ac916243ba171f783c1183d8299ae1be85977316f1970f768163d19d923206794a938d6cb8d7625034c8c25fd3d384a98e0449e5d17e8e3471567c8133d677b8f5401b24aa43e2d54caeeab8fe85f65d83590e01c19643b9266a2463de3f400adfbfbdff13ff99c70ece780e08d0d09333b0e6c4aad1362203a16f286e0202ad532d37f4c466106954752702aca864e9f37d003532be6d4dc2a76c690e2c434500caf646348c84790bc904a843a456de607df7ebcaa42149545b207fae09e2c5795195adf25ae32eb2ed1e0fb5ffa5cb4391c5e6ea68dd4a11f58c1591b5e2bec0e8d8e3d91585d7babe08ca57d50da2c908bb5ff5963152c2fe2b8a16e28cc52d067cfef819bc95361d190ddaf3613f4067b287783198dfcf993c1415aadaf086da25c98041d6a9cf45497708e4ac0924fd917733f5ad0f159c7372bfdfda72cb7dd649c87b8f34ee44b369ccd8bfce947fef9d4688fe301ee7c3e8dff70002b55baf00fe1c16065cec9d49c6414a71d0b39216b1ca816ab4b1506d009510041301339ee7d37b243aac0c16374351fc95223dc87b51af6a0769ced849b15cf27f3808253f4d68ea08447fd6dcfa0d64ea6dca16a5b7705c56a968f6504850b988011ef3276c0fb25824793e5d4b0dd9c4baf73d795fa2f995188cb9fcfc5c866979f0817bf23523a732",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 135
+   "id": 128
   },
   {
    "source": "redakce",
@@ -1414,7 +1589,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 131
+   "id": 124
   },
   {
    "source": "diskuze",
@@ -1456,7 +1631,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 127
+   "id": 120
   },
   {
    "source": "redakce",
@@ -1470,7 +1645,7 @@
    "host": "",
    "extra": [],
    "expired": false,
-   "id": 126
+   "id": 119
   },
   {
    "source": "redakce",
@@ -1484,7 +1659,7 @@
    "host": "amazon.de",
    "extra": [],
    "expired": false,
-   "id": 118
+   "id": 111
   },
   {
    "source": "redakce",
@@ -1498,7 +1673,7 @@
    "host": "access-pointy.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 108
+   "id": 102
   },
   {
    "source": "redakce",
@@ -1512,7 +1687,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 103
+   "id": 98
   },
   {
    "source": "diskuze",
@@ -1540,7 +1715,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 98
+   "id": 93
   },
   {
    "source": "redakce",
@@ -1554,13 +1729,13 @@
    "host": "klavesnice.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=f3fa85683e7d5650a3ed1eea725d54c250e199d41f165ae634333b8e8fc858212d11aaadb12efa57d73855123936b6d4ccfee346b270f95307cd5c0d677eacd15f65cf8ca91a7b9c03b7e39bcaa567b3e0a680783cdafe239acf89d5f0daa6828ebe09b40967b6d5c964aec2a3ed6673629b85812075bb918c0290c35c4149d9b7ea33570fe2a076d2d668ef7f56aaad53c54885af5b75bbcece09893211ab23f247c923b2cf33ebcc7af36334da69796c521986ddb60a1d7df3fad869858c726abb4b5af5b0e75756e5ee4a6ead550202ee2482e5052d6624151be26f229464bf25a6d281ae2a0d3fefcb8227f8617fcef2616ef01531031522aa372dd3ca83b542cae24a18198a51d8a35f3d3163f62adeb1fcabd300be99e4c9fe522fca42ae8f270634266b6fa13de5aeb5437d40a07df88eac0f97bc6353d32482dcefb8877a16d312bcfd4028c27fb44c00430efc179b42579762cb3d7c6aa886089894fdb16c0ac374d9598296fbc2557f65c7e5e6af45f15f8ba668996c2b5080701e45ee9fba3d3f410c99251f9c8356dbe855cad75665dd054272c9b78f254c4f1349943eefc72ba9db11b30772e031c076cdeb6786d85ec19231fb770ae5d1ed48f4ffe5d5be64e9b7e0a7d4f3c945222202cd65b0503a783c4256a8a1b9e4f689c496d0cc532f318f9a8a804b5c7bbf4e4cf7abdfa2d2ca9709ac9dd138bf4405cf0ebbef3ab591e18683885aeeaf7c21c2a525b2bd050aa933d72eda6417ad1a9440117337acfcc3bb73c554ca38336c138f138117328bf30b4d1472be97f31d",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=d95a3636dce4344396e3c0efec17a912cf792ea26c153382c1fac32c62a1741633d3d2511ef041686300902e83c08a8a3ac5f032a44c22c2629b8f208f40a0c43b80a81607dcef0d06d837c1eed55ef0814aa205e58a24cec61fd87144a119165c0e21c4306af5098ba85f1198d04de4fffe6afdd2c7c81bcf5f100830a930955edb3786a8a2677aab77b82b3523bf6b925508fa33ab871d06fb5d6aa534d7f7e3968d78eb53c12e3cdf7779254c3f1b7784009c902f23cac879336603eae13a273854576b4bbeea696ffd1c377e07905038ef215ded062ee754ade476a5540964116e5356fa67dc21412fca5b1e8860322169aa36cfaa9bc418cfd679b2a45e6466a0fc32e679d94d0592ef746dfa2bb6efb543dc8a88b0ae49cc5310d34ae0e8d0eb253424c48e9a6a3b8b557fe716815e5ee8ab429671d42069a931ca7dd3047c9b434586e74e3cb37773189254aff78bafa410af0644a22a131cac4312558063c2b0da200e8941cb720c798b194d61d371419b87b848618708c6c2cdb4e92394300747c771111fe96e15377610f2cb96d93116a92a5fbc741ca93b97339ef63ea7ffe1502b8c8320b7dc2d364f2351a7193834ee1163bfef4d9a853f4a195bc4adf1b5ff883303c60314f5d6d81b8c0c1434957f21375738a8606a7d0817b0b32423e0738a26269527cbc64802131867acdae1f91d267fb409b8a585684a2b06ae9c183a910d613fb8bd21fd2064bfab0740b8febd45212a0b6ebf8afb9a28e8d30b349c88bfeac6569de496b282",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 86
+   "id": 82
   },
   {
    "source": "redakce",
@@ -1574,7 +1749,7 @@
    "host": "access-pointy.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 76
+   "id": 73
   },
   {
    "source": "redakce",
@@ -1588,7 +1763,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 74
+   "id": 71
   },
   {
    "source": "redakce",
@@ -1602,7 +1777,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 66
+   "id": 63
   },
   {
    "source": "redakce",
@@ -1616,7 +1791,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 56
+   "id": 54
   },
   {
    "source": "redakce",
@@ -1630,7 +1805,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 51
+   "id": 49
   },
   {
    "source": "redakce",
@@ -1644,7 +1819,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 48
+   "id": 46
   },
   {
    "source": "redakce",
@@ -1658,7 +1833,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 46
+   "id": 44
   },
   {
    "source": "redakce",
@@ -1670,9 +1845,15 @@
    "discount": "3999 Kč",
    "url": "https://pevne-disky-externi.heureka.cz/samsung-t9-portable-ssd-1tb-mu-pg1t0b-eu/",
    "host": "pevne-disky-externi.heureka.cz",
-   "extra": [],
+   "extra": [
+    {
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=f94574fae4437f1db36d399716e0ddf9701a4ac0c8cca7b79c789c1866a143a2a0957359c17c714dc792439f9324060d1365b4f422723b10238c5a8c0b5de847ceeb8c951e13cd2d3e451703ae8682ebbd89b38d64d882d139bc91dd5e8c122849a056040d5e46bbebbd4895a78e43e026a3dee18805d1a880259308c4599913b9e2432668affcb7405fa4a44cd8b89773f5055b5a46d1c2b292790f5b2dd2d24b849585796f33fa559b1d1047ac96f67ad7e8166381513ac501f9cf4f2a8e29b88f34657093fd24487accdedc3e6a1c327f6735396e90b80c69af74d4bfe59de3a612d3d3904d23675a6c8eca9ed77ab70e60b13e4f5055359cc64454349b3f6e20dfa0ba80acd63710316f8c853dbc5d5bd2305de4a45f750a63050c0b3addbc778be56c4165f495b09d0036ee47688d10b28c6d333aa41fa637f405b0634c476c2ee35e8d5c4d58294b40faefd8bb425ea8eeaa337c0d2748133ac1e11df517df03d2e3c7b97f4bc378c70669ccca4d622ffada4d8bcc1f3859751480e50932a297e08a030a7bd9e7a1426370d8bd693f338b41bdff423a8d70c86e3209b80b95c83b5daff6be92de431a88fb594c2bb326b267358419267dac70d08d7eaaa08331ca07d12982dad8ab661826e61b929d930352780c30d4c553300ff7eb495e0015d4fb34d62a8badf2957efe358c03f72e62a47b062c7f3b7e771b55df3ee60c80e7dcafebc0d8adf9c45cb550fa5081a94737b1bc395be9c39a179de5a7",
+     "host": "serve.affiliate.heureka.cz",
+     "label": ""
+    }
+   ],
    "expired": false,
-   "id": 45
+   "id": 43
   },
   {
    "source": "redakce",
@@ -1686,7 +1867,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 41
+   "id": 40
   },
   {
    "source": "redakce",
@@ -1711,7 +1892,7 @@
     }
    ],
    "expired": false,
-   "id": 39
+   "id": 38
   },
   {
    "source": "redakce",
@@ -1736,7 +1917,7 @@
     }
    ],
    "expired": false,
-   "id": 36
+   "id": 35
   },
   {
    "source": "redakce",
@@ -1750,7 +1931,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 33
+   "id": 32
   },
   {
    "source": "redakce",
@@ -1817,7 +1998,7 @@
      "label": "2999 Kč"
     },
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=fca3702a0ba1c3cc2365441a37dfc792b23cc85470382a804e53be091d5ad648eebf9597a3f5c3c5007c41572def5bd4bd0c8d8b483f8260e792aaa3a98266d3daecaf9d83bbdcbb88084d86363c3e5315ed3778e9fa9c7bd96a85194a51f921e25547fcad7acf8436e76415a139c291855c4209bdf60ed75e6167cc24476a3fcb4ac5192edc6e6dc95c58555a950f9d2a196c1963d70c6ee8cd4f3137e2f0772107462faf5bbaed66f23a06bdf871671a822a15f1c1c0f58b8e928fe583d9a5f65571cc41553437c95642884481e9cea0b50979a0f92b31fc0e33c6a1f8c47e89ff53ba2e86d7f9dc8dd779a26901127e42095be95590feac8e74ea5a396cd28ab424a4fdd2348f3500f9a99aa078063d2ccefbf63c516832ed23a0d98d415cba39b8b30271013b0d7d6b3c8a30971b1dabacee6268e965b2fe3fe9e790796fa13c0e014bdc4d5977e3985025608011ab0c165915fe83c71c46aa265900ce53f26ceb9c119ad76def094c36ce167cd630d3d1d87d06d7bd54c5d6ade76fec49dd3b3de92dab5b56802a8c6d50fad457d33f35d11b7f42099b2dd6c652643e3d644e60936f24827be999ad6ede2f4858064469c59b79db509205bfed6b2d92bc084cbd7e85d5f80319d176e019b339fee899ee520971216c031ead14da6a50099fdc2bcfd064f75e492314d6f97461e4734bb0a771d8c2af551d9ac6d97278be3c4223f51fd3db2cd64bc827a37c9ad399bdba91a6f221bcffbb8f6d7c9fa475",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=eb82bc70c75157b7f91d2ff1a3b3cd340ffcfc379767bfcff9e63cc17ad0fbe01f4d1b7aef6fbd5cf1d33a61f55f8c123885b8fa7273f43bf6b395f1e9fee92f126a6fd60cf9d408795fae295008ada12c933b5cdb3eee77fffaa5fbb5a34ee438d2c880c268331dfb155b33cffde62e2d544414137ee97513ee6335b2f349eb672d1eb07bb612e0b9dbaab88bb9de533fef85bd354f21a20cd52146fa9b9292f3f9246dc763fab7a965342d0458149b42e5098830cb1a28ad9cc2d03110b3b8a27d14cfe012375565ea3b04402ad0fcdc3985aec410164d5cc526e45f03af1871a2d391498b2d008977765d5f9e5e14436df16d3f10d2085ed0f4264732759bdc89f5c83c60cadc684c7264489459f91c16710902521af32e30432010edfc288cf5b3bfafa90bc09d3725dcf62204ec65da10ca8866b75e0dc8578bccbcfe4c20ad478aa7ee64c26fb3ac3a86358310fb28bdc205999ae8778329fbd44d68a4e0a75e9b1b9d47788e28ea835dfe911d66ed3309f90532818097acdb0e8a1a44938ccc8a67b15c2727f140d715979295da7c0b8cda7fbdac4f8d0df73845e1efc2da453331b12c31654b95899ec3efc445cdb1e20c9dbf1e7dc84d6f13169b668f1cc82def11d2fb84e4939accf1cb0c4d898046143577e2aed674826207f7eadd2af63c6518783831a370e5dee814f8bb77e969adcd703b8bede7b7aba50ad211ef29b7ae8a3e6b884d2a4950fa8e610a144765506f0c618b0a1fd9bad47a35",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
@@ -1854,29 +2035,15 @@
    "source": "redakce",
    "category": "Příslušenství k PC",
    "product": "Apple Magic Keyboard s Touch ID",
-   "text": "Tera.cz nabízí klávesnici Magic Keyboard se čtečkou otisků za 1808 Kč , ostatní české obchody většinou nejdou pod tři tisíce. Jde o stříbrnou variantu s českými popisky, ale bez numerického bloku. V současnosti je to také nejlevnější varianta, jak do stolního Macu přidat biometrické ověřování.",
+   "text": "Tera.cz nabízí klávesnici Magic Keyboard se čtečkou otisků za 2169 Kč , ostatní české obchody většinou nejdou pod tři tisíce. Jde o stříbrnou variantu s českými popisky, ale bez numerického bloku. V současnosti je to také nejlevnější varianta, jak do stolního Macu přidat biometrické ověřování.",
    "author": "Hlídač slev",
    "date": "30. 10. 2026",
-   "discount": "1808 Kč",
+   "discount": "2169 Kč",
    "url": "https://klavesnice.heureka.cz/apple-magic-keyboard-touch-id-mk293cz-a/",
    "host": "klavesnice.heureka.cz",
    "extra": [],
    "expired": false,
    "id": 3
-  },
-  {
-   "source": "redakce",
-   "category": "Příslušenství k PC",
-   "product": "4TB externí SSD za polovic",
-   "text": "Na Amazonu koupíte SanDisk Extreme Portable SSD s kapacitou 4 TB za 9924 Kč . Jde o suverénně nejlevnější takto velké externí SSD. Za tento model byste v Česku zaplatili skoro dvojnásobek a podobně stojí i konkurenční modely. Tento SanDisk slibuje odolnost proti nárazům, vodě i prachu. Je na něj pětiletá záruka a slibuje rychlost 1 GB/s při sekvenčním čtení i zápisu.",
-   "author": "Hlídač slev",
-   "date": "24. 11. 2026 13:45",
-   "discount": "9924 Kč",
-   "url": "https://www.amazon.de/dp/B0C59FBGG1?tag=zivecz-21&creatorsDisableRedirect=true",
-   "host": "amazon.de",
-   "extra": [],
-   "expired": true,
-   "id": 186
   },
   {
    "source": "redakce",
@@ -1889,8 +2056,95 @@
    "url": "https://www.alza.cz/noctua-nh-d15-se-am4-d4788211.htm",
    "host": "alza.cz",
    "extra": [],
-   "expired": true,
+   "expired": false,
    "id": 2
+  },
+  {
+   "source": "redakce",
+   "category": "Příslušenství k PC",
+   "product": "Svítící podložka pod myš a klávesnici",
+   "text": "Alza prodává tkanou podložku Genesis Boron 500 XXL zlevněnou o třetinu na 299 Kč . Měří 800 × 400 × 4 mm a vejdou se na ni klávesnice i myš. Na krajích má RGB podsvícení, které může svítit ve 12 režimech. Má obšité okraje a nechybí protiskluzový povrch, aby se na stole nehýbala. Alternativy s podsvícením jsou o dost dražší.",
+   "author": "Hlídač slev",
+   "date": "25. 11. 2026 12:45",
+   "discount": "cca -33 %; 299 Kč",
+   "url": "https://www.alza.cz/genesis-boron-500-xxl-800-400-mm-d13177394.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": true,
+   "id": 188
+  },
+  {
+   "source": "redakce",
+   "category": "TV a audio",
+   "product": "V akci skoro vše na Luxoru",
+   "text": "Luxor nabízí 20% slevu s kódem BF20 na většinu knih, e-knih, audioknih nebo her. Některé audioknihy a e-knihy pak zlevnily na polovinu. Kupříklapu Brownův dobrodružný hit Tajemství všech tajemství, který se odehrává v Praze, vyjde v knižní podobě na 439 Kč , jinde bude o stovku dražší.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 11:45",
+   "discount": "-20 %; 439 Kč",
+   "url": "https://www.luxor.cz/clanek/886/black-friday",
+   "host": "luxor.cz",
+   "extra": [
+    {
+     "url": "https://knihy.heureka.cz/tajemstvi-vsech-tajemstvi-dan-brown_2/",
+     "host": "knihy.heureka.cz",
+     "label": "439 Kč"
+    }
+   ],
+   "expired": false,
+   "id": 240
+  },
+  {
+   "source": "redakce",
+   "category": "TV a audio",
+   "product": "Audioknihy za polovic",
+   "text": "Audiotéka má v 50% slevě několik desítek audioknih. Za 150 Kč koupíte skvělý naučný titul Stručné odpovědi na velké otázky od Stephena Hawkinga. Za 100 Kč je i jeho starší Stručná historie času. V akci je také čínská sci-fi trilogie Vzpomínka na Zemi (Problém tří těles).",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 20:45",
+   "discount": "-50 %; 150 Kč; 100 Kč",
+   "url": "https://audioteka.com/cz/serie/black-friday-bb216ca9/",
+   "host": "audioteka.com",
+   "extra": [
+    {
+     "url": "https://audioteka.com/cz/audiokniha/strucne-odpovedi-na-velke-otazky/",
+     "host": "audioteka.com",
+     "label": "150 Kč"
+    },
+    {
+     "url": "https://audioteka.com/cz/audiokniha/strucna-historie-casu/",
+     "host": "audioteka.com",
+     "label": "100 Kč"
+    }
+   ],
+   "expired": false,
+   "id": 235
+  },
+  {
+   "source": "redakce",
+   "category": "TV a audio",
+   "product": "Streaming Dafilms",
+   "text": "Streamovací služba Dafilms specializující se na dokumenty a nezávislou filmovou tvorbu nabízí roční předplatné za 499 Kč místo 1450 Kč. V katalogu je přes 3000 filmů.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 16:15",
+   "discount": "499 Kč",
+   "url": "https://dafilms.cz/subscription",
+   "host": "dafilms.cz",
+   "extra": [],
+   "expired": false,
+   "id": 226
+  },
+  {
+   "source": "redakce",
+   "category": "TV a audio",
+   "product": "AirPods Pro 3",
+   "text": "Nejlepší špuntová sluchátka od Applu, AirPods Pro 3 , na Amazonu zlevnila, jsou k dostání jen za 4466 Kč . V Česku jsou zhruba o tisíc korun dražší a sám výrobce si účtuje 6490 Kč. Tyto AirPody mají velmi dobrý a čistý zvuk, velmi účinné ANC a oproti předchůdcům umí měřit tep. Kvůli snímači se ale upravil design a sluchátka jsou méně pohodlná. V recenzi u nás získala známku 8/10.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 13:45",
+   "discount": "4466 Kč",
+   "url": "https://www.amazon.de/dp/B0FQF32239?tag=zivecz-21&creatorsDisableRedirect=true",
+   "host": "amazon.de",
+   "extra": [],
+   "expired": false,
+   "id": 221
   },
   {
    "source": "redakce",
@@ -1904,7 +2158,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 225
+   "id": 216
   },
   {
    "source": "redakce",
@@ -1918,7 +2172,7 @@
    "host": "daruj.sledovanitv.cz",
    "extra": [],
    "expired": false,
-   "id": 224
+   "id": 215
   },
   {
    "source": "redakce",
@@ -1932,7 +2186,7 @@
    "host": "televize.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 221
+   "id": 212
   },
   {
    "source": "redakce",
@@ -1946,7 +2200,7 @@
    "host": "amazon.de",
    "extra": [],
    "expired": false,
-   "id": 217
+   "id": 208
   },
   {
    "source": "redakce",
@@ -1960,27 +2214,27 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 211
+   "id": 202
   },
   {
    "source": "redakce",
    "category": "TV a audio",
    "product": "Reproduktory Sonos",
-   "text": "Na Amazonu koupíte chytré reproduktory Sonos levněji než v českých obchodech. Základní model Sonos Era 100 SL vyjde v přepočtu na 3713 Kč . Vyšší Sonos Era 300 je za 9914 Kč . Hlavně Era 300 nadchne prostorovým zvukem včetně Dolby Atmos vysílaném z jednoho místa. Hodí se k filmům, ale dobře hraje i hudbu. V recenzi od nás reproduktor získal 9/10, menší model 8/10. V českých obchodech jsou také v akci, ale zaplatíte o několik stovek víc.",
+   "text": "Na Amazonu koupíte chytré reproduktory Sonos levněji než v českých obchodech. Základní model Sonos Era 100 SL vyjde v přepočtu na 3713 Kč . Vyšší Sonos Era 300 je za 8939 Kč . Hlavně Era 300 nadchne prostorovým zvukem včetně Dolby Atmos vysílaném z jednoho místa. Hodí se k filmům, ale dobře hraje i hudbu. V recenzi od nás reproduktor získal 9/10, menší model 8/10. V českých obchodech jsou také v akci, ale zaplatíte o několik stovek víc.",
    "author": "Hlídač slev",
    "date": "25. 11. 2026 18:45",
-   "discount": "3713 Kč; 9914 Kč",
+   "discount": "3713 Kč; 8939 Kč",
    "url": "https://www.amazon.de/dp/B0GK9WHMKP?tag=zivecz-21&creatorsDisableRedirect=true",
    "host": "amazon.de",
    "extra": [
     {
      "url": "https://www.amazon.de/dp/B0BXLJ936Z?tag=zivecz-21&creatorsDisableRedirect=true",
      "host": "amazon.de",
-     "label": "9914 Kč"
+     "label": "8939 Kč"
     }
    ],
    "expired": false,
-   "id": 203
+   "id": 194
   },
   {
    "source": "redakce",
@@ -1994,21 +2248,21 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 202
+   "id": 193
   },
   {
    "source": "redakce",
    "category": "TV a audio",
    "product": "Špičková herní bezdrátová sluchátka",
-   "text": "SteelSeries Arctis Nova Pro Wireless v českých obchodech stojí přes sedm tisíc, ale na Amazonu jsou teď v akci za 4983 Kč . Patří k tomu nejlepšímu, co si k hernímu PC nebo konzoli můžete koupit. Sluchátka skvěle hrají, jsou pohodlná, mají velmi účinné ANC a dají se připojit kabelem, přes Bluetooth i 2,4GHz RF dongle. Tahákem jsou výměnné akumulátory, dálkový ovladač, mobilní appka, prostorový zvuk kompatibilní s různými formáty včetně Tempest 3D na PS5. Jen mikrofon není tak dobrý, jak by za danou cenu měl být.",
+   "text": "SteelSeries Arctis Nova Pro Wireless v českých obchodech stojí přes sedm tisíc, ale v bílé variantě jsou teď na Amazonu v akci za 5739 Kč . Patří k tomu nejlepšímu, co si k hernímu PC nebo konzoli můžete koupit. Sluchátka skvěle hrají, jsou pohodlná, mají velmi účinné ANC a dají se připojit kabelem, přes Bluetooth i 2,4GHz RF dongle. Tahákem jsou výměnné akumulátory, dálkový ovladač, mobilní appka, prostorový zvuk kompatibilní s různými formáty včetně Tempest 3D na PS5. Jen mikrofon není tak dobrý, jak by za danou cenu měl být.",
    "author": "Hlídač slev",
    "date": "25. 11. 2026 11:45",
-   "discount": "4983 Kč",
+   "discount": "5739 Kč",
    "url": "https://www.amazon.de/dp/B0GX1QKC33?tag=zivecz-21&creatorsDisableRedirect=true",
    "host": "amazon.de",
    "extra": [],
    "expired": false,
-   "id": 196
+   "id": 187
   },
   {
    "source": "redakce",
@@ -2022,7 +2276,7 @@
    "host": "sluchatka.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 188
+   "id": 179
   },
   {
    "source": "redakce",
@@ -2036,7 +2290,7 @@
    "host": "amazon.de",
    "extra": [],
    "expired": false,
-   "id": 185
+   "id": 177
   },
   {
    "source": "diskuze",
@@ -2075,7 +2329,7 @@
     }
    ],
    "expired": false,
-   "id": 169
+   "id": 161
   },
   {
    "source": "redakce",
@@ -2089,7 +2343,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 154
+   "id": 146
   },
   {
    "source": "redakce",
@@ -2103,7 +2357,7 @@
    "host": "sluchatka.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 147
+   "id": 139
   },
   {
    "source": "redakce",
@@ -2117,7 +2371,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 142
+   "id": 134
   },
   {
    "source": "redakce",
@@ -2131,13 +2385,13 @@
    "host": "sluchatka.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=c274cdeedb61628c8c4f79633e1acfcdc2fa0309166bfcf2ab62e13f058cf620ad02820adc94fd907631a2f42b98ac5f9b777902d788468f5a14d73f61957171a14d108a3ac37e3cf2dc0da82334bb41c17393ae51b32da79301b50832255c4e42fc2ae4e6d713a02a07c5d3aa6652b1c64eca4f98c6ac12233e760a5d32b827013cffbfa18a4f2fd5b37e2777a80aada9d62311bed3b92270f07f81b2822d9dd338e1478fa95b8372f62552b3444a2b846b7e7d4f907c818642ef5c8f2a22ce6dce07165a3fe54e7c7306632befbec6db423cb6b78285519a47bf1d60ebac5178f42ecebf1e43f391b7067997dbe913e8fc08eecc8b94d750c817e8e6532f205a7a176ca3156ba58185fcf49b66b0fd7283ac1ecd913eba1139331d77c16fbb609408f774a34124f5fd10c97b758ab07f52e759dad8ae14198d12ac9ecda3baff84c2b74fb6f32ab553f82051c53e2031896cdcf034fc99ccb2a069e3997029bbc6893c9db7193157af068f412c311af99f0b643abea3381865e82c784db6aa9648aa103c8d07e89ffb04fe30d471a0e270821a7acc8a08ba43ba633428896a63b1a9bce7e2a16fb34236e4cfc2abbd234dfbdeae6bb6f3f4c09ba068026df45886372d4b81d0893ac72d77a6a4508c6bf35b609b66bc7f2ba4af9f2fd3439bdee7a2c1ef7bfe5c4b4e61b5115ba89ebcdfbce3d13c14d5a611058a3f0bd7815510b955cab8be4f303d6aebaf12e303",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=956cdae20dcbfeefeb746aa77ebebb7e8506ec70c457daff23f798ff07a5dcd815783b442f118530288fed7c98b31fe7fcce000c1caee0d12656fbdc53cc5af74c3a7aaea42ec38babacb5b7175937e7e0372e503382fa576679e52fa1c23156691590fcdc5969d2bf7e6123cd38441439d78dc35336842a96c2a4d2adb64044be6f1d8d713462c02f5d26bc58045528554878f6eb4df1e6e952c93359a7a208bd360f394142a4bdb1ed97ba83480ff229af88c20c7d62baeb63a41dca55239942020848c10e8a4f3c7aeea40a158e14c09895ad4a23eb72ee4f1e9226b8aae5f974885a47c002765eb16f5464fa11d95093699f7b9b8ab31d7c411edc8aacc6eccc146a7ba966c812ee8aee8f0ee114c50e414322e9545d86b6befd2c24bb716933edce45acae63a56c3b35d7663030ac338b9c746afd60b6ccc05741baf34d06bf1630120a04673e98dcd24922b0baa6c57457305e0a47ead75c309c0a3c0d0aadb95e09e5c08da966a79648c3879526b9c31843e45fe67508a46df2ded844ffc9a762b142ad912b126cc7ec959abdf3ae93163e2b70b3e800838a83c5742f559f95046f00b511a66fcd6ce0385255e414da8e4f49b0ea2cfb03bddd5a3ebde8fd18a23fca6af2d24b03e78fbf9182c5010d782016ed6a3e2ac8eab7ea74fc49d677fbe52271f001ec821bf351ef1d5cd04c04d63d2cf024b25592322b8b54ba71dceecbf072e0a66b62b427bf5e2b",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 133
+   "id": 126
   },
   {
    "source": "redakce",
@@ -2162,21 +2416,7 @@
     }
    ],
    "expired": false,
-   "id": 129
-  },
-  {
-   "source": "redakce",
-   "category": "TV a audio",
-   "product": "Herní headset Razer",
-   "text": "Na Amazonu koupíte bezdrátová sluchátka s mikrofonem Razer BlackShark V3 X Hyperspeed jen za 1634 Kč . V Česku stojí minimálně 2400 Kč, ale typická cena je přes tři tisíce. Používají 50mm měniče, odnímatelný mikrofon a připojují se přes USB, Bluetooth i bezdrátový dongle. Na jedno nabití vydrží až 70 hodin, přitom váží jen 270 gramů. Na hudbu nemá Razer moc dobrý zvuk, ale ve hrách bude dostatečný.",
-   "author": "Hlídač slev",
-   "date": "16. 11. 2026 16:45",
-   "discount": "1634 Kč",
-   "url": "https://www.amazon.de/-/en/Razer-RZ04-05420100-R3M1-black/dp/B0F93SY4BH?th=1&linkCode=ll2&tag=zivecz-21&linkId=b7f87fbf26c743738a18cd2126e9b357&gaOptInStatus=true&ref_=as_li_ss_tl&creatorsDisableRedirect=true",
-   "host": "amazon.de",
-   "extra": [],
-   "expired": false,
-   "id": 124
+   "id": 122
   },
   {
    "source": "redakce",
@@ -2190,7 +2430,7 @@
    "host": "soundbary.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 117
+   "id": 110
   },
   {
    "source": "redakce",
@@ -2204,16 +2444,16 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 93
+   "id": 89
   },
   {
    "source": "redakce",
    "category": "TV a audio",
    "product": "Micro RGB televizor",
-   "text": "Velké české e-shopy plošně zlevnily Micro RGB televizor Samsung R85H s úhlopříčkou na 22 990 Kč , při zahájení prodeje v létě stál přes 35 tisíc. Jde zatím o nejnovější evoluci technologie LCD, která používá RGB Mini LED podsvícení zvyšující rozsah barev na úroveň OLEDu. Televizor má proto hezký obraz a podle Rtings je velmi vhodný pro hraní na konzoli, ale má problém se zobrazením některých bílých prvků, typicky titulků. Ty mají rušivé barevné okraje. V akcích jsou i menší modely Samsungu s úhlopříčkou 55\", ty stojí 17 990 Kč .",
+   "text": "Velké české e-shopy plošně zlevnily Micro RGB televizor Samsung R85H s úhlopříčkou na 19 990 Kč , při zahájení prodeje v létě stál přes 35 tisíc. Jde zatím o nejnovější evoluci technologie LCD, která používá RGB Mini LED podsvícení zvyšující rozsah barev na úroveň OLEDu. Televizor má proto hezký obraz a podle Rtings je velmi vhodný pro hraní na konzoli, ale má problém se zobrazením některých bílých prvků, typicky titulků. Ty mají rušivé barevné okraje. V akcích jsou i menší modely Samsungu s úhlopříčkou 55\", ty stojí 17 990 Kč .",
    "author": "Hlídač slev",
    "date": "9. 11. 2026 8:45",
-   "discount": "22 990 Kč; 17 990 Kč",
+   "discount": "19 990 Kč; 17 990 Kč",
    "url": "https://televize.heureka.cz/samsung-mre65r85hau/",
    "host": "televize.heureka.cz",
    "extra": [
@@ -2223,13 +2463,13 @@
      "label": "17 990 Kč"
     },
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=9b309025d0079134dade0e3ea438047697a44445d176ea9ee15eb7d7a5aff41bf79751cc235ba2cd268ab4fd32f93a71ac3c02a7050474382b5c0a1035f17ba8f5868b9532e20db2f79db476b672861351d8d1b01b1973d8963da3c5a970d86e89733d44a0710eca48c616e907165df4b470c47afd5945cd5e644cce89fe2cf67a2e5cebcb9d33dca8ef3c6b9a4db332beaebd85700ba2e497535b6bb3f68e7e436efa84e292bc56ef995a3a02d58b20a6cc0ace0ac8b09892b29fe0b3015df2195162ecc87c741f3ce80b301e6e54619cb86f951b548e845ac82e8e94027a0e9713ae5690bc900217c946225e204076a9f8003820c4752d1eaae8035d37aa41007e35c33249a7e47f6c1e51592205e7e8500154af1406746d392a44793c5e27a759d753bcaae5bcbd2a401b8249db124fd8c3b85e1db73d9e1d8129f667cae0386b241274e76ba5b177d2ba9756b660334ac748e8fbdeebbd7833bbc336a98256f073edbc9cd74fab5dce1247297ab87a19ea49351e4fe1103cac11b23d51c3df483944ad46df1ed4e16218511a69a43a7729e241411c28e312b62cb78864bf2a625e81f2254e9a3b27942342f1f8c3a0f81183d52dd1baa6baaf433e2240bed07248690bc068773d20492439233f9a0eb6d4b5e2af52c34872d1322f050cc4c228e3422ba9e6859133da21c8c3b19943b1c0d055b0150a2e34b59e1332703e",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=75e7a51101b9d8a9db0865621509ffc6cfa4c0f4ccb996de49b5e16166dd1e9bf931d0e6cee04f0482205fa84afe812ff1446931cb3463b5730a831b5f969cc2dffeea41016e1e59c7aa1ae340a7b5ba40b2f832d1d2ae58850128c63224a5f9842e6bdbc95bf98421431b70f88e8cb125b5e8b4eac4190c82523d65333beaeffd4168567761c83359574107ad24ad68071c07c797253c8ba6b3b83d90c591b1f03bb78c6d9b0c917cae6646fe220df05944210fd2570d9eb3836d38c253bc8fd5dc259381a30d32bcc6973e22d43c1b4694e9dac1ae88bc1a49a1ef8b70bd04bd7b7312004393945a749dee92c043cb4577157c456823224a6a8b3397606e26b6f2864f577da519cdb0d9a8b8d4d5debaf64b54b8b343aa2deabf4fe04e0a82639269d030213e94153949eadfe8b8177136a6b748475a956da8030fa5ae7b38aaa8f40cd8b031c7ff1cf04c83d484075f5b4e8f2095942bab32011a1b5ced7e65dbd9a58a40cdc1edf992a817885894c5abe45c8c2e25244b7ccdf3943689dc5781afce553ec9cb3df70fd720ae634f15604968d31fccbaf3ce0f51573cbe7f9b09e5aa4d499a6bd7a53669212d29244eb976f0415266f13cfd12f25add004839e08c5a6c3f71bf9c17f1d3620175106ab7dfefa65bfffe83f77d04e4b38f76324e4b689fed6fedb490ad1095050ae84bf74b292f4dfde3a5a019298a49cb08",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 77
+   "id": 74
   },
   {
    "source": "redakce",
@@ -2243,7 +2483,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 59
+   "id": 57
   },
   {
    "source": "redakce",
@@ -2257,13 +2497,13 @@
    "host": "sluchatka.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=8c6039211abd69e662d19b4887457c5f760078d72c4a70fee6c2f96efa438d6b77f6fdd26a504f69aef2655541ccef2ef7392e79b3374330644cbc49dc7e12039d63f223d5dd6b57a21c5853d66e3ad44e37c5bb1e7653c262be9549a90900e494b52d43b7ba15706ad6e8e9af5da3c361a808d606948c859e6705782bbf4a8f6367bc2ca05945af21e77917c70e7833f39f0cbe27a090557f327ff48a6b0db880c798e0b747dcc52eb6b6f23327b4689b6bd22668c1317f0731220aa1edcca036dfaeb3f3a6678621c15bb0206d7ba9f1278973ae5f2a517ff744cf503a699cd9eca021ae07dd646482165e27f8e4643f7b2b6c71a69402e72008ec52025b7902bd86816f4e8b70936300062183572f06b5de92936db5f5da3390c437c600c6f8ab7439b89d05ede4427fc1933c1887961d97ec15a2e7aa92a6681f954f6aea1eb2e34d2a52ee96d29ea77ec054357456f8fdffdd421f0ecf81ff2c66d59374795eb7a085a97959570b03fbcf850a01620b5c29d7479df31410fbdb817715777b870d00b341dbbfeab060260ef0ad3b6474b29558f274e3502e393573c273b2923d4af8225ddd15c74d184f6d6e3df70a7286e11c3288701a5ea1528eacb0d872e34902602b137e7736fce9132663e149d159ace78d64690c6c53dd0069fb8e7f3f0998d04e2ed109c41474bed3b1be0d3e5b8d8d73ae8d04e47469263f43d13b60dbb47bfb5e9a08574d64b5586e98",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=95435f26900f47709db56661d4dbd306069b3422ab54ab12c0d905d35d8a14182fcd96e29f506a1ad03596a0e3540d754688a689b350fdffe297c1934572cb85bcd6e38b17267f0f5eeff8b649fce332aab638fffe5ac7ea845b48f8089a20b49cbfdc345a48ad3febb5cb4ef9c9a7e3bd0a8c9a922b46df84b444e472ead1f22dbca6d0039621a110916471bc03e5db9d9790b2f928868f6b09fd35f3cf5adaf099867c69968509e24f94f92f661b12f6ae93d90808c97c00dd579386a8e581dcf1efc96fa438f5183e364cfda504064dfd444d1cee5ba74c9c18bfb9c5655f53f079dbbc536f3b245eea9ce5ea5580597149efd70444f3d686747bcd8c69b10af3aa31b414520111870fec64da6a06f1a6aa4dc43dd5aca244dde029e84a32e465669219a41efa2142351573c03b472cfbab54e521dc0e175f3264ab8e8e50416b19c8045eed2275c1f6957a25897794db4db5ac91c92abeba9c5812bea1dcca56c82d1893fe28dfff8c6c211c3f019e819dc19563a628c36a410aa09e8ec8dd07dbd8ecc1f36f0f927ae17a6a0ee175fd37a13158efdc57c1e12bfba0110e58f477c1a78ef156f1fc51cc94bbb328b591a0aa053d247f01ff1c34dec26c78b2d05ba32d14f543c997fbc85d8c070045e0c2a9f4e91fab47a797a5b59eb8e57bd8c84e0cf108be32d6754c95baf910691b2c74733eb167ba6c63a8bccbff42862fca15c5ff1be7bbbbdbfd0d3529a2",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 54
+   "id": 52
   },
   {
    "source": "redakce",
@@ -2277,21 +2517,21 @@
    "host": "soundbary.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 52
+   "id": 50
   },
   {
    "source": "redakce",
    "category": "TV a audio",
    "product": "Sluchátka Xiaomi s obří výdrží",
-   "text": "Čerstvá novinka Xiaomi Redmi Neo plošně zlevnila o 20 % na 896 Kč (a dají se koupit i levněji). Mají dobrou skládací konstrukci, slušný zvuk a opravdu dlouhou výdrž, budou hrát několik dní. Připojují se přes Bluetooth 5.4 s podporou kodeků AAC a SBC, nechybí současné spojení se dvěma zařízeními ani Google Fast Pair. Můžete je ale připojit i přes USB-C s přenosem Hi-Res Audio. V recenzi od nás sluchátka dostala nadprůměrnou známku 8/10.",
+   "text": "Čerstvá novinka Xiaomi Redmi Neo zlevnila na 677 Kč . Sluchátka mají dobrou skládací konstrukci, slušný zvuk a opravdu dlouhou výdrž, budou hrát několik dní. Připojují se přes Bluetooth 5.4 s podporou kodeků AAC a SBC, nechybí současné spojení se dvěma zařízeními ani Google Fast Pair. Můžete je ale připojit i přes USB-C s přenosem Hi-Res Audio. V recenzi od nás sluchátka dostala nadprůměrnou známku 8/10.",
    "author": "Hlídač slev",
    "date": "3. 11. 2026 8:45",
-   "discount": "-20 %",
+   "discount": "677 Kč",
    "url": "https://sluchatka.heureka.cz/xiaomi-redmi-headphones-neo-obsidian-73670-cerna/",
    "host": "sluchatka.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 37
+   "id": 36
   },
   {
    "source": "diskuze",
@@ -2347,7 +2587,7 @@
    "host": "sluchatka.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=183acee7ea64f6688d656dab74dc762b5ac08d0234501f40d42e0ee3e04d7eb496c90cecb788f2a1c1c0b1470014e37283b00c2c265f226d7cb08f1f77fc9c372e1253a2f5613b09458697836cd40143ec2a1aaba310ef93c9def14d40b8f0299377b16323576bd2c7d1b81925bdd4b7f0cefa0366f44ce45b3d72708fd588c56cdcb23cb5d046fa3e1daf56e3c15d7a7023d249623465db7a34fd3376667fe46370d8077523dc4691dec6badcc5110517d9852bde8d1714770e38425c4d5c2d25d18780e8840914f456c95606c910b2b05e7efdda665dbda02969bba19d99d4999168295b5832a99c24e0bf3133d17863451306e129846b0816e0ae0c831de3acf0c3009d2be02f11eed000a8b5d55f9d236f38e1985654726ccdc7c86c39a1819b31eb676f0d218c53e953a1888ea5f23dfb4674f7f849759c7a270585f010d2cf8e7f2bc45d6ea2ac3e29831934fddd599717effcacb0d8197f8135b0f2ebf0d540fa6dff990a62fc936bcab3c1f670414093fe2a5e0fc5be518e51051c371dc6d567bc870142d518f24155394bf78e87504b8a03034c73b0c7d096beb5913b37a186aeb7a41650d96633e354029f21a00047eceeeb5a8c7874f3e8d4e4b9e0bc1c356acf01c2766a1b4d4ea354b7c2fd196261e42cef472377ca21ad6abb859b3f28c9735846a8f4eac6a0cc0358b1a8cfa8f566883d1762cd20873cda08",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=ac74b97bb469a8b0add83611de7015942f5b080b03261e8d0e16caf0e3ac0a9c4eb1eb00de69d72f0a0a8ebc4d1f686f259aabb0bcc9e118c514a7d7904fa8460605797a5a693f48c23e4654d16b57d4e375a8bd5297d5bd98c0b6270e4a14f56ea8d83439ef563ce1b59d6ff9cb9be14c5719c88349474fb83aa0a86290e9c084d06b8dd5c213ff2d89fcb120bedc3a7923b7861043a6d630115b39430fcfe92b9a21772739499b196ec58fe95f07b52237c1d38a3fa63728eee2a95db903ab4e80b3afb8909811e5e233148d10ae96abb46f08f07fc04d94622f265283daf2817c42fcd0adcce36ead169872a025ff0e7d34cc8376943deaec2b6a66e9e11a3e9def7144acc67ac4cf66f0d4252b1a85d0c2d400e15e3ce23afd1526071ca917f2a2e04e7767934f0fd9afc89c5679290567778fe560f8cadc43b0c518a73c626e3ee48b910fc08c34ad0ec70a938e96158d11ab7dff1b9693271099e4a39dfeb9a5d74302a4a09f282a17dafcbf07ccf12bf20d337573110d8f7f0c4ae010c5168ffbe9752d4d8d5250d38efd12347f939a8c1e05b99f875707ea31e09cad82a7cd276c657d0064015fe32819e40f520ef4e4c33e97fab608cc2b2bc4d7d4635646abbd0839292df1e5f27a9a3a5171af8a196622ecc0680d5c9ee24a84bc3a2664eb15be70f03946c0b1704af1dd",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
@@ -2397,36 +2637,16 @@
   {
    "source": "redakce",
    "category": "TV a audio",
-   "product": "Ještě levnější Sonos Ace",
-   "text": "Sluchátka Sonos Ace znovu zlevnila na historické minimum. Na začátku Black Friday cena spadla plošně 5690 Kč, teď už jsou skoro všude za 4990 Kč . Dříve se prodávala i za dvojnásobek. Mají dobrý zvuk, účinné ANC, prémiové provedení a hromadu užitečných funkcí. Pro sledování filmů jde o jedny z nejlepších sluchátek vůbec, podporují i Dolby Atmos. Ace skvěle spolupracují se soundbary od Sonosu. Více se o nich dozvíte v naší recenzi .",
+   "product": "Herní headset Razer",
+   "text": "Na Amazonu koupíte bezdrátová sluchátka s mikrofonem Razer BlackShark V3 X Hyperspeed jen za 1634 Kč . V Česku stojí minimálně 2400 Kč, ale typická cena je přes tři tisíce. Používají 50mm měniče, odnímatelný mikrofon a připojují se přes USB, Bluetooth i bezdrátový dongle. Na jedno nabití vydrží až 70 hodin, přitom váží jen 270 gramů. Na hudbu nemá Razer moc dobrý zvuk, ale ve hrách bude dostatečný.",
    "author": "Hlídač slev",
-   "date": "14. 11. 2026 16:45",
-   "discount": "4990 Kč",
-   "url": "https://www.alza.cz/sonos-ace-black-d12360245.htm",
-   "host": "alza.cz",
-   "extra": [
-    {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=bce8df6711923a5cd15c8002d1c86b88517041906dc83b18f0141ae09bb6452e3c240fd891b6885952b1f8ea3ce681e0ad4678c263548d10ffc3e6a1667f93db7942d951e65bd85efa006e66f58f05dc73a71c20ff042d3a883af398fedb76402812cbb89a64147675f3dc716b3deac2185c685a07fc88c43857403d4da679759d3918ec57bd8d02721b50c696fcf61a735116992d6d6e46f06af55e04639d9c9542b0a09122cc8cb1087d8980d0e061566460f1ad1a1165192409668ef69baf2dd36f274e33e8b2efae73f79e3dbe3e613fd0b746eec057e73a5ee4424c882423793a905862e05c86532f5ca26542d94832044c7de25248e7aad9946a2ee9093b0598821e7e60737521b10dca478f2e616496d18c06a4715166887ae96f0b822f92a1f2c4e17bf505b15ee5700107d727df049d2d15a45521ef4b21d9499ff9d89e619122454b14f62997a4c9724b42bc15b914d68a8e47d859dffd91fa44b531bf426a964410a45b32c4d12afd3c93f74b323b6f582dacf8e4d2ad9b7b7fb617023b977227bf9f9078663c939ea2e59c10f7acfe59084e41b05ecb6b48c6df37a823a8a3614cf81bf4b0b600631870e435fde49d991ca72264fb763a60010fcf0be95f08614cfd385f52a442d44ea021600c3e7ee187a0f53ac42c3a232d0dcb9b023716762b67dec90c1346b6b4d232ba07d70868f667fb5fe9efc932dfa2",
-     "host": "serve.affiliate.heureka.cz",
-     "label": ""
-    }
-   ],
-   "expired": true,
-   "id": 113
-  },
-  {
-   "source": "redakce",
-   "category": "TV a audio",
-   "product": "Nejlepší bezdrátová sluchátka za osm tisíc",
-   "text": "Bose QuietComfort Ultra 2. generace běžně stojí devět nebo deset tisíc, v Datartu jsou teď jen za 7985 Kč . Jsou pohodlná, skvěle hrají, mají účinné ANC, dobrý prostorový zvuk a vydrží až 30 hodin s potlačením hluku nebo 45 hodin bez této funkce. Podporují multipoint, kodeky SBC, AAC a aptX Adaptive. Nechybí Google Fast Pair ani Spotify Tap, dají se připojit analogovým kabelem i přes USB-C.",
-   "author": "Hlídač slev",
-   "date": "3. 11. 2026 17:45",
-   "discount": "7985 Kč",
-   "url": "https://www.datart.cz/sluchatka-bose-quietcomfort-ultra-headphones-2nd-gen-890101-0100-cerna",
-   "host": "datart.cz",
+   "date": "16. 11. 2026 16:45",
+   "discount": "1634 Kč",
+   "url": "https://www.amazon.de/-/en/Razer-RZ04-05420100-R3M1-black/dp/B0F93SY4BH?th=1&linkCode=ll2&tag=zivecz-21&linkId=b7f87fbf26c743738a18cd2126e9b357&gaOptInStatus=true&ref_=as_li_ss_tl&creatorsDisableRedirect=true",
+   "host": "amazon.de",
    "extra": [],
    "expired": true,
-   "id": 42
+   "id": 117
   },
   {
    "source": "diskuze",
@@ -2454,7 +2674,7 @@
    "host": "sportovni-kamery.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 120
+   "id": 113
   },
   {
    "source": "redakce",
@@ -2468,7 +2688,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 116
+   "id": 109
   },
   {
    "source": "redakce",
@@ -2482,13 +2702,13 @@
    "host": "autoradia.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=415e1912b9f5cdc0187f175ea3a9b7cd4344c095e212568c93bf96a12fd995644f4ef725210eac4940948dad197ac3011ef66e8e5b0555ff3f024c9c8c0457906aedb3e9e91fd19e8fae898226e8867dea1bfc0a60a11af967e62b0c0abe8c32a1f6bfd9876f71ce2998f64453a238c12b3c2a92419c3acb99614bc5bcde68bd6f595e2bbd28afdde70c486acad28df824cebea43850ddf84230838930fbfdf71f1cbb49c4fdb1c28b1f83327aff2a62e0d27361075ed85e2752bec6885c64892b0768a1c60461338f78926df68bffe39384c78502090da2b1d41da78fb64e0d27e4c40fa9f242d948679dadb3a8f9d8b753126561beacbe99996145c84ee62f6f3efbc587fced2230965ce50194f3bfebf101e679b5309d54870b5ccfa1ce94c468c4ab84d05d4ab574da9c848210fb585d59ccfaec42058b03c2d9c3e699b190da27a927733655062cc61e2d6d1025c18913a21f90cdc333f3eb58aeac741425ba09c14fd758250f9882a8e0b922e9116aaa22189c4ea50697b0d85059a41536274cc158f9109b7429ff3f3f9c3ae8ce2d62a208f0d6cdb067b9fbcfeab063ae55fcad1da910d21517cf9dca2b6a332c7608b278584588c2bc60d1eba64314e84815a411f50c4efad6cad7bf58f56b9a6ddca00d3dcafc08b7b4787e4ff07b1c67ee9c265621967b45258a2b41f7ae0e421c5b490e17875cc2912faa9e2e97",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=e9515a955dd65e2ad4ca33da9ded6a57a05c36e7fdf44c406e17f315a6f1df766da35ae08d3d86592857b71df50dcf99b6e092e2f23d7ef1225b0b2352775376ac60209f14afb261f2f931cc3ff9f72d70ee97862515255f54aa576408241138ecc9e3269a7812a036a0efd6400a879d2ed174b59b3776e651c87b39ed3fd2df801a0fd66ed9d5906ea0ecd46b00ae23fe2bfd2211670c20e16f4c34d96049ce3024e9cbac122036b3f8a46850c025bce27433d1c529338d34ac71e5719060da1cdd60d8e87cb089496b145147d039b6eeb8da2d212f3addd992a1fcc875d7494b7c335b5b2ed21430bbaf474d042375d560ad54c2e3a765de1b268baaf2bef3214dc16e4194f5fb066ce5a92e0f026fddb58be64d2f85cda75edfcfc12983bfb252f6debfc4b544c0e0dbb6b1d2e7ec132536ddfbc65a857a8b70ee65d0abf2a844bbd91bf70690426da27a77709abb98258b525e374c66ee78b640a8d3078ae79da16f438e90c4bf68614b43a3a0e2acbc12e7be7616218fae88869e2f9eee1a52b4642373dc1718bd3c291dfa82b67fbdc43685c91630022f18d1b3a4c8045e68e8da172910d1e2156ef792e49b7b960e9fd0b6c92308fdc4d3347396d0b91f04d9f3b41ef700f8a6b3f800bb33219235e4dd505e57a815066284268c7931b358a347349ce378dc6031a6d8539cb989ab4f622f22a739b26c42b34b0ab0be",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 80
+   "id": 77
   },
   {
    "source": "redakce",
@@ -2508,7 +2728,7 @@
     }
    ],
    "expired": false,
-   "id": 73
+   "id": 70
   },
   {
    "source": "redakce",
@@ -2533,21 +2753,27 @@
     }
    ],
    "expired": false,
-   "id": 69
+   "id": 66
   },
   {
    "source": "redakce",
    "category": "Chytré hodinky a fitness",
-   "product": "Hodinky se svítilnou",
-   "text": "Menší 44mm varianta hodinek Amazfit T-Rex 3 Pro s 1,3\" displejem plošně zlevnila v Datartu na historicky nejnižších 4990 Kč , jinde stojí minimálně sedm tisíc. Jde však o méně obvyklou šedo-zlatou variantu. Mají displej s jasem až 3000 nitů krytý safírovým sklem. Vydrží až 25 dní (menší model 17 dní), mají všechny myslitelné senzory, offline mapy, bezkontaktní placení, a hlavně svítilnu, kterou Amazfit okopíroval od vrcholných modelů Garminu.",
+   "product": "Sleva v Decathlonu",
+   "text": "Decathlon nabízí extra slevu 150 Kč (objednávky od 1500 do 2499 Kč) nebo 300 Kč (objednávky nad 2500 Kč) při nákupu skrz mobilní aplikaci, když zadáte kód BF26 . Kupříkladu sportovní hodinky Garmin Forerunner 165 jsou na Decathlonu už tak nejlevnější na trhu, když stojí 4299 Kč . Se slevou ale zaplatíte jen 3899 Kč.",
    "author": "Hlídač slev",
-   "date": "26. 11. 2026 18:45",
-   "discount": "4990 Kč",
-   "url": "https://chytre-hodinky.heureka.cz/amazfit-t-rex-3-pro-44mm_3/",
-   "host": "chytre-hodinky.heureka.cz",
-   "extra": [],
+   "date": "28. 11. 2026 10:45",
+   "discount": "4299 Kč",
+   "url": "https://www.decathlon.cz/lp/i/black-friday-jde-do-finale",
+   "host": "decathlon.cz",
+   "extra": [
+    {
+     "url": "https://sporttestery-computery.heureka.cz/garmin-forerunner-165_2/",
+     "host": "sporttestery-computery.heureka.cz",
+     "label": "4299 Kč"
+    }
+   ],
    "expired": false,
-   "id": 215
+   "id": 239
   },
   {
    "source": "redakce",
@@ -2567,7 +2793,7 @@
     }
    ],
    "expired": false,
-   "id": 198
+   "id": 189
   },
   {
    "source": "redakce",
@@ -2597,7 +2823,7 @@
     }
    ],
    "expired": false,
-   "id": 190
+   "id": 181
   },
   {
    "source": "diskuze",
@@ -2625,7 +2851,7 @@
    "host": "tachometry-na-kolo.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 168
+   "id": 160
   },
   {
    "source": "redakce",
@@ -2645,7 +2871,7 @@
     }
    ],
    "expired": false,
-   "id": 164
+   "id": 156
   },
   {
    "source": "redakce",
@@ -2659,7 +2885,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 162
+   "id": 154
   },
   {
    "source": "redakce",
@@ -2673,7 +2899,7 @@
    "host": "chytre-hodinky.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 152
+   "id": 144
   },
   {
    "source": "redakce",
@@ -2687,7 +2913,7 @@
    "host": "sporttestery-computery.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 139
+   "id": 131
   },
   {
    "source": "redakce",
@@ -2701,7 +2927,7 @@
    "host": "sporttestery-computery.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 121
+   "id": 114
   },
   {
    "source": "redakce",
@@ -2715,7 +2941,7 @@
    "host": "chytre-hodinky.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 114
+   "id": 107
   },
   {
    "source": "redakce",
@@ -2729,7 +2955,7 @@
    "host": "amazon.de",
    "extra": [],
    "expired": false,
-   "id": 105
+   "id": 100
   },
   {
    "source": "redakce",
@@ -2743,7 +2969,7 @@
    "host": "eshop.o2.cz",
    "extra": [],
    "expired": false,
-   "id": 104
+   "id": 99
   },
   {
    "source": "redakce",
@@ -2757,13 +2983,13 @@
    "host": "chytre-hodinky.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=564dc0805fb5a72760f1f39ebbfd792ca8dfe7fc5ce9e97a8a7ce1da322e03b7e54001d1ee2f15e2a93b59e4f09502e3b0544547ad5a4fad688001a7a8d843fd058876a7ce016b88e83b91b4a3dd242d24926466cd4868439ccdb43ae2e73ac441def75dd4b73daf6e656e049a4f3a95d12c1b9e9a4d259532b07cab3564b1f61b1812ba59816dcaa07feb2294741ec625d1de417bd0a49a36b73140cdf71693d45569136ad9f93f0b5b00b7ece91bfd845a209dc05dd0c9e8caadaac3564eb1fe6f5fd9aeb1e5dcbccdbc41810b3f17be902b559aba024307a068a929a4bb872733fc0424c672ab25719b59a327b560fb73ddfc2678d60df1728f27b6e46ce73b9911ac8f4f434d8fe2231ae9b815f175432ab85c7e5fcdcd54af8cbc736f4a020414ec6cd41407db822be5f331b2349d63e351363d04b9356caffa6e88f8d28b51b6aab7ae2ddba21628bf281f6c337ad39971e36517dd8c5fbd69f396d16070c1c58232e4d043eb26c92a9c9c377d68742cc8a36dd8e5aba077274d4a894fe827eee4291905bb57f039ccfc9ad13c12ae1fe804a2f3e16c32b650ab0e3010065dddcc2b82e876b884f5b38cfe142e13e15b9e6a21ccdef8418e3f470b1a0eabef38b0605818f5be0f78956421ba291291ebf59e5289c771605b44343d3367656f9db8aa4987487c0fea38b76dcba8a967a7341c8e10644ee23e8a6a78af00f8d84cd93ec7ba7cf3ebca0ad909cb05",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=9108c51875367def9493b53e53cc141ea46c70b629b8285716c1e31d8af643863a91c9f5dd02617a1189789abe0713f46a96f4084f02855252418a36833cd7fa4ee4f47cb0549564f010589e7f21a7be98d12a588b1ba50511a0127e0264981a33448cfc2dcf04afcaad4c522645bab71eee4a71417efb3f97d1602cdfd2494f90c968aeac6df44f75f125aa5d9f89e27a514fed2fe1d1ddafc43acbf68f49b8b5b3371fcc0edfc39090e944695772bd5337f715aebf867a25fe4c54e422b4a40115df18f330802e709c0e94782836ac5e684e7661bf39bed299abf6af6d12b5357ce560e466c28c82b3867e63d3515b3aff4e4225edf5a1a47f18ee8954e3b810edd1ec7d888a99502964ac7b591352969377aea733f53feae0a0e5be048839cd31d867e189ae6b2daddf34a0db542a365e07f8007e7ce67eb51d08145476d8341b6175e631ef7ba29e445de7d05b8516f420fadcc7e7597eb890db01f89ad344a4ebeb903ef9d605aa09f1ef61051907fb235f86f72576bd0024d01f262743b4415592f750ed6cb39196d8e8dedafc46256a1433b1af01137b1391372581871465040170f76a63c1ee3cc9d64ca9338cecbe63f7a97b8d8aa4601e2287abb21d762ae49a77366fbf4c85e778cd0fcf1edd293c4d0846951235ff65f39f422a6922a78c8d2a11f2bc98838f39228ad64e765c6881b688a95fe3aecdf2149e31bd6255d679b74f2afc165bca11221dae",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 95
+   "id": 91
   },
   {
    "source": "redakce",
@@ -2776,31 +3002,6 @@
    "url": "https://www.alza.cz/wowme-prisma-cerne-d13079520.htm",
    "host": "alza.cz",
    "extra": [],
-   "expired": false,
-   "id": 64
-  },
-  {
-   "source": "redakce",
-   "category": "Chytré hodinky a fitness",
-   "product": "Watch Series 11",
-   "text": "Mall nabízí loňské hodinky Apple Watch Series 11 (46mm) za 8065 Kč , běžně se vyprodávají za deset tisíc. Dobrou akci má i Alza, tam stojí 8790 Kč . Hodinky jsou to primárně lifestylové, nikoli sportovní, tam vás bude limitovat výdrž. Apple ale má bezednou studnici aplikací, měří EKG, můžete s nimi telefonovat nebo platit v obchodech.",
-   "author": "Hlídač slev",
-   "date": "5. 11. 2026 18:45",
-   "discount": "8065 Kč; 8790 Kč",
-   "url": "https://chytre-hodinky.heureka.cz/apple-watch-series-11-46mm-klavirne-cerny-hlinik-s-cernym-sportovnim-reminkem-m-l-meux4mp-a/",
-   "host": "chytre-hodinky.heureka.cz",
-   "extra": [
-    {
-     "url": "https://www.alza.cz/apple-watch-series-11-46mm-klavirne-cerny-hlinik-s-cernym-sportovnim-reminkem-m-l-d13078830.htm",
-     "host": "alza.cz",
-     "label": "8790 Kč"
-    },
-    {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=d62da3bb9b13e0e978800f2da14ea90e93546b2e137b98fb8ba2afd972a80ba901df612c717ed8c62e1080e8e6e7c009d810a8f62a7a90976220579a97d16b7362c526d2272797a4e20e1177a8c4182024ccad7d720721a3965a86a100b982bba4fe7494fc72b1e8604cf5a29999141c0a8c44a58604f2a3c6e1e535e8ad2dd453b820a97c08be34260298cd7b0d55370559b4ac347156afbb6ec7984486d8976b160a9ec517a449dc14e3ce55a3b30b3de425cf224ba66cf777897f194258c2036ec44d9c02952db497dc35ebbc432a8e9073a75427060d7cc7903416070e0e0df4abdd58b32097b4b238562d7f022fce9067cc07c4d1613cd570683919992c935c0afa2158dd52d6be2a6d0ce8a62de97926ee727fb2af890b4fa3935623ef9dfe60a62bf2bc2bc1f4a66fd09ce144918c1dd31be067bf1b8a98b193914214b11f54bbf4f853960171aed29c2aa4fc91cfb7a4874a108ff0584a8f3c3470d3da3f50f2bb7aeafd5c74e8c2b8e855e8ed4966239447c45459614d73635413a35036735baf8cd0a1c8674d23495e65e77320edfa7998fee64abd2a5a8dbb274608934ce6fc48e37dbb6ca80c7f0f05a53130ffb79c968c83e53f2b2cebf8f29f7a271947c6241abb6d825d73160fbbb365ab8423626c00a82acc67b6e9f1d6bd1f7f0bbf93adc30c319608a7064ad1649a8db43f79cb90944a6e6865d5c0306f45e8298a9c0cd8471830e033ffffd2ea47b678674c7be9ea20b68c993fa14b0c806423e402c2c39c8e8d72601111ee8ea1542cf8499b83dfc427f2908960050a21056b67a38d1116ba97a9d9434613f0",
-     "host": "serve.affiliate.heureka.cz",
-     "label": ""
-    }
-   ],
    "expired": false,
    "id": 61
   },
@@ -2816,7 +3017,7 @@
    "host": "kupkolo.cz",
    "extra": [],
    "expired": false,
-   "id": 47
+   "id": 45
   },
   {
    "source": "redakce",
@@ -2836,7 +3037,7 @@
     }
    ],
    "expired": false,
-   "id": 44
+   "id": 42
   },
   {
    "source": "redakce",
@@ -2850,21 +3051,83 @@
    "host": "chytre-hodinky.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 43
+   "id": 41
+  },
+  {
+   "source": "redakce",
+   "category": "Chytré hodinky a fitness",
+   "product": "Hodinky se svítilnou",
+   "text": "Menší 44mm varianta hodinek Amazfit T-Rex 3 Pro s 1,3\" displejem plošně zlevnila v Datartu na historicky nejnižších 4990 Kč , jinde stojí minimálně sedm tisíc. Jde však o méně obvyklou šedo-zlatou variantu. Mají displej s jasem až 3000 nitů krytý safírovým sklem. Vydrží až 25 dní (menší model 17 dní), mají všechny myslitelné senzory, offline mapy, bezkontaktní placení, a hlavně svítilnu, kterou Amazfit okopíroval od vrcholných modelů Garminu.",
+   "author": "Hlídač slev",
+   "date": "26. 11. 2026 18:45",
+   "discount": "4990 Kč",
+   "url": "https://chytre-hodinky.heureka.cz/amazfit-t-rex-3-pro-44mm_3/",
+   "host": "chytre-hodinky.heureka.cz",
+   "extra": [],
+   "expired": true,
+   "id": 206
+  },
+  {
+   "source": "redakce",
+   "category": "Telefony a tablety",
+   "product": "AirTag 2 za pětistovku",
+   "text": "CZC nabízí sadu čtyř AirTagů druhé generace za 1930 Kč . Jinde jsou minimálně o 250 Kč dražší, doporučená cena Applem činí 2690 Kč. Pokud je ale koupíte skrz mobilní aplikaci Allegro, kde zadáte slevový kód APP20 , tak dostanete 20% slevu. Vyjdou tak na 1544 Kč. Vylepšené lokátory mají delší dosah Bluetooth i UWB a hlasitější repráček. Hodí se na klíče, do peněženek, kufrů, batohů, na kola nebo další věci, které se mohou ztratit.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 12:45",
+   "discount": "-20 %; 1930 Kč",
+   "url": "https://lokatory.heureka.cz/apple-airtag-2-generace-4ks-mfea4zm-a/",
+   "host": "lokatory.heureka.cz",
+   "extra": [],
+   "expired": false,
+   "id": 241
+  },
+  {
+   "source": "redakce",
+   "category": "Telefony a tablety",
+   "product": "Samsung Galaxy S26 Ultra",
+   "text": "Nejlepší korejský neskládací mobil Samsung Galaxy S26 Ultra (12/256 GB) v oficiální české distribuci plošně zlevnil o čtvrtinu na 26 990 Kč . Pokud vám nevadí šedá distribuce mobilů určených pro jiné trhy, tak můžete ušetřit ještě další tři tisíce. iMobily.eu jej prodávají za 23 655 Kč . Má vysoký výkon, skvěle fotí, podporuje stylus a láká na inovativní soukromý displej.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 7:45",
+   "discount": "cca -25 %; 26 990 Kč; 23 655 Kč",
+   "url": "https://www.alza.cz/samsung-galaxy-s26-ultra-12gb-256gb-black-d13233595.htm",
+   "host": "alza.cz",
+   "extra": [
+    {
+     "url": "https://mobilni-telefony.heureka.cz/samsung-galaxy-s26-ultra-12gb-256gb-s948b-black/",
+     "host": "mobilni-telefony.heureka.cz",
+     "label": "23 655 Kč"
+    }
+   ],
+   "expired": false,
+   "id": 236
+  },
+  {
+   "source": "redakce",
+   "category": "Telefony a tablety",
+   "product": "Apple Pencil Pro",
+   "text": "Nejlepší tabletový stylus od Applu je na Amazonu za 2465 Kč , minimálně pět stovek levněji než v českých e-shopech. Pencil Pro je kompatibilní s iPady Mini (A17 Pro a A20 Pro), iPad Air (M2 až M4) a iPady Pro (M4 a M5).",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 20:15",
+   "discount": "2465 Kč",
+   "url": "https://www.amazon.de/dp/B0D3J7CKFR?tag=zivecz-21&creatorsDisableRedirect=true",
+   "host": "amazon.de",
+   "extra": [],
+   "expired": false,
+   "id": 234
   },
   {
    "source": "redakce",
    "category": "Telefony a tablety",
    "product": "Bezdrátová autodiagnostika do mobilu",
-   "text": "Diagnostický skener OBDeleven 3 zlevnil v Mironetu na 1 876 Kč , jinde je klidně o tisícovku dražší. Bluetooth adaptér do slotu OBD2 umožňuje přes mobilní aplikaci číst i mazat chybové kódy a sledovat živá data u vozů značek Audi, Škoda, Seat, Mini, Rolls-Royce, Lexus, Ford atd. V základním bezplatném tarifu zvládne běžnou diagnostiku, pro pokročilé kódování nebo aktivaci funkcí na jedno kliknutí je však nutné přikoupit kredity či roční předplatné.",
+   "text": "Diagnostický skener OBDeleven 3 zlevnil v Mironetu na 1 868 Kč , jinde je klidně o tisícovku dražší. Bluetooth adaptér do slotu OBD2 umožňuje přes mobilní aplikaci číst i mazat chybové kódy a sledovat živá data u vozů značek Audi, Škoda, Seat, Mini, Rolls-Royce, Lexus, Ford atd. V základním bezplatném tarifu zvládne běžnou diagnostiku, pro pokročilé kódování nebo aktivaci funkcí na jedno kliknutí je však nutné přikoupit kredity či roční předplatné.",
    "author": "Hlídač slev",
    "date": "27. 11. 2026 11:45",
-   "discount": "1 876 Kč",
+   "discount": "1 868 Kč",
    "url": "https://autoskla.heureka.cz/bezdratovy-diagnosticky-adapter-obd-ii-obdeleven-3-s-bluetooth/",
    "host": "autoskla.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 226
+   "id": 217
   },
   {
    "source": "redakce",
@@ -2878,7 +3141,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 220
+   "id": 211
   },
   {
    "source": "redakce",
@@ -2892,7 +3155,7 @@
    "host": "xtel.cz",
    "extra": [],
    "expired": false,
-   "id": 180
+   "id": 172
   },
   {
    "source": "redakce",
@@ -2906,7 +3169,7 @@
    "host": "",
    "extra": [],
    "expired": false,
-   "id": 178
+   "id": 170
   },
   {
    "source": "redakce",
@@ -2920,7 +3183,7 @@
    "host": "nvidia.com",
    "extra": [],
    "expired": false,
-   "id": 157
+   "id": 149
   },
   {
    "source": "redakce",
@@ -2934,7 +3197,7 @@
    "host": "amazon.de",
    "extra": [],
    "expired": false,
-   "id": 156
+   "id": 148
   },
   {
    "source": "redakce",
@@ -2948,16 +3211,16 @@
    "host": "",
    "extra": [],
    "expired": false,
-   "id": 155
+   "id": 147
   },
   {
    "source": "redakce",
    "category": "Telefony a tablety",
    "product": "iPad Pro",
-   "text": "Allegro prodává nejlevněji ze všech obchodů iPad Pro 11 s čipem M5. Verze s 256 GB úložištěm a Wi-Fi stojí 29 891 Kč korun. Varianta s dvakrát větším úložištěm je za 34 990 Kč . Jinde jsou o několik tisíc dražší.\n\nPro má jemný a jasný OLED displej, ohromný výkon díky čipu M5 a 12 GB RAM. Nabízí výborné reproduktory, Face ID, Lidar. Díky pokrokům v iPadOS už navíc velmi často dokáže plně nahradit počítač a dospělý desktopový operační systém.",
+   "text": "Alza prodává nejlevněji ze všech obchodů iPad Pro 11 s čipem M5. Verze s 256 GB úložištěm a Wi-Fi stojí 29 990 Kč korun. Varianta s dvakrát větším úložištěm je za 34 990 Kč . Jinde jsou o několik tisíc dražší.\n\nPro má jemný a jasný OLED displej, ohromný výkon díky čipu M5 a 12 GB RAM. Nabízí výborné reproduktory, Face ID, Lidar. Díky pokrokům v iPadOS už navíc velmi často dokáže plně nahradit počítač a dospělý desktopový operační systém.",
    "author": "Hlídač slev",
    "date": "19. 11. 2026 17:45",
-   "discount": "29 891 Kč; 34 990 Kč",
+   "discount": "29 990 Kč; 34 990 Kč",
    "url": "https://tablety.heureka.cz/apple-ipad-pro-11-m5-2025-256gb-wi-fi-silver-mdwl4hc-a/",
    "host": "tablety.heureka.cz",
    "extra": [
@@ -2968,7 +3231,7 @@
     }
    ],
    "expired": false,
-   "id": 151
+   "id": 143
   },
   {
    "source": "redakce",
@@ -2982,7 +3245,7 @@
    "host": "starlink.com",
    "extra": [],
    "expired": false,
-   "id": 148
+   "id": 140
   },
   {
    "source": "redakce",
@@ -2996,21 +3259,7 @@
    "host": "vodafone.cz",
    "extra": [],
    "expired": false,
-   "id": 143
-  },
-  {
-   "source": "redakce",
-   "category": "Telefony a tablety",
-   "product": "iPhone 17",
-   "text": "Mall prodává bílý iPhone 17 (256 GB) za 22 374 Kč , nejlevněji ze všech obchodů s českou distribucí. Běžně je minimálně o dva tisíce dražší. Sedmnáctka je na trhu už rok, stále však bez nástupce. V této generaci se výrazně přiblížila řadě Pro. Má špičkový 120Hz OLED s funkcí always-on, rychlé bezdrátové nabíjení, výborný foťák i dlouhou výdrž. Chybět tak bude hlavně foťák s teleobjektivem.",
-   "author": "Hlídač slev",
-   "date": "18. 11. 2026 7:45",
-   "discount": "22 374 Kč",
-   "url": "https://mobilni-telefony.heureka.cz/apple-iphone-17-256gb-white/",
-   "host": "mobilni-telefony.heureka.cz",
-   "extra": [],
-   "expired": false,
-   "id": 134
+   "id": 135
   },
   {
    "source": "diskuze",
@@ -3052,7 +3301,7 @@
    "host": "myheritage.cz",
    "extra": [],
    "expired": false,
-   "id": 102
+   "id": 97
   },
   {
    "source": "diskuze",
@@ -3080,7 +3329,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 91
+   "id": 87
   },
   {
    "source": "redakce",
@@ -3094,13 +3343,13 @@
    "host": "mobilni-telefony.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=04bf05fba5fd91f8111a6ddb7c8dbb75cd44648fc7a36ea7483129e1f375326ddb08812b1ef84a0c524db1ad0d54e77f242a1cae40e1b75502758e7bee254a245a1ba7d4bd3d738cd83aeef42f66d42af24cf96c745d13f3bae497d7cbc3408c1c84fddbb7e369fd843b5441efb6a2bdbcc8880af415c7ac2b3560edb6421ff7076f5b0537e3096aa457bcde5767a300863e477b2977861f48cb92372621770e41cc5979f68784aca50dd80a111c4627a8b5ea3e5b51738dfca0c05678d3b9f77b5720a89e6631044de7c6d8d03737edb1cb2a4e68036571beb45dec0948872c8c542d4c89472804fa61d984d99f746f29b8427733057fb7710224d87a3d8da4249ab342a778bc097cc15cfc2a1d459d73f8a0cf9f07d428f6a1985d32f206143c1aafd8b146942fff8da5a4c66c838310eed29f375286e359779087ea6ef2c72f1cdcb034a7a72967d958aa507f1bd4c7917359a50591f81fd4952a82060f60788a51e029555b7b2992e545166c8b92c069cd790569c7f990b6ba668bb3af15d08aa7472111adfbb32e762e22b30ddbe6b00c02e7336630ef3b5ba48a1eff42c9db973ddf957ea98d523cee29009e06aadf12819be181bfbce0e2e26028172efa35ba54d3144aa25319c0eeb8a494cd89b7d319ee078e09f25a979b1c3332ba6481bfbe01a32cb84dacaf2624adfb2532659bf9cd9572ef3f442a894d13d19a49e78bc384e5b8bf14332767ccaf9fa6",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=e842892cf17c0c73f7749019f1b30dab3bea7114b0cb0b7a40f7a51a911fdce445a795fef2003f32b928131c9698fd38acc7ba62c71c866e8d6944a6d9e3841bb1c33fe7fb594493d60b8fd824b30f222c5bf804fce3a1fd39278cb03032c89cca7bdca5caa58c2410e82a95bb708a578120cd458260b692db982a6b4c723f27d2a4ec9a97039cd8d5edb2448f8156033ceef6863466831519bbb999c7967880c638f9709d324c2b04c5c91ce6037989e88034011f2bcb2beef2b80417634685b13cfac89df0b3201085cde1dcaf8173303301a87c7f8be6370c2dc9fbf333692f56d24e08d771dd189451dfd0a835357ff96cadc6bcc8634aab9bc8e214d5a76d23572981567f8cfdb339ab7550ea60083311833e24873a7c3b3cf234caf56ebfb04e8d6423c4f476428cdebbbbbceda6650a73d3a7bac34f131d48a31a0addbce2e99466090690bde4d41a38e6713a2d61ee95f529b503be40a765a7e21c482cdd5ebf73b066f7c0f60645d8e70343d2ee142365f939f8b92812d4d1f5c12298fe44eaadb6a1e6758290c2fdd819cfc86e7d23aec0841a0ff811f22bedeb2e003beb75fdda25a0f24f98c51bdb634dc4af5cc3b2c5f10102856fc4afdf10b28866263cbfeba36ef554b1ee2a19b6f448ea503f216659b910e6ca525e1464142f652efd4ce0898da8dbd38c5721b56585efe10890c81303b9a5ad3b689d7fd59f303cf06dd414648827535ea0d25a7f",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 87
+   "id": 83
   },
   {
    "source": "diskuze",
@@ -3133,7 +3382,7 @@
      "label": "22 990 Kč"
     },
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=b2e30efe2882a3be869d79516feb4c43e8fc38e5b688de213ad26afef25e7da622dabfefbe18b434269eaad79f66b7fdf0eaabbd4b7ea0265fcd3c42be0294f89288047d54515a6ffbb326219d82db7a8154b0a32e31930ea3fc143c9b6a11c8061d867318da8fae8b29c202bd600d9e9862ed99d5a9b7ea0ec8cb3a417dc1105308a942aa65db609d0efa36108196282fa8f0ffa7c989dfb90bb3a248420c217b19c2b38f6f8ed1a2dfdf15f3f6f4fc7fea527143a4da3ed25e26e23a233f68715df0399fa10f50edbedddf026124509ff68096e4dbb8e5fe54b884b0b664e655972434fd1e55c7635fd51eb1ae68b0b8bdc8444acd4287cb25673180e3b9df24d879ea37e881276e5548791cbebe3ab0a195dcacd4a036e5f28e43c07aa4ac1b9a6b00a9439be693ca8b3121b944419fb70c86d3bf9afbe1d061bf41c133d026c4b9a21e63d747f64f3f5e5551215c598fcdc167e97ca464ca159debef886081d88733877715465b59c58b72073dbd49b690962eb54a70c986ee5bd8df4e5b78b0f90e590aff2b61ea43fc9e18df5c111de28c986ac9e82f77b313b4825d754a7493e40d11c9c98a23506efe42a63125ab8c319963d81709819d5bb274729a12a2ed70da6a40a2e3d28da1a532a1750a5db3aa6068f5199fbb53a1433b101787e7b666c30792d5fbe1fee93502a3ad71501bfa300e0ecbe1cc0ca6aae377f42e96e342c01e8eb0d001355dccc47513bad1ad43b23d0a75380cf8fdebde3c68",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=ee45c10168a9db9ccad6be745dec7fdc36c7ad07b11af9ca113896d1c60433492647fd9502acdd02ad13f14107ac4b365c9bdd665f76e4ce75e895cdb4f1bc701e770227df4b6028e3c6587ef4269b766f90f9367540495c21a24b369a8b50a5ea3ca2d19cfa99b62003c214a4571a2de1a01005902fbe30a9e04354b96dc047c49ad31870dfeb354eb6e791752eb7fe024fa176c5e6be60610d9605e81f328de78ebb090ed07d69b1021b9b72bbaa042ee0d0873c8a2b9cf1c30dc50f5ee3ae041d5435890bc6a94840c8726305b13c5c687c1e705d603c3b14708b9a65c3b7d7e42245bd57262474a3d91bc0b6a9d2de1679eb911bea445ee5b6962cffb8f25aad554366d396c6f2d83f8e19c7bd716c82a2de35001ee4a72e311eb7fc3d00b2266da99fe96395dec46e91354d66c26e2535491806ee1cf35a20105675bf93d5ff25b97ed5c0217b56a355f555ef7c0482c3fc10fb9c6de440125c1f97da662db33305a977b86576ca92f4bd2f9d60f87771fcc5185caf6b893b20f6d0b7f461cdde1ca709d7ba9ab6816d3371503ceaf4806c1d20ea341307def9ac107268e0cfb2968a0b3b187d0609bd51912be9b3842ff4c945a2ac862ad26a985c08738643bfe1e08e008b8e08d948fa981d8124682442eac56a30084740e8287c89efd6b6ed342e2deada295b1f893d10be17adaad170116c752aa45a26cdaf979d95525e782e1c99775ebbcc665c522f0570e8ce6da0a0f7a3f0fe7a7d27b4bed880",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
@@ -3186,22 +3435,16 @@
   {
    "source": "redakce",
    "category": "Telefony a tablety",
-   "product": "iPad 11",
-   "text": "CZC ze všech nejlevněji prodává základní 11\" iPad z roku 2025 se 128GB úložištěm. Řekne si o 9300 Kč , zatímco jinde ceny nejdou po 11 tisíc. Obsahuje čip A16, 6 GB RAM a jemný displej s pěknými barvami. Pro surfování, čtení nebo lehké hraní dostačuje.\n\nZa nákup, který uskutečníte prostřednictvím odkazů v článku, může Živě dostat provizi.",
+   "product": "iPhone 17",
+   "text": "Mall prodává bílý iPhone 17 (256 GB) za 22 374 Kč , nejlevněji ze všech obchodů s českou distribucí. Běžně je minimálně o dva tisíce dražší. Sedmnáctka je na trhu už rok, stále však bez nástupce. V této generaci se výrazně přiblížila řadě Pro. Má špičkový 120Hz OLED s funkcí always-on, rychlé bezdrátové nabíjení, výborný foťák i dlouhou výdrž. Chybět tak bude hlavně foťák s teleobjektivem.",
    "author": "Hlídač slev",
-   "date": "30. 10. 2026",
-   "discount": "9300 Kč",
-   "url": "https://tablety.heureka.cz/apple-ipad-11-2025-128gb-wi-fi-silver-md3y4hc-a/",
-   "host": "tablety.heureka.cz",
-   "extra": [
-    {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=60885fe611d18b533f8fff1749ebf32e3848666f88fe645b0da34b7f86896c3879d236a1ef2e176c6e28e71d0e73a09094fb8a6b6c475c7b0924662c20e0a918b9726b54c10a5bd79b0529cc9cc3b8acb09a284f24b2758800253f491fdaa0b465e61f0064af446d57bfdb384e6435b3ccfbdba8b240d4a6a85180b5669cea5db9cb01e2d32291b95bb0ad8b0c3fb90c9d7547f30da4d9a0a1c3a943850d1fbfd4b04556a4323a17c4404a4a4666248216fb6ffdc068f6201942e127f71e271b5628f04ee8bdbbc7a3adbf920119250a245d6589593b5ed93a88161511173a94ce6fce9a8617d47aba515ad2d48536f0e02d1ce576763b28175e77a0149a0126b45db55c2193d9702668fcaac71d187a890374ac07f5ad4c14078e9356496ae4bcb1c277278a9b9c0158fd4237360b54b7bcb03d4398db2aedfa74760847f33c4d0333f59716adb56e329ec9157630fc85da932578ffe5f98b725a8ce045e357a1e9fa0bec58f18c1785f4a9c54118bd63e7c70c90a550af5ae05cfc156e39c96aa001f3d9c4e070001bbaee9235d68adbcffec2a219ee0b9876fa01834b6ded43d88eecbd4d41d8c0901d4e1d2df24f4c9938823d402091737ffc4aca7782f3c6fa14cc7dd926752cdf887d6d6cde901dd678e6ec2b8610d0dad7b63dd174d9c569ff10f36e4904d6f4c65803ebcffab5efdb096dcef6b10f1d3bef75de5c0009a148d4e8749d268194b37b8b479578a6ebe3564c08395ee059ef33af8485d4",
-     "host": "serve.affiliate.heureka.cz",
-     "label": ""
-    }
-   ],
-   "expired": false,
-   "id": 1
+   "date": "18. 11. 2026 7:45",
+   "discount": "22 374 Kč",
+   "url": "https://mobilni-telefony.heureka.cz/apple-iphone-17-256gb-white/",
+   "host": "mobilni-telefony.heureka.cz",
+   "extra": [],
+   "expired": true,
+   "id": 127
   },
   {
    "source": "redakce",
@@ -3215,7 +3458,41 @@
    "host": "alza.cz",
    "extra": [],
    "expired": true,
-   "id": 38
+   "id": 37
+  },
+  {
+   "source": "redakce",
+   "category": "Telefony a tablety",
+   "product": "iPad 11",
+   "text": "CZC ze všech nejlevněji prodává základní 11\" iPad z roku 2025 se 128GB úložištěm. Řekne si o 9300 Kč , zatímco jinde ceny nejdou po 11 tisíc. Obsahuje čip A16, 6 GB RAM a jemný displej s pěknými barvami. Pro surfování, čtení nebo lehké hraní dostačuje.\n\nZa nákup, který uskutečníte prostřednictvím odkazů v článku, může Živě dostat provizi.",
+   "author": "Hlídač slev",
+   "date": "30. 10. 2026",
+   "discount": "9300 Kč",
+   "url": "https://tablety.heureka.cz/apple-ipad-11-2025-128gb-wi-fi-silver-md3y4hc-a/",
+   "host": "tablety.heureka.cz",
+   "extra": [
+    {
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=0c6fa1581a66842f68e9148844b3b005cc1c7212ed248f2adbc66dea2fab33734d65909cb2417a51f7a176bb6c2240463bb8e00ac10334f595333cb162bc5d0e3500c6fd52df06d1f559398af7d28c46b5bf520a1aa376957eae4272895096a7ca90030a464ce7f120ed237838be488407878236e1eb164191d1362b9ef39284f6f1bd797c4bf33933571a5ab1e709ad188140ce2aa4ad415ba3f21191d22bb7cf8ec682da01065d68e3d93fdda57d3e2feda2dd54eb645d63a25652eab04bffc8404728bdaa011b0d7eff1260baf2c8535a477beaf774f2cb606be9f930854e897c894f6a91a9908bbd70749053cc73df0ede4b16d5a244127e2ecd3fe44c511173ebe40eed745b254c0bc02e91c885842a9f009dbc83ea9d48622fa345799aecc1fcdc071928e6cf8c3409471bf0b69bdf62a8ac4dc6cab16be0003337283757aeb150e5bbac085b9c899517380bcb625963c392af17881434b18b252dec106c6e914be7359353abaa20d598db0bfc957f066e0914d37453d88bcff1bd0be2d5cbea7f65ce18e5967ef13d754a1bb08bb0f3b6400c3ed9fe9d5cb8278c5891c1aecdcc54057672a7540bc227505df29380afc1c5771b86fda7be184ec4fb162447d003873e997e5196e5a606e66e6e1f6622aaa2b5e3205090c51f3be07ba9b677039db1dc3a66a4d6553b414d26fd1ec5bb50f31ecf1d25aa68453a1dcce99373025d6045b3618be468a1a7d016bda6d8b45c2e47f218e5d65bf8d7eba97e",
+     "host": "serve.affiliate.heureka.cz",
+     "label": ""
+    }
+   ],
+   "expired": true,
+   "id": 1
+  },
+  {
+   "source": "redakce",
+   "category": "Nářadí a dílna",
+   "product": "Aku šroubovák s USB-C",
+   "text": "Chválený aku šroubovák Worx WX240 koupíte v Hornbachu za historicky nejnižších 599 Kč . Je kompaktní, takže se hodí i na montování PC nebo opravy drobné elektroniky. Nabízí tři úrovně točivého momentu (2,5 až 5 Nm), rychlost až 300 otáček za minutu, LED přisvícení a nabíjení přes USB-C. V balení najdete 24 bitů.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 18:15",
+   "discount": "599 Kč",
+   "url": "https://akusroubovaky.heureka.cz/worx-wx240/",
+   "host": "akusroubovaky.heureka.cz",
+   "extra": [],
+   "expired": false,
+   "id": 230
   },
   {
    "source": "redakce",
@@ -3235,7 +3512,7 @@
     }
    ],
    "expired": false,
-   "id": 200
+   "id": 191
   },
   {
    "source": "redakce",
@@ -3249,7 +3526,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 193
+   "id": 184
   },
   {
    "source": "redakce",
@@ -3263,7 +3540,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 175
+   "id": 167
   },
   {
    "source": "diskuze",
@@ -3291,7 +3568,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 140
+   "id": 132
   },
   {
    "source": "redakce",
@@ -3305,7 +3582,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 125
+   "id": 118
   },
   {
    "source": "redakce",
@@ -3325,7 +3602,7 @@
     }
    ],
    "expired": false,
-   "id": 111
+   "id": 105
   },
   {
    "source": "diskuze",
@@ -3358,6 +3635,40 @@
   {
    "source": "redakce",
    "category": "Domácnost a kuchyně",
+   "product": "Lampa s denním světlem na zimní dny",
+   "text": "Terapeutické lampy Beurer zlevnila jsou v Alze až o čtvrtinu levnější . Například model Beurer TL 35 vyjde na 1199 Kč . Tenké přenosné tělo bez UV záření nabízí intenzitu až 10 000 luxů ve čtyřech stupních jasu, tři teploty barev a časovač s automatickým vypnutím. Tato zařízení napodobují přirozené denní světlo i v uzavřených prostorách, což snižuje únavu a zvedá náladu. Hodí se do zimních období nebo lidem, kteří jsou i v létě věčně zavření doma.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 13:45",
+   "discount": "1199 Kč",
+   "url": "https://www.alza.cz/levne-lampy-s-dennim-svetlem/18877661.htm",
+   "host": "alza.cz",
+   "extra": [
+    {
+     "url": "https://www.alza.cz/beurer-tl-35-d9276876.htm",
+     "host": "alza.cz",
+     "label": "1199 Kč"
+    }
+   ],
+   "expired": false,
+   "id": 242
+  },
+  {
+   "source": "redakce",
+   "category": "Domácnost a kuchyně",
+   "product": "Polohovací stůl za dva tisíce",
+   "text": "Zní to až neuvěřitelně, ale stůl Haltimo Air je možné koupit v e-shopu výrobce jen za 1999 Kč , běžně stojí pět tisíc. To by bylo nesmysln málo na stůl s kličkou, ale má motorový pohon a paměť na tři polohy. V ceně není pracovní deska, ty se ale dají koupit do dvou tisíc. Kutilové často používají například ty určené na kuchyňské linky, protože jsou široké, pevné a odolné. Oproti dražším stolům má Haltimo nižší rozsah výšek (70 až 112 cm), jeden motor a pomalejší chod (16 mm/s).",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 12:45",
+   "discount": "1999 Kč",
+   "url": "https://stolove-podnoze.heureka.cz/haltimo-air-bily/",
+   "host": "stolove-podnoze.heureka.cz",
+   "extra": [],
+   "expired": false,
+   "id": 219
+  },
+  {
+   "source": "redakce",
+   "category": "Domácnost a kuchyně",
    "product": "Výkonný robotický vysavač",
    "text": "Vlajkový vysavač Roborock Saros 20 zlevnil na Alze na 20 399 Kč , běžně stojí 37 tisíc. Za tuto částku nabídne sací výkon 36 000 Pa, perfektní navigaci, dělený kartáč proti namotávání vlasů a podvozek zdolávající prahy do 8,8 cm, přičemž díky výšce pod 8 cm zajede i pod nízký nábytek. Automatická dokovací stanice mopy vypere ve 100°C vodě a vysuší horkým vzduchem.\n\nV akci za 27 399 Kč je také verze Saros 20 Sonic Complete , která navíc obsahuje vibrující mop na odolné zaschlé skvrny.",
    "author": "Hlídač slev",
@@ -3373,7 +3684,7 @@
     }
    ],
    "expired": false,
-   "id": 213
+   "id": 204
   },
   {
    "source": "redakce",
@@ -3393,7 +3704,7 @@
     }
    ],
    "expired": false,
-   "id": 171
+   "id": 163
   },
   {
    "source": "redakce",
@@ -3407,7 +3718,7 @@
    "host": "kancelarska-kresla.heureka.cz",
    "extra": [],
    "expired": false,
-   "id": 166
+   "id": 158
   },
   {
    "source": "redakce",
@@ -3421,7 +3732,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 149
+   "id": 141
   },
   {
    "source": "redakce",
@@ -3441,7 +3752,7 @@
     }
    ],
    "expired": false,
-   "id": 138
+   "id": 130
   },
   {
    "source": "redakce",
@@ -3455,13 +3766,13 @@
    "host": "zubni-kartacky.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=fb4f520dd047150643f4df85aa47c8c5ddc8280678e50d7860443d3affda4235029b58f92398fbd9d373e3f6563a7846ba0ad0a61573dc9e6b3f19c80f8767f59e4649ccc936ae7b1d292cb629606962e23dfca5f9d3f3b5ba5fe6dbcce73da033a064f38b5ffa505fc7e43f6447291e212e1a57518e3c9d3270f8181998e503ba92378f1fb63b20c6a1615afbe81691edad6b6796b3f33ad1a419678383f06858746efd27236d0f489eafb6aff0e93ee1223e14ab442b7d65bb06a416f6696aefc1e1bcdd445c17426111e0e01db35a26f7a383f18ca18e86b8a02853695a6d8b5d9cee973dd1db560a94f45d5d40ea3813d7396f7b2146c3842881136ef5b639ae144aefed7a68970698c59645bfd6b60fbd08ba9d9c60a2c1d52cd15630fdffdfd9eaaa0e448e521ba2660a01759bf4e4e9f34063274a9feaaacd813ced55f20bfbcf40d45db15bd3ce565967bd70f60eb70490167d0cd7e3018664e040fe90cfc203ff6bf9214f71b6a38f3d6e3c567a957ca5fbae935329d32fa16cc44cfc12bccd0323bb7c4ecb38d0bfa3371ab053345fe1a5e14fafb9ae03349bbf4e2c9a8756c33676c91993bd91098428a4934d7d3148df988eb8aef7e648881b66f97798fc9f938033212a1e824e63345f5ef1ea2ae4f9806373dd305031b7455783f118675266c0cb08d3a11a09a1cadaa29673acd6736448cdcc025066cb1aec2c02dd72a6f6bd252e397a5740f02776",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=97567b614b3b3a7773bcbd62b58a0c1760e5f42202b5403b8a6dda80055fa0b127a09cf2e8cc11b136aa8f7db999484179bfaeea0803020ce794b5d0d353d68ef5e89c30977f26ea27ccb68c95159e1417295233c2a88da7fcbf3249d7b704acf5269a4c637bab2f036a9667e8e8e416b5fc89dd396b363cd1a1a3079af78d19a2fd9cf0dac516293b3ad4c720d3eae182c4cada0b937ff0cd94e828c5b1045b85c40b32093c2429524b03aada440a0b50414cdf0400ab5832c1c2cf5b578e19cae77540932bac48e0474bab6460e3a49eaab166892e094de0f6ede8b53fd0a1fdeb8b5dfdd383df36ec54be431841ca37f07d11f500984563e8cdc2d951e056645fb0287f499311a04c7ba382ef2569dbe00becdcf994219aa5f54ef0a5ab2e7d66b76ccc144f920526810f367b99e95e4d9afaebb8ff045c027ce809cdac90c9ce413a32b6237802ab8071527fc2af696513bdcc1695aae312d31a33718606083ace412f845f66f4c866dc20f59f1e330f9ac6c9010c4e1b9750a14f7cad7a5907bc61434c53117f6243c9de6e451360aae9fbba05c544525c41c8858447886ca4d1d1d7336b23277345c5038a7112e394aed1b831e31bf824ac038cdc1b3cd41bb721845d4117db629f0488a591541fa580fa52050103e248686f89ffe07834be2545a1fd3ced84ef2c729cfaf5ae3db55e692226bb3f80354361cf40b6d155aa0afa8173d1c2f593895ec01a4910",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 115
+   "id": 108
   },
   {
    "source": "redakce",
@@ -3475,7 +3786,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 78
+   "id": 75
   },
   {
    "source": "redakce",
@@ -3489,7 +3800,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 70
+   "id": 67
   },
   {
    "source": "redakce",
@@ -3503,7 +3814,7 @@
    "host": "eu.govee.com",
    "extra": [],
    "expired": false,
-   "id": 67
+   "id": 64
   },
   {
    "source": "redakce",
@@ -3522,13 +3833,13 @@
      "label": "2500 Kč"
     },
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=a01446bf26284f3fd441e859bc887842a6a8a1bf9eb4648e015c0e3b18d8ae9b06381409c782775be48b548d6e324943ab56ede7ee2014af09f59dfdd4d865381eae5f0528c55ce71d240792e5699ca5117b756ae60a8bc64130f6bfd951f304025740d26d0e4561c385041bf589f30949862884aa4770795223df8984169029d5d4338f915e56ec2f45a73592f88930981d99e3e7731efa088d3c8cf5ac4f4b622eee5146dcee45055a64a8702a6a71e65077f68699e0adfb6f63408169c422375775121462942932bf0fe1641f606c82243b1882ded286a3fb7c414f33a103573d7bbd8dc090acf5f9cbb109206190e6b1de3fafb8d4f4537712831f598a269e0db09ba4167eca14644ec9109aa2fac45ce4035fee74932057ad197c941b1351556e4433cabac7553e6f9c70462f9ca7d466de3af39538ad9b009aa04083bcb6a99677f8bb1f2b43c4bce117e0541d36c825913e9aa31be0faf472e864d33255cc7607d487dad501df5ff58ca7bfd3011447b2e63b8d7fdf0389aba0f00d6db42f2f62005b26ed3fadb21de45947211024d2a3eb2e51a1d6d55bb292962abd2dd9790a821439afd0d0c1293ce02d6cd59b49857d326f0e31f9eb4b1712b22959b121f3cf8447d239bff92ab470f8f944877658e65909409a6219935e86c87817673c89e6253f69f344d95523d07f89002366425e176a8a75c7ee91dae93b0ffb98c35d9c85b1880cd1beb6338ed8af",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=c23c56c461cace12c36f24065d66e59cfbd64ab5d5c2c64fd336acbca5115434a1e690392e9ece0efc9373a69cbbe9396160b137012ea4cdfd1c9fb7f3dd23064b4869064315b6951c7d7b5edcbcfef682a7124c91d1a9b18f7020fcbc4f31eb92231ef439656cefa1988e94a5f63f067255df5dbde98f01a4e7b0090a703798e545e71bb1c0ce21487843712bfd5ff774d6a728f1372617ccd96e4cd20be612d44b3a0455577f940e6fec5c1b3b7c7cc453067aace5938423073ee692fe10fbe6c875118998594622a59da88b2321c2137bdadb2100bf9a219065b56e976c4268d19b3a097bd23b8a38db6b2ccf3db958fc6312364cae3b95236848522496b1f45961c80c957fa0e7688d4634e763ee760da358268aa6dab43a6bd293f75e97bc4dfe92df2c6159ddc2a37d9e30a653ca8c89c646f4dc1e9c681886ffb9fe421295ff1f074fbc7bd92779d0663917ab9e6d2f6ab3c9164e71f20210144f529ee8dc6e82b50b9d8912b32dac7073b1667078f84213fcbd22ac44ed79baffc066834f3a3d5189501233d80b60e95e15fb0256f5e38d376c7af9098bc0f7325eba067c8ba805012eba6e14f6c4b63923bf4f5df928e83699d7395d5a6eeeb1cf383e635f79222b010bccea37f9dad9d64e957ae9077f52f47c2b5ee91229845a202def68ee158c679704afabc2019fe2dde41b9fe250b5bc40d8c9b51558566fb54db1f54e82289e853b3d73d26357f5a7",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
    ],
    "expired": false,
-   "id": 63
+   "id": 60
   },
   {
    "source": "diskuze",
@@ -3556,7 +3867,7 @@
    "host": "roboticke-vysavace.heureka.cz",
    "extra": [
     {
-     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=19d8af765a8f2c6c94a0d49979487bfdc562ebaaed2255d11db47ae58bf75e8dc10fb214024e9c4fbe7b99920d1ff1bfd03e679c6ec0f467695bd7ac1c6846fe6f47cdfd159f7637059bd32202f74f89019007a46fd5959a6e379d53f2b66f898dae70388e543d8299f90c0a9a61752d796d835f23c0078627475b1ff7526042abe24a0e7c934d3bf4e56a1c9ff38849ef194f8e10c6f7f85de102a8e42a36fa572c45edf9166f5c5886825b347e498270970fe9a9be9a517c9f4b0cbe0ade214b68aa771746d1f5809538fcb35e57713a5afcfa3011d07f4bde9428a5049cba543b4f98acc41761f926d195fa4a7f1c07c216eb58fb30a158636ad7cf663d7b85f88a26581d583dc174d28bd0b1d20322e3a51f305ffc5dec38860d9b1815a6ff053fb1c6f815784cea655a272bc2942f966ede46a554fda146398b76d4929786ecb2f7f5e0af97580d310b108d29a35dab0246286b74ad914ed9bf765a3a650e85b08d66c258041d554b095d22dafd0b43652199f412bc680f1cac335739fb777925003de5ef386ad2e5737d1aa218cae4e5cf2b52e494e933a6c0ed64a50a9f582cf13756616e99d8ee761793d48c5249a1d019e5b6da15d7e7fecfd176b425823e7c8d3e95ac5989c4c0906716657d3075b782ba84b38dd6cd56de9fc13ba38207542d1a57af3c85a4f10bb34c941e9282e79dc1e516cb73a3ed430658deda738c81f2c72a1712268f33381efa8d",
+     "url": "https://serve.affiliate.heureka.cz/278660/7.click?tt=cb9fceb198a57d5f01b084d8024f048c540761db520796e46242f30da3ba6af6801d1c41a285366db2ebf78d4b573a7ee4c1c266222ae26500433ce6fdd2dd020378207d5f8781dc6ba725327fa579d1f3f1ff7cbbbedae55460cab317eac6c2372c70e070d38664068faefb941c906dc468054b229fc2491b290b2e93f52e790bc02acdc3f77141bb8c549f52f1b0a4fb016e8349a7107a8d1916a79e06a5e930b3ec8e0b0428a7699d2c013b75734643dede5b63934de3ec050922b6020271a518c64082f4f8316653924d3621b161488562dbbb722594a967f5d1fae4a0ab55f84e4448bf5f6ad58e18f3d4f3b548419aceb8dd6b507fe0288c55329be747e6b32132ad66fd26ccc59dfa03bb902be9832cd19e7d72f46d68a4d72ad3c42a7138a0ce4251a72898c128b8e4a2263632779d076e36c90d3eb35c40a0d71109f6c0621b09415fc06678f3db3a7308094ab09f22ccac5e0a97918a53e667061afaf1562d54fa18337b98d3a96f7ac58e40796ff04ad62fcd67b42060116a88654c2e99ccb9b1bc881f550c0c0cd7882ba9f0ba6c6eb82c34828b3ba1427f1c04db1f64a2eaa875d72f34e3afb76e8316e47034ab08350956037dc3f334cb08e2f1e6db8eb326ad39d9ad560a2865f9038e9348f91e1713d0c1c1b964ca889705d39681399c45d8f0afac0ea0630b72687d32936f8d81ec0a44aa549a0135ae91d8f176f55f7dbb8d1c09ec7005ae47b6",
      "host": "serve.affiliate.heureka.cz",
      "label": ""
     }
@@ -3580,17 +3891,51 @@
   },
   {
    "source": "redakce",
-   "category": "Domácnost a kuchyně",
-   "product": "Sonický kartáček z Lidlu",
-   "text": "Lidl má v dlouhodobé akci sadu šesti náhradních hlavic k sonickému kartáčku své značky Cien Beauty. Zaplatíte za ně jen 100 Kč , tedy 17 Kč za jednu. Ty se hodí právě i pro ty, kteří mají Sonicare a nechtějí utrácet násobně více za originální příslušenství od Philipsu.",
+   "category": "Chytrá domácnost",
+   "product": "Chytrá zásuvka s podporou Matter",
+   "text": "Chytrá zásuvka Osram Smart+ zlevnila v Lidlu na 300 Kč . Díky standardu Matter over Wi-Fi spolupracuje s platformami Apple Home, Google Home, Amazon Alexa, SmartThings i Home Assistant. Na dálku ji lze spínat, umí také měřit spotřebu připojených zařízení. Počítat je ale nutné s nižším maximálním zatížením 10 A (2 300 W) místo obvyklých 16 A, takže se nehodí pro energeticky nejnáročnější spotřebiče.",
    "author": "Hlídač slev",
-   "date": "10. 11. 2026 8:45",
-   "discount": "100 Kč",
-   "url": "https://www.lidl.cz/p/cien-beauty-nahradni-hlavice-pro-zubni-kartacky-cbzks-6-a1-6-kusu/p100395500",
+   "date": "28. 11. 2026 15:45",
+   "discount": "300 Kč",
+   "url": "https://www.lidl.cz/p/osram-chytra-wifi-matter/p100409443002",
    "host": "lidl.cz",
    "extra": [],
-   "expired": true,
-   "id": 85
+   "expired": false,
+   "id": 244
+  },
+  {
+   "source": "redakce",
+   "category": "Chytrá domácnost",
+   "product": "Oura Ring 5",
+   "text": "Nejtenčí chytrý prsten Oura Ring 5 zlevnil v Alze o čtvrtinu na 7990 Kč . Za tolik se dá koupit černá a stříbrná varianta ve velikostech od 6 do 13. Oproti předchozí generaci je titanové tělo o 40 % menší, váží jen 2,5 gramu, vydrží až 9 dní na nabití a přesně sleduje spánek, stres i tepovou frekvenci. Počítat je ale nutné s tím, že pro plný přístup ke všem metrikám a analýzám vyžaduje měsíční předplatné Oura Membership za šest eur.",
+   "author": "Hlídač slev",
+   "date": "28. 11. 2026 8:45",
+   "discount": "cca -25 %; 7990 Kč",
+   "url": "https://www.alza.cz/oura-ring-5-silver-vel-8-d13381872.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": false,
+   "id": 237
+  },
+  {
+   "source": "redakce",
+   "category": "Chytrá domácnost",
+   "product": "Chytrá domácnost od Shelly",
+   "text": "Bulharská společnost Shelly oblíbená u stavitelů chytrých domácností má teď v e-shopu až 60% slevy na různé senzory, displeje, elektro instalaci nebo zámky. Za pěknou cenu je například sada čtyř chytrých zásuvek Shelly Plus M Gen 3, která vyjde na 721 Kč (180 Kč na zásuvku), doprava do ČR je za 110 Kč.\n\nS okolím komunikuje přes Wi-Fi a Bluetooth, spoléhá se také na standard Matter, což rozšíří již tak dobrou kompatibilitu s domácími systémy. Díky tomu půjde rovnou připojit k Apple Home, Google Home, Alexe, Samsung SmartThings apod. Plug M podporuje výkon do 3000 W (13 A), na dálku ji lze zapínat/vypínat a měří také okamžitý příkon i dlouhodobou spotřebu. Má programovatelný firmware.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 19:45",
+   "discount": "-60 %; 721 Kč",
+   "url": "https://www.shelly.com/pages/black-friday",
+   "host": "shelly.com",
+   "extra": [
+    {
+     "url": "https://www.shelly.com/products/shelly-plug-m-gen3-white-4-pack",
+     "host": "shelly.com",
+     "label": "721 Kč"
+    }
+   ],
+   "expired": false,
+   "id": 233
   },
   {
    "source": "redakce",
@@ -3604,7 +3949,7 @@
    "host": "sonoff.tech",
    "extra": [],
    "expired": false,
-   "id": 163
+   "id": 155
   },
   {
    "source": "redakce",
@@ -3618,7 +3963,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 150
+   "id": 142
   },
   {
    "source": "redakce",
@@ -3638,7 +3983,7 @@
     }
    ],
    "expired": false,
-   "id": 123
+   "id": 116
   },
   {
    "source": "redakce",
@@ -3652,7 +3997,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 84
+   "id": 81
   },
   {
    "source": "diskuze",
@@ -3680,7 +4025,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 60
+   "id": 58
   },
   {
    "source": "redakce",
@@ -3694,7 +4039,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 34
+   "id": 33
   },
   {
    "source": "redakce",
@@ -3787,6 +4132,20 @@
   },
   {
    "source": "redakce",
+   "category": "Chytrá domácnost",
+   "product": "Chytrá dvojzásuvka s měřením spotřeby",
+   "text": "Chytrá Wi-Fi zásuvka WG Double slot zlevnila v Datartu jen na 99 Kč . Funguje zároveň jako rozdvojka s maximálním zatížením 16 A, přičemž obě zásuvky lze v mobilní aplikaci spínat i časovat samostatně a sledovat jejich aktuální spotřebu elektřiny. Podporuje ovládání přes Google Home, Alexu nebo IFTTT.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 17:45",
+   "discount": "99 Kč",
+   "url": "https://www.datart.cz/chytra-zasuvka-wg-double-slot-8408-bila.html",
+   "host": "datart.cz",
+   "extra": [],
+   "expired": true,
+   "id": 229
+  },
+  {
+   "source": "redakce",
    "category": "Baterie a nabíjení",
    "product": "Nabíjecí stanice EcoFlow",
    "text": "Na Amazonu koupíte powerstation EcoFlow River 2 Pro s 24% slevou za 10 427 Kč . Českých obchodech stojí přes dvanáct tisíc. Má kapacitu 768 Wh a rychlé dobíjení – z nuly na sto se dostane za 70 minut. Nabíjet se dá ze zásuvky, solárního panelu, autozásuvky, případně USB-C. Na výstupu má kromě USB také tři 230V zásuvky. Stav Riveru je možné sledovat v mobilní aplikaci.",
@@ -3797,7 +4156,7 @@
    "host": "amazon.de",
    "extra": [],
    "expired": false,
-   "id": 206
+   "id": 197
   },
   {
    "source": "redakce",
@@ -3811,7 +4170,7 @@
    "host": "knifestock.cz",
    "extra": [],
    "expired": false,
-   "id": 189
+   "id": 180
   },
   {
    "source": "diskuze",
@@ -3839,7 +4198,7 @@
    "host": "datart.cz",
    "extra": [],
    "expired": true,
-   "id": 183
+   "id": 175
   },
   {
    "source": "redakce",
@@ -3853,7 +4212,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": true,
-   "id": 75
+   "id": 72
   },
   {
    "source": "redakce",
@@ -3867,7 +4226,7 @@
    "host": "",
    "extra": [],
    "expired": false,
-   "id": 207
+   "id": 198
   },
   {
    "source": "redakce",
@@ -3892,7 +4251,21 @@
     }
    ],
    "expired": false,
-   "id": 172
+   "id": 164
+  },
+  {
+   "source": "diskuze",
+   "category": "Oblečení, sport a batohy",
+   "product": "Základní elektrokolo třeba na nákupy za 8.914,- Kč.",
+   "text": "Základní elektrokolo třeba na nákupy za 8.914,- Kč.",
+   "author": "sender21",
+   "date": "3. 11. 2026 9:36",
+   "discount": "8 914 Kč",
+   "url": "https://www.aliexpress.com/item/1005013100841887.html",
+   "host": "aliexpress.com",
+   "extra": [],
+   "expired": false,
+   "id": 2172804
   },
   {
    "source": "redakce",
@@ -3911,22 +4284,33 @@
      "label": "499 Kč"
     }
    ],
-   "expired": false,
-   "id": 144
+   "expired": true,
+   "id": 136
   },
   {
-   "source": "diskuze",
-   "category": "Oblečení, sport a batohy",
-   "product": "Základní elektrokolo třeba na nákupy za 8.914,- Kč.",
-   "text": "Základní elektrokolo třeba na nákupy za 8.914,- Kč.",
-   "author": "sender21",
-   "date": "3. 11. 2026 9:36",
-   "discount": "8 914 Kč",
-   "url": "https://www.aliexpress.com/item/1005013100841887.html",
-   "host": "aliexpress.com",
-   "extra": [],
+   "source": "redakce",
+   "category": "Software a předplatné",
+   "product": "Adobe Creative Cloud Pro",
+   "text": "Na Amazonu je předplatné kreativních aplikací ještě levnější než na oficiálním webu. Nejvyšší tarif Adobe Creative Cloud Pro na jeden rok tam vychází na 7446 Kč , přímo Adobe si na Black Friday účtuje o patnáct stovek víc. Běžná roční cena je třikrát vyšší. Součástí je 20+ aplikací pro počítače včetně Photoshopu, Lightroomu, InDesignu, Premiere Pro, After Effects apod.\n\nV akci za 2303 Kč je i roční předplatné s Photoshopem, Ligthroomem a 1TB cloudem. Za 1242 Kč je roční balík Lightroomu a 1TB cloudu.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 14:45",
+   "discount": "7446 Kč; 2303 Kč; 1242 Kč",
+   "url": "https://www.amazon.de/dp/B00CSRZ7EC?tag=zivecz-21&creatorsDisableRedirect=true",
+   "host": "amazon.de",
+   "extra": [
+    {
+     "url": "https://www.amazon.de/dp/B0FFWM4GLF?tag=zivecz-21&creatorsDisableRedirect=true",
+     "host": "amazon.de",
+     "label": "2303 Kč"
+    },
+    {
+     "url": "https://www.amazon.de/dp/B076JT5MX2?tag=zivecz-21&creatorsDisableRedirect=true",
+     "host": "amazon.de",
+     "label": "1242 Kč"
+    }
+   ],
    "expired": false,
-   "id": 2172804
+   "id": 223
   },
   {
    "source": "redakce",
@@ -3946,7 +4330,7 @@
     }
    ],
    "expired": false,
-   "id": 219
+   "id": 210
   },
   {
    "source": "redakce",
@@ -3960,21 +4344,7 @@
    "host": "folivora.ai",
    "extra": [],
    "expired": false,
-   "id": 173
-  },
-  {
-   "source": "redakce",
-   "category": "Software a předplatné",
-   "product": "Microsoft 365",
-   "text": "Spolusoft nabízí jednoleté předplatné Microsoft 365 pro jednotlivce za 1699 Kč . V ostatních českých e-shopech stojí minimálně dva tisíce. Sám Microsoft si účtuje 2699 Kč. Obsahuje kancelářský balík MS Office, 1TB OneDrive a k tomu AI Copilot s menšími limity než u bezplatné verze.",
-   "author": "Hlídač slev",
-   "date": "20. 11. 2026 13:45",
-   "discount": "1699 Kč",
-   "url": "https://kancelarske-aplikace.heureka.cz/microsoft-365-pro-jednotlivce-1-rok-elektronicka-licence-eu-qq2-00012-nova-licence/",
-   "host": "kancelarske-aplikace.heureka.cz",
-   "extra": [],
-   "expired": false,
-   "id": 158
+   "id": 165
   },
   {
    "source": "redakce",
@@ -3988,7 +4358,7 @@
    "host": "lidl.cz",
    "extra": [],
    "expired": false,
-   "id": 92
+   "id": 88
   },
   {
    "source": "redakce",
@@ -4002,7 +4372,7 @@
    "host": "bundlehunt.com",
    "extra": [],
    "expired": false,
-   "id": 90
+   "id": 86
   },
   {
    "source": "redakce",
@@ -4016,7 +4386,35 @@
    "host": "go.getproton.me",
    "extra": [],
    "expired": false,
-   "id": 62
+   "id": 59
+  },
+  {
+   "source": "redakce",
+   "category": "Software a předplatné",
+   "product": "Microsoft 365",
+   "text": "Spolusoft nabízí jednoleté předplatné Microsoft 365 pro jednotlivce za 1699 Kč . V ostatních českých e-shopech stojí minimálně dva tisíce. Sám Microsoft si účtuje 2699 Kč. Obsahuje kancelářský balík MS Office, 1TB OneDrive a k tomu AI Copilot s menšími limity než u bezplatné verze.",
+   "author": "Hlídač slev",
+   "date": "20. 11. 2026 13:45",
+   "discount": "1699 Kč",
+   "url": "https://kancelarske-aplikace.heureka.cz/microsoft-365-pro-jednotlivce-1-rok-elektronicka-licence-eu-qq2-00012-nova-licence/",
+   "host": "kancelarske-aplikace.heureka.cz",
+   "extra": [],
+   "expired": true,
+   "id": 150
+  },
+  {
+   "source": "redakce",
+   "category": "Ostatní",
+   "product": "Slevy Apple Storu",
+   "text": "Apple tradičně žádné produkty přímo nezlevňuje, ale k nákupům do 30. listopadu přihodí dárkové poukazy v hodnotě až 6000 Kč , které půjde využít pro příští nákup v Apple Storu.",
+   "author": "Hlídač slev",
+   "date": "27. 11. 2026 16:45",
+   "discount": "až 6000 Kč",
+   "url": "https://www.apple.com/cz/shop/gifts/black-friday-event",
+   "host": "apple.com",
+   "extra": [],
+   "expired": false,
+   "id": 227
   },
   {
    "source": "redakce",
@@ -4030,7 +4428,7 @@
    "host": "smarty.cz",
    "extra": [],
    "expired": false,
-   "id": 195
+   "id": 186
   },
   {
    "source": "diskuze",
@@ -4072,7 +4470,7 @@
    "host": "alza.cz",
    "extra": [],
    "expired": false,
-   "id": 159
+   "id": 151
   },
   {
    "source": "redakce",
@@ -4086,7 +4484,7 @@
    "host": "trezor.io",
    "extra": [],
    "expired": false,
-   "id": 153
+   "id": 145
   },
   {
    "source": "redakce",
@@ -4111,7 +4509,7 @@
     }
    ],
    "expired": false,
-   "id": 136
+   "id": 129
   },
   {
    "source": "diskuze",
@@ -4150,7 +4548,7 @@
     }
    ],
    "expired": false,
-   "id": 122
+   "id": 115
   },
   {
    "source": "diskuze",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T10:34:15.509Z",
- "comments": 382,
+ "updated": "2026-12-01T10:38:52.429Z",
+ "comments": 454,
  "tips": 155,
  "sources": {
   "redakce": "https://www.zive.cz/clanky/black-friday-2026/sc-3-a-244154/default.aspx",
@@ -8,7 +8,7 @@
  },
  "fetched": {
   "redakce": "2026-12-01T10:34:14.729Z",
-  "diskuze": "2026-11-26T07:34:07.971Z"
+  "diskuze": "2026-12-01T10:38:47.876Z"
  },
  "deals": [
   {
@@ -58,6 +58,20 @@
    "extra": [],
    "expired": false,
    "id": 112
+  },
+  {
+   "source": "diskuze",
+   "category": "Herní konzole a hry",
+   "product": "Ediloca EN760 SSD 4TB NVMe SSD M.2 s chladičem, herní pro PS5, laptop a desktop PC, SSD pevný disk PCIe Gen4, až 5000…",
+   "text": "Okolo 10.000,- Kč máte už M2 disk 5x rychlejší. Musíte ovšem dokoupit nějaký externí rámeček nebo můžete použít i jako interní. Tedy to nebyla zas až tak výhodná nabídka ne?",
+   "author": "sender21",
+   "date": "26. 11. 2026 12:31",
+   "discount": "10 000 Kč",
+   "url": "https://www.amazon.de/-/cs/gp/product/B0CJRW8GSS/",
+   "host": "amazon.de",
+   "extra": [],
+   "expired": false,
+   "id": 2176630
   },
   {
    "source": "redakce",
@@ -140,6 +154,20 @@
    "extra": [],
    "expired": false,
    "id": 149
+  },
+  {
+   "source": "diskuze",
+   "category": "Monitory",
+   "product": "Horkovzusne fritezy",
+   "text": "Planeo ma inak najnizsie ceny horkovzdusnmych fritez s dopravou zdarma, obcas aj onlineshop a alza (ta ale s platenou dopravou), s tym ze kopec ich ma najnizsiu cenu od zaciatku monitorovania trebars - cena vr. dopravy zdarma Gorenje AF 1700 DB (5L) - 699 Sencor SBG 8900SS (6L, s grilom) - 949 Sencor SFR 6900BK (6.5L) - 949 Haier HAF5TWA 011 (7L) - 997 (tento stoji inde okolo 2100) aj ked osobnej po skusenosti s nimi stale preferujem radsej smazenie na panvici",
+   "author": "Markoff",
+   "date": "27. 11. 2026 12:02",
+   "discount": "zdarma",
+   "url": "https://www.planeo.cz/horkovzusne-fritezy?dostupnost=ihned-k-odeslani&644bb89f7ff932078206f347-min=4.8&filter=1&sort=PRICE_ASC",
+   "host": "planeo.cz",
+   "extra": [],
+   "expired": false,
+   "id": 2176786
   },
   {
    "source": "redakce",
@@ -2080,6 +2108,20 @@
    "id": 150
   },
   {
+   "source": "diskuze",
+   "category": "Telefony a tablety",
+   "product": "Čtečka pro eObčanku a ID karty",
+   "text": "Cyber Monday sleva 26 % na Čtečku eObčanky i jiných ID karet. Po zadání kuponu CM26 je cena 333 Kč. Akce platí do 5. prosince.",
+   "author": "Petr Silon",
+   "date": "30. 11. 2026 13:10",
+   "discount": "-26 %; 333 Kč",
+   "url": "https://www.xtel.cz/id",
+   "host": "xtel.cz",
+   "extra": [],
+   "expired": false,
+   "id": 2177357
+  },
+  {
    "source": "redakce",
    "category": "Telefony a tablety",
    "product": "iPhone 17",
@@ -2339,6 +2381,20 @@
    "extra": [],
    "expired": false,
    "id": 123
+  },
+  {
+   "source": "diskuze",
+   "category": "Nářadí a dílna",
+   "product": "Parkside digitalni pajeci stanice plsd 60 c3",
+   "text": "toto je celkom zverina: 250 Kč 44,99€ / 1097 Kč to euro sa fakt oplatí",
+   "author": "kolkyno",
+   "date": "19. 11. 2026 14:27",
+   "discount": "876 250 Kč; 44,99 €; 1097 Kč",
+   "url": "https://www.lidl.cz/p/parkside-digitalni-pajeci-stanice-plsd-60-c3/p100400876",
+   "host": "lidl.cz",
+   "extra": [],
+   "expired": false,
+   "id": 2175557
   },
   {
    "source": "diskuze",
@@ -2704,6 +2760,20 @@
   {
    "source": "diskuze",
    "category": "Chytrá domácnost",
+   "product": "Immax neo lite smart bezdratovy domovni zvonek piezoelektricky",
+   "text": "Bezdrátový chytrý zvonek IMMAX NEO LITE Smart na Alze za 499,- Kč. Konečně za rozumnou cenu. Asi je to značkový Linptech (původně asi US firma) s EU zásuvkou. Nemusíte řešit cla, EU zásuvku, baterie, není nutná složitá instalace, funguje i přes tlusté zdi.",
+   "author": "sender21",
+   "date": "8. 11. 2026 12:06",
+   "discount": "499 Kč",
+   "url": "https://www.alza.cz/immax-neo-lite-smart-bezdratovy-domovni-zvonek-piezoelektricky-d7893728.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": false,
+   "id": 2173828
+  },
+  {
+   "source": "diskuze",
+   "category": "Chytrá domácnost",
    "product": "G6-TY Smart Doorbell - Linptech, the provider of micro energy harvesting and self-powered core technology",
    "text": "Bezdrátový chytrý zvonek IMMAX NEO LITE Smart na Alze za 499,- Kč. Konečně za rozumnou cenu. Asi je to značkový Linptech (původně asi US firma) s EU zásuvkou. Nemusíte řešit cla, EU zásuvku, baterie, není nutná složitá instalace, funguje i přes tlusté zdi.",
    "author": "sender21",
@@ -2831,6 +2901,20 @@
    "id": 2172804
   },
   {
+   "source": "diskuze",
+   "category": "Software a předplatné",
+   "product": "Dont panic how crossover licenses work",
+   "text": "Ja som tiež myslel, že to veľmi nevyužijem, ale už som to niekoľko krát použil a taká zľava je každý rok iba cez Cyber Monday. Čoskoro má vyjsť aj plne natívna Apple Silicon ARM64 verzia (už sa testuje, len zatiaľ nemá D3DMetal). Zatiaľ to beží na Rosetta, ale s Rosetta nie je žiaden problém. Niektorí si aj myslia, že keď prestanú platiť, tak im to už nepôjde. Aspoň, že nie sú ako ostatné spoločnosti s predplatným:",
+   "author": "Peter Petrík (Mogacuj)",
+   "date": "1. 12. 2026 0:20",
+   "discount": "",
+   "url": "https://www.codeweavers.com/blog/balfour/2025/10/9/dont-panic-how-crossover-licenses-work",
+   "host": "codeweavers.com",
+   "extra": [],
+   "expired": false,
+   "id": 2177519
+  },
+  {
    "source": "redakce",
    "category": "Software a předplatné",
    "product": "Videozvonek s PoE napájením bez nutnosti předplatného",
@@ -2843,6 +2927,20 @@
    "extra": [],
    "expired": false,
    "id": 147
+  },
+  {
+   "source": "diskuze",
+   "category": "Software a předplatné",
+   "product": "Black Friday Doorbusters",
+   "text": "*** Black Friday 2026 *** Více jak 90% SLEVY na software:",
+   "author": "BOROCOMP",
+   "date": "28. 11. 2026 0:05",
+   "discount": "-90 %",
+   "url": "https://www.stacksocial.com/collections/black-friday?sort=best_sellers&cmp=20552642&tmpl=27229792",
+   "host": "stacksocial.com",
+   "extra": [],
+   "expired": false,
+   "id": 2176868
   },
   {
    "source": "redakce",
@@ -2901,6 +2999,20 @@
    "id": 30
   },
   {
+   "source": "diskuze",
+   "category": "Ostatní",
+   "product": "Twinkly Innovative Smart LED Lighting Solutions for Home and Business",
+   "text": "40% sleva na vánoční slětla Twinkly na eshopu Zasílají i do ČR",
+   "author": "jenda3",
+   "date": "28. 11. 2026 20:24",
+   "discount": "-40 %",
+   "url": "https://twinkly.com",
+   "host": "twinkly.com",
+   "extra": [],
+   "expired": false,
+   "id": 2176986
+  },
+  {
    "source": "redakce",
    "category": "Ostatní",
    "product": "Slevy Apple Storu",
@@ -2913,6 +3025,48 @@
    "extra": [],
    "expired": false,
    "id": 121
+  },
+  {
+   "source": "diskuze",
+   "category": "Ostatní",
+   "product": "Celkem hodne velke slevy na rezaci plotry, termolisy, folie,…",
+   "text": "Celkem hodne velke slevy na rezaci plotry, termolisy, folie, skalpely atd 10-25% na",
+   "author": "David Zeman (Bilke_ct)",
+   "date": "28. 11. 2026 14:14",
+   "discount": "-25 %",
+   "url": "https://www.forart.cz/",
+   "host": "forart.cz",
+   "extra": [],
+   "expired": false,
+   "id": 2176915
+  },
+  {
+   "source": "diskuze",
+   "category": "Ostatní",
+   "product": "Black Friday 2026",
+   "text": "Tak eM Client i letos přichází s akcí BF, jen je trochu skrytá:",
+   "author": "Pajkyt",
+   "date": "28. 11. 2026 9:51",
+   "discount": "",
+   "url": "https://www.emclient.com/blog/black-friday-2026-854",
+   "host": "emclient.com",
+   "extra": [],
+   "expired": false,
+   "id": 2176892
+  },
+  {
+   "source": "diskuze",
+   "category": "Ostatní",
+   "product": "Eta digichef 8155",
+   "text": "Krásný gril, má vše za 2.499,- Kč. Možno i v Datartu s dopravou zdarma.",
+   "author": "sender21",
+   "date": "27. 11. 2026 23:15",
+   "discount": "2 499 Kč",
+   "url": "https://www.alza.cz/eta-digichef-8155-90000-d13370277.htm",
+   "host": "alza.cz",
+   "extra": [],
+   "expired": false,
+   "id": 2176864
   },
   {
    "source": "redakce",
